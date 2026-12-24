@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-24T15:21:00+08:00",
+  "checkedAt": "2026-12-24T17:27:00+08:00",
   "isolatedApp": {
     "files": 66,
     "latestBuildExactMatch": true,
-    "exeSha256": "548092e00574867d96b5912690eb80064f0d98510f14c17f6c9379e37c465e26",
+    "exeSha256": "107b3294584ff761449c30169dd53aa4dc10b86a1d9fe46c5d021ac38bf6e910",
     "exeBytes": 5230080
   },
   "rollbackDrill": {
@@ -29,28 +29,59 @@
   "translationProbe": {
     "host": "Windows PowerShell x86 reflection",
     "samplesPassed": [
-      "Smoother loading -> 更平滑的加载",
-      "Use QWAVE -> 使用 QWAVE",
-      "Contain hooks -> 限制钩子"
+      "Foveated -> 注视点渲染",
+      "Custom DLSS DLL -> 自定义 DLSS DLL",
+      "Extra sharp -> 额外锐化",
+      "New taskbar -> 新任务栏",
+      "Python profiler -> Python 性能分析器"
     ],
     "unknownPassthrough": "zz-untranslated-control"
   },
   "coverage": {
-    "dictionaryExactEntries": 473,
+    "dictionaryExactEntries": 617,
     "plusRegexPatterns": true,
-    "labelOccurrencesCovered": 688,
+    "labelOccurrencesCovered": 832,
     "labelOccurrencesTotal": 1330,
-    "percent": 51.73,
+    "percent": 62.56,
     "note": "coverage measured against currently installed CSP 0.3.1 config INIs; not a claim of complete translation"
   },
   "localization": {
-    "dictionaryExactEntries": 473,
+    "dictionaryExactEntries": 617,
     "totalLabelOccurrences": 1330,
-    "coveredLabelOccurrences": 688,
-    "coveragePercent": 51.73,
+    "coveredLabelOccurrences": 832,
+    "coveragePercent": 62.56,
     "generalCovered": 210,
     "generalTotal": 210,
     "generalCoveragePercent": 100.0,
-    "fallbackVerified": "unmatched input returned unchanged"
+    "fallbackVerified": "unmatched input returned unchanged",
+    "newlyCompletedPages": {
+      "Graphics: Adjustments": "120/120",
+      "UI: General": "75/75"
+    }
+  },
+  "cspCompatibility": {
+    "0.3.0": {
+      "status": "config-verified",
+      "source": "official acstuff.club ?get=0.3.0",
+      "archiveSha256": "2551975ad902deca0a4f3764a7ee154109a4c7e5198fef5ae499deaf77753747",
+      "topLevelIni": 56,
+      "distinctLabels": 1075,
+      "labelOccurrences": 1330,
+      "coveredOccurrences": 832,
+      "coveragePercent": 62.56,
+      "general": "210/210",
+      "byteIdenticalMainIni": 41,
+      "byteDifferentButLabelEquivalent": 15
+    },
+    "0.3.1": {
+      "status": "runtime-verified",
+      "labelOccurrences": 1330,
+      "coveredOccurrences": 832,
+      "coveragePercent": 62.56
+    },
+    "0.3.2": {
+      "status": "not-verified",
+      "reason": "official public download endpoint returns HTML, not a preview archive; too many moving preview builds"
+    }
   }
 }

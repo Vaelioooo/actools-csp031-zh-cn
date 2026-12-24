@@ -1,3 +1,16 @@
+## csp031-zh-alpha6-20261224
+
+- 新增 Graphics: Adjustments 77 条动态标签（Density、DLSS preset、Foveated、LOD 倍率、MSAA 解析、Extra FX 集成等）和 UI: General 67 条（手柄集成、隐藏 HUD/图标、界面缩放、新菜单/任务栏、AC/调试应用等）。
+- 精确词典 473 → 617 条；本机 CSP 0.3.1 build 4302 实际标签出现覆盖率 688/1330 → 832/1330 = 62.56%。
+- 本次补齐两个页面：Graphics: Adjustments 120/120（100%），UI: General 75/75（100%）。已用 x86 运行时反射确认 Foveated、Custom DLSS DLL、Extra sharp、New taskbar、Python profiler 生效，未匹配项继续回退英文。
+- 重新生成完整源码补丁（包含 CspChineseUi.cs 与全部新增译文），已对干净上游基线 git apply --check 通过。新 exe SHA-256 `107b3294584ff761449c30169dd53aa4dc10b86a1d9fe46c5d021ac38bf6e910`。
+
+## csp031-zh-alpha5-20261224
+
+- CSP 0.3.x 正式线兼容性审计：官方 CSP 0.3.0 配置包的 56 个主 INI 与已支持的 0.3.1 具有完全相同的 1,075 个动态标签（1,330 次出现），因此现有 473 条词典及模式可直接复用，标签覆盖率同为 688/1330（51.73%）。
+- 0.3.0 与 0.3.1 的 56 个主配置中 41 个逐字节一致、15 个字节不同但标签未变；公共 cars/tracks 子目录 44 个 INI 逐字节一致。长说明仍须按版本分别审计，不承诺完全一致。0.3.0 的完整 SHA-256 和审计口径见 `COMPATIBILITY.md`。
+- 程序与 alpha4 二进制相同（未改译文），本版只更新兼容性文档、README、测试证据与发布包清单；0.3.2 预览因官方未提供公开包暂不宣称支持。新增 `COMPATIBILITY.md`。
+
 ## csp031-zh-alpha4-20261224
 
 - 补完 General settings 剩余 78 条动态标签；精确词典 473 条，另有按键消息等模式。
