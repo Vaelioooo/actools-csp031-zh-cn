@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-24T15:04:00+08:00",
+  "checkedAt": "2026-12-24T15:21:00+08:00",
   "isolatedApp": {
     "files": 66,
     "latestBuildExactMatch": true,
-    "exeSha256": "517152bb9bc4638fe301a1d69f9d9ed803a8fbd3a07f81f75a08b5c87f903def",
+    "exeSha256": "548092e00574867d96b5912690eb80064f0d98510f14c17f6c9379e37c465e26",
     "exeBytes": 5230080
   },
   "rollbackDrill": {
@@ -29,30 +29,28 @@
   "translationProbe": {
     "host": "Windows PowerShell x86 reflection",
     "samplesPassed": [
-      "Purge shaders cache -> 清空着色器缓存",
-      "Clear CSP cache when CSP version changes -> CSP 版本变化时清除缓存",
-      "Loopback servers -> 回环服务器",
-      "Message for key 7 -> 按键 7 的消息",
-      "Fast response multplier -> 快速响应乘数"
+      "Smoother loading -> 更平滑的加载",
+      "Use QWAVE -> 使用 QWAVE",
+      "Contain hooks -> 限制钩子"
     ],
     "unknownPassthrough": "zz-untranslated-control"
   },
   "coverage": {
-    "dictionaryExactEntries": 275,
+    "dictionaryExactEntries": 473,
     "plusRegexPatterns": true,
-    "labelOccurrencesCovered": 490,
+    "labelOccurrencesCovered": 688,
     "labelOccurrencesTotal": 1330,
-    "percent": 36.8,
+    "percent": 51.73,
     "note": "coverage measured against currently installed CSP 0.3.1 config INIs; not a claim of complete translation"
   },
   "localization": {
-    "dictionaryExactEntries": 395,
+    "dictionaryExactEntries": 473,
     "totalLabelOccurrences": 1330,
-    "coveredLabelOccurrences": 610,
-    "coveragePercent": 45.86,
-    "generalCovered": 132,
+    "coveredLabelOccurrences": 688,
+    "coveragePercent": 51.73,
+    "generalCovered": 210,
     "generalTotal": 210,
-    "generalCoveragePercent": 62.86,
+    "generalCoveragePercent": 100.0,
     "fallbackVerified": "unmatched input returned unchanged"
   }
 }
