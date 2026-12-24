@@ -1,3 +1,10 @@
+## v1.0.0 — 2026-12-24
+
+- 首个正式版本号：从 `csp031-zh-alpha12-20261224` 升级为 `v1.0.0`，发布与文档不再带 alpha 标记。
+- 本版程序与 alpha12 二进制相同，exe SHA-256 `693f83985372a329ae5317b2c7c76b585ce826fe9a40d83dd8d5b14a2a47560d`；变更仅为版本命名、文档与发布清单。1.0.0 是汉化项目的里程碑版本，不是官方 CM 程序集版本。
+- 稳定范围：本机 CSP 0.3.1 build 4302 的 56 个主配置动态短标签 1330/1330＝100%，含 VR 与三联屏；CSP 0.3.0 标签集合与次数一致，配置层审计通过。0.3.2 预览线未验证。
+- 明确边界：长说明候选覆盖 99/536、字符覆盖率 16.64%，仍有大量英文说明/提示；这不是整款软件全面汉化。长说明后续仍可按版本增量更新，但不阻塞动态短标签里程碑。
+
 ## csp031-zh-alpha12-20261224
 
 - 长说明/悬浮提示专项第二批：按页面做低风险快速收尾，新增 48 条映射（44 条实际译文，加 F3/F5/F6/F7 四个本就不需翻译的键名）。覆盖 weather_fx、reflections_fx、grass_fx、taskbar、surfaces_fx、skidmarks_fx、windscreen_fx、freer_camera、triple_custom、g27_lights、chat_shortcuts、chaser_camera、custom_rendering_modes 共 13 个小页面的剩余提示。

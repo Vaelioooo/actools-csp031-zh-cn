@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-24T20:59:49+0800",
+  "checkedAt": "2026-12-24T21:03:14+0800",
   "isolatedApp": {
     "files": 66,
     "latestBuildExactMatch": true,
@@ -120,5 +120,14 @@
     ],
     "note": "tooltip candidates derived from parenthesized commentary in CSP 0.3.1 main INIs; short label coverage is tracked separately"
   },
-  "scopeNote": "100% applies to dynamic short labels in CSP main config pages, not long tooltips/descriptions or all CM UI"
+  "scopeNote": "100% applies to dynamic short labels in CSP main config pages, not long tooltips/descriptions or all CM UI",
+  "release": {
+    "version": "1.0.0",
+    "tag": "v1.0.0",
+    "channel": "stable",
+    "date": "2026-12-24",
+    "binarySameAs": "csp031-zh-alpha12-20261224",
+    "stableMilestone": "CSP 0.3.1 dynamic short labels 1330/1330 incl VR and triple-screen; not full-software localization",
+    "knownLimits": "long tooltip descriptions 99/536 candidates, 16.64% by characters; CSP 0.3.2 preview unverified"
+  }
 }

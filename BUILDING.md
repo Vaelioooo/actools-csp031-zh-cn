@@ -46,7 +46,7 @@
   /p:CustomBeforeMicrosoftCommonTargets=F:\...\inject.targets /m /nologo /v:minimal
 ```
 
-本机最终编译退出码 0，产物 `AcManager\bin\x86\Release\Content Manager.exe` 5,230,080 bytes（SHA-256 `548092e00574867d96b5912690eb80064f0d98510f14c17f6c9379e37c465e26`）。大量 MSB3884/CS0649 警告不阻断。注意 `AppStrings.Designer.cs` 是构建生成物，新增 resx 键时须让生成器更新，或像本次一样补齐对应静态属性；补丁已含生成后的版本。
+本机最终编译退出码 0，产物 `AcManager\bin\x86\Release\Content Manager.exe` 5,230,080 bytes（SHA-256 `693f83985372a329ae5317b2c7c76b585ce826fe9a40d83dd8d5b14a2a47560d`（v1.0.0，与 alpha12 二进制相同））。大量 MSB3884/CS0649 警告不阻断。注意 `AppStrings.Designer.cs` 是构建生成物，新增 resx 键时须让生成器更新，或像本次一样补齐对应静态属性；补丁已含生成后的版本。
 
 ## 隔离启动与中文加载
 
@@ -58,5 +58,5 @@
 ## 已知复现边界
 
 - 只能复现公开源码基线版本；不能复现官方 0.8.2895.40668 的闭源部分。
-- 本次翻译层为 alpha（覆盖率有限）。增量补丁不含只差一个文件末尾换行的 `ControllerDefinitionsDialog.xaml.cs` 改动。
+- v1.0.0 的 CSP 动态短标签已全量覆盖，长说明仍部分覆盖。增量补丁不含只差一个文件末尾换行的 `ControllerDefinitionsDialog.xaml.cs` 改动。
 - 本地实测用隔离副本与真实数据的只读/复制集，没有替换原版安装。用户正式使用前自行备份并保留回滚目录。

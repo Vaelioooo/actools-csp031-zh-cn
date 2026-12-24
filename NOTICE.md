@@ -10,7 +10,7 @@
 
 ## 本仓库相对 Janlhin 基线的增量（如实列出）
 
-1. 新增 `AcManager.Tools/Objects/CspChineseUi.cs`：对 CSP 配置页的动态短标签与部分设置说明提供显式中文映射；目前 alpha，只覆盖 CSP 0.3.1 build 4302 文本的一部分，未匹配内容继续显示英文。
+1. 新增 `AcManager.Tools/Objects/CspChineseUi.cs`：对 CSP 配置页的动态短标签与部分设置说明提供显式中文映射；当前版本 v1.0.0：CSP 0.3.1 build 4302 动态短标签已全量覆盖，长说明仍部分覆盖；未匹配内容继续显示英文。
 2. `PythonAppConfigValue` / `PythonAppConfigSection`：把来自 `extension/config/*.ini` 的展示标签与节名交给上述词典；不修改用户 INI，不包含或分发 CSP 文件。
 3. `LocaleHelper`、`SettingsHolder.Locale`：优先加载 unpacked `Locales/zh-CN/*.resx`，避免旧 pak 覆盖新条目；修复自定义语言加载细节。
 4. `AppStrings.resx` 及资源表增补：为 CM 自身少量 CSP/安装页文案补翻译。对应中文导出存于 `locales/zh-CN/`。
@@ -25,4 +25,4 @@
 
 ## 商标与免责声明
 
-Assetto Corsa 及相关商标归 Kunos Simulazioni 所有；Content Manager/AcTools 归原作者，CSP 归其作者。本项目仅用于学习、备份与本地化研究，按 Ms-PL 照原样提供，不附带任何明示或默示担保；使用修改版造成的数据丢失、防作弊/在线兼容问题或更新失败由用户自行承担。请不要将实验版用于绕过授权、付费内容或在线作弊。
+Assetto Corsa 及相关商标归 Kunos Simulazioni 所有；Content Manager/AcTools 归原作者，CSP 归其作者。本项目仅用于学习、备份与本地化研究，按 Ms-PL 照原样提供，不附带任何明示或默示担保；使用修改版造成的数据丢失、防作弊/在线兼容问题或更新失败由用户自行承担。请不要将本版本用于绕过授权、付费内容或在线作弊。
