@@ -10,7 +10,7 @@
 
 ## 本仓库相对 Janlhin 基线的增量（如实列出）
 
-1. 新增 `AcManager.Tools/Objects/CspChineseUi.cs`：对 CSP 配置页的动态短标签与部分设置说明提供显式中文映射；当前版本 v1.0.0：CSP 0.3.1 build 4302 动态短标签已全量覆盖，长说明仍部分覆盖；未匹配内容继续显示英文。
+1. 新增 `AcManager.Tools/Objects/CspChineseUi.cs`：对 CSP 配置页的动态短标签与部分设置说明提供显式中文映射；当前版本 v1.1.0：CSP 0.3.1 build 4302 动态短标签已全量覆盖，长说明已覆盖 176/536 条（27.98% 字符），仍部分覆盖；未匹配内容继续显示英文。
 2. `PythonAppConfigValue` / `PythonAppConfigSection`：把来自 `extension/config/*.ini` 的展示标签与节名交给上述词典；不修改用户 INI，不包含或分发 CSP 文件。
 3. `LocaleHelper`、`SettingsHolder.Locale`：优先加载 unpacked `Locales/zh-CN/*.resx`，避免旧 pak 覆盖新条目；修复自定义语言加载细节。
 4. `AppStrings.resx` 及资源表增补：为 CM 自身少量 CSP/安装页文案补翻译。对应中文导出存于 `locales/zh-CN/`。

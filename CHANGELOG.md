@@ -1,3 +1,11 @@
+## v1.1.0 — 2026-12-24
+
+- 长说明/悬浮提示第二批：一次性补齐 9 个页面共 77 条工具提示，涵盖启动画面、车辆仪表、音乐、颈部视角、灯光、轮胎特效、智能阴影、手柄与 Extra FX。
+- 解析词典 1206 → 1283 条；动态短标签仍为 1330/1330＝100%（本版只增长说明，不改变短标签口径）。
+- 长说明候选覆盖 99 → 176 / 536；按字符 6878/41335 → 11564/41335＝27.98%。其中 splashscreen 7/7、car_instruments 6/6、music 9/9、neck 12/12、lighting_fx 10/10、tyres_fx 10/10、smart_shadows 9/9、gamepad_fx 8/8、extra_fx 13/13 的现有长说明已全部覆盖。
+- x86 运行时反射确认 Hold right mouse button and move mouse、Light bouncing off track surfaces back up, only for configured tracks、Adds a bit of extra time to loading first time car is loaded, after that new more accurate shadow will be cached 生效，未匹配长文本继续回退英文。
+- 新 exe SHA-256 `ef0addd43ce2556a03805ab260f533399c114398326ab52ad7f1336487626488`；完整补丁对干净上游基线 git apply --check 通过。仍不是整款软件全面汉化，剩余长说明会继续按页面推进。
+
 ## v1.0.0 — 2026-12-24
 
 - 首个正式版本号：从 `csp031-zh-alpha12-20261224` 升级为 `v1.0.0`，发布与文档不再带 alpha 标记。

@@ -721,12 +721,12 @@ index 7ec8f50..ec67b36 100644
 -</ResourceDictionary>
 \ No newline at end of file
 +</ResourceDictionary>
-diff --git a/AcManager.Tools/Objects/CspChineseUi.csdiff --git a/AcManager.Tools/Objects/CspChineseUi.csdiff --git a/AcManager.Tools/Objects/CspChineseUi.csdiff --git a/AcManager.Tools/Objects/CspChineseUi.csdiff --git a/AcManager.Tools/Objects/CspChineseUi.csdiff --git a/AcManager.Tools/Objects/CspChineseUi.csdiff --git a/AcManager.Tools/Objects/CspChineseUi.csdiff --git a/AcManager.Tools/Objects/CspChineseUi.cs b/AcManager.Tools/Objects/CspChineseUi.cs
+diff --git a/AcManager.Tools/Objects/CspChineseUi.csdiff --git a/AcManager.Tools/Objects/CspChineseUi.csdiff --git a/AcManager.Tools/Objects/CspChineseUi.csdiff --git a/AcManager.Tools/Objects/CspChineseUi.csdiff --git a/AcManager.Tools/Objects/CspChineseUi.csdiff --git a/AcManager.Tools/Objects/CspChineseUi.csdiff --git a/AcManager.Tools/Objects/CspChineseUi.csdiff --git a/AcManager.Tools/Objects/CspChineseUi.csdiff --git a/AcManager.Tools/Objects/CspChineseUi.cs b/AcManager.Tools/Objects/CspChineseUi.cs
 new file mode 100644
-index 0000000..15e8a1b 100644
+index 0000000..1a16d8a 100644
 --- /dev/null
 +++ b/AcManager.Tools/Objects/CspChineseUi.cs
-@@ -0,0 +1,1262 @@
+@@ -0,0 +1,1344 @@
 +﻿using System;
 +using System.Collections.Generic;
 +using System.Globalization;
@@ -1953,6 +1953,88 @@ index 0000000..15e8a1b 100644
 +            { @"Set to 0 to disable chat shortcuts", @"设为 0 可禁用聊天快捷键" },
 +            { @"For non-linear control", @"用于非线性控制" },
 +            { @"Increased margin reduces post-processing issues on edges", @"增大边距可减少边缘处的后处理问题" },
++            { @"With this option, you can be sure you won’t see spa92 images if picked Spa racing track;
++however, it only works if you don’t rename your screenshots", @"启用后，即使选择 Spa 赛道，也可确保不会看到 spa92 的图片；但仅当你不重命名截图时才有效" },
++            { @"Sync analog speedometers with driveshaft speed rather than use absolute car speed", @"让模拟速度表根据传动轴转速而非车辆绝对速度来同步" },
++            { @"Simulates impulse tachometers for some cars, usually old racing cars", @"为部分车辆模拟脉冲式转速表，常见于老式赛车" },
++            { @"Only applies to modern street cars", @"仅适用于现代民用街车" },
++            { @"Turn signals will activate automatically with RPM below this value", @"转速低于此值时自动开启转向灯" },
++            { @"Turn signals will activate automatically with speed below this value", @"车速低于此值时自动开启转向灯" },
++            { @"Lua expression, in pixels", @"Lua 表达式，单位为像素" },
++            { @"A regular CSP filter, with “?” for anything", @"常规 CSP 过滤器，“?”可匹配任意内容" },
++            { @"Access currently playing track directly from Assetto Corsa instead of using a separate process, faster and with more information", @"直接从 Assetto Corsa 访问当前播放的曲目，无需独立进程，速度更快且信息更丰富" },
++            { @"Capture audio of the process playing music, not the entire system", @"仅捕获播放音乐的进程音频，而非整个系统的声音" },
++            { @"Doesn’t affect spectrum", @"不影响频谱" },
++            { @"For now, only affects Internet Radio app, works the best with FFmpeg player backend", @"目前仅影响网络电台应用，搭配 FFmpeg 播放器后端效果最佳" },
++            { @"If not excluded, they have the lowest priority", @"若不排除，它们的优先级最低" },
++            { @"Might slow things down a bit, but help with audio sources with poor media integration", @"可能会稍微降低速度，但有助于改善媒体集成较差的音频源" },
++            { @"With this option, known browsers have lower priority than unknown sources, such as some music players I'm not aware of", @"启用后，已知浏览器的优先级低于未知音源，例如我尚未了解的一些音乐播放器" },
++            { @"Log messages from plugin are prefixed with “[libcurrentlyplaying]”", @"插件日志消息会加上“[libcurrentlyplaying]”前缀" },
++            { @"Set to 0 to disable Neck FX", @"设为 0 可禁用 Neck FX" },
++            { @"Including Real Head Motion", @"包括 Real Head Motion" },
++            { @"Cosine, aka dot product", @"余弦值，即点积" },
++            { @"Without this option, horizon lock would align camera with actual horizon", @"若不启用此选项，地平线锁定会让相机与真实地平线对齐" },
++            { @"Defined by slow influence", @"由慢速影响所决定" },
++            { @"Hold right mouse button and move mouse", @"按住鼠标右键并移动鼠标" },
++            { @"Horizontal and vertical", @"水平与垂直灵敏度" },
++            { @"Also makes camera turn whole 180° to look straight back", @"还会让相机旋转整整 180° 以正向后看" },
++            { @"To edit angle for glancing left and right, to go Settings/Assetto Corsa/View", @"要编辑左右瞥视的角度，请前往 设置/Assetto Corsa/视角" },
++            { @"For RHM", @"用于 RHM" },
++            { @"Hold left mouse button and move mouse", @"按住鼠标左键并移动鼠标" },
++            { @"To save FPS, you can have only limited number of cars casting light", @"为节省帧率，可限制投射灯光的光源车辆数量" },
++            { @"Collapse all headlights and brakelights by default", @"默认合并所有前照灯和制动灯" },
++            { @"Turn both headlights into one while driving in first person view", @"第一人称驾驶时将两个前照灯合并为一个" },
++            { @"Expensive", @"非常消耗性能" },
++            { @"With zero, selected car wouldn’t cast shadows as well", @"设为 0 时，所选车辆也不会投射阴影" },
++            { @"Or without a focused car, like with free or track camera", @"或没有焦点车辆时，例如自由视角或赛道视角" },
++            { @"Selected car is always in high resolution;
++reduces range of track lights shadows;
++also might look worse", @"所选车辆始终使用高分辨率；
++会缩短赛道灯光阴影的覆盖范围；
++画面也可能变差" },
++            { @"If disabled, forces all shadows to operate in static mode", @"禁用后，所有阴影都会被强制以静态模式运行" },
++            { @"Very expensive", @"非常消耗性能" },
++            { @"Number of closest cars casting detailed shadows instead of using a single call with LOD D or collider mesh", @"为最近的若干车辆生成细节阴影，而非统一以 LOD D 或碰撞体网格进行一次调用" },
++            { @"Adds a bit of extra time to loading first time car is loaded, after that new more accurate shadow will be cached", @"首次加载车辆时会增加一点加载时间，之后会更准确地缓存新阴影" },
++            { @"0% is the more accurate value", @"0% 是更准确的数值" },
++            { @"Takes sun light and shadows into account to allow more light to get under the car when sun is low", @"把阳光和阴影考虑在内，让太阳较低时更多光线能照到车底" },
++            { @"Take dynamic lights into account if dynamic shadows are disabled", @"在禁用动态阴影时也考虑动态灯光" },
++            { @"Take dynamic lights into account if dynamic shadows are enabled", @"在启用动态阴影时也考虑动态灯光" },
++            { @"Requires Extra FX", @"需要 Extra FX" },
++            { @"Helps with shadows on uneven surfaces if projection is not available, only affects player’s car as the one most likely to be on an uneven surface", @"投影不可用时有助于改善不平地面上的阴影，仅影响玩家的车辆，因为它最可能处于不平整路面上" },
++            { @"Based on Y component aka cosine between it and vertical line", @"基于 Y 分量，即它与垂直线之间的余弦值" },
++            { @"Adds a bit of glare for distant lights, experimental, might not work well with all cars", @"为远处车灯添加少量眩光，实验性功能，未必对所有车辆都有效" },
++            { @"Only applies when temperatures are around 300 °C", @"仅当温度约为 300 °C 时适用" },
++            { @"Set to 0 to disable Smart Shadows extension", @"设为 0 可禁用智能阴影扩展" },
++            { @"Of course, only accurate shadows are the ones with 100% opacity, but if for some reason you need to tweak them, here’s the parameter", @"当然，只有 100% 不透明度的阴影才准确；不过如果你确实需要微调，可调整此参数" },
++            { @"Actual distance might be limited if resolution is set too low", @"如果分辨率设得过低，实际距离可能会受限" },
++            { @"Smaller values increase details in distance in exchange for details nearby", @"较小的值会增加远处的细节，代价是牺牲附近细节" },
++            { @"For exterior, distance will be reduced if camera is close to a car", @"对于车外视角，如果相机靠近车辆，距离会缩短" },
++            { @"Increase to make transition sharper increasing effective shadow resolution", @"增大该值会让过渡更锐利，从而提高有效阴影分辨率" },
++            { @"If not used, shadows don’t change with camera rotation", @"若不使用，阴影不会随相机旋转而变化" },
++            { @"Also adds shadows in mirrors and reflections", @"还会为后视镜和反射画面添加阴影" },
++            { @"For certain cars only", @"仅对某些车辆有效" },
++            { @"Switch to 60 Hz refresh rate for smoother rumble feel", @"切换至 60 Hz 刷新率，让震动手感更顺滑" },
++            { @"Lua scripts can redefine the way light bar and LEDs work even with this option disabled", @"即使禁用此选项，Lua 脚本仍可重新定义灯条和 LED 的工作方式" },
++            { @"Try to block Steam Input turning complex controllers into simple Xbox-compatible ones, alternatively disable Steam Input in Assetto Corsa settings in Steam", @"尝试阻止 Steam Input 将复杂手柄变成简单的 Xbox 兼容手柄，或者在 Steam 的 Assetto Corsa 设置中禁用 Steam Input" },
++            { @"If active with gamepad controller mode, but without DualSense controllers, loading might be slower. If not active, you need to switch to DualSense controller type in controller settings in CM.", @"如果启用手柄控制器模式但未连接 DualSense 手柄，加载可能变慢；若不启用，则需要在 CM 的控制器设置中选择 DualSense 控制器类型" },
++            { @"Reassign buttons for usual comfortable car controls with gyro", @"借助陀螺仪重新映射按键，以常规舒适方式控制车辆" },
++            { @"Show things like active hazard lights on light bar as well", @"还在灯条上显示危险报警灯等状态" },
++            { @"Use background colors when in replay", @"回放时使用背景颜色" },
++            { @"Lua scripts can redefine pad use", @"Lua 脚本可以重新定义触摸板的用法" },
++            { @"Set to 0 to disable Extra FX", @"设为 0 可禁用 Extra FX" },
++            { @"Be aware, it’s a major performance hit", @"注意，这会对性能造成很大影响" },
++            { @"Very experimental. For now, only SSLR and temporal upscalers are really functional. A few more effects will be available soon.", @"非常实验性。目前只有 SSLR 和时序上采样器真正可用，不久后会提供更多特效。" },
++            { @"Might affect performance in strange ways", @"可能会以异常方式影响性能" },
++            { @"Helps to reduce banding", @"有助于减少色带" },
++            { @"Temporary option for comparison, will be removed soon", @"用于对比的临时选项，很快会被移除" },
++            { @"Works better if divisible by 4", @"能被 4 整除时效果更好" },
++            { @"At the moment, noisy in some places", @"目前在某些地方会出现噪点" },
++            { @"For open wheelers", @"用于开轮赛车" },
++            { @"Require configuring in car or track config", @"需要在车辆或赛道配置中进行设置" },
++            { @"Light bouncing off track surfaces back up, only for configured tracks", @"光线从赛道表面反弹回上方，仅适用于已配置的赛道" },
++            { @"Light bouncing off cars onto surrounding geometry", @"光线从车辆反射到周围几何物体上" },
++            { @"Distance multiplier for distant blur", @"远处模糊的距离倍率" },
 +            // Range/flag help generated by CSP. These are tooltip-only, never parsed back.
 +            { @"1 or 0", @"1 为开启，0 为关闭" },
 +            { @"1 or 0; new", @"1 为开启，0 为关闭（新增）" },
