@@ -46,7 +46,7 @@
   /p:CustomBeforeMicrosoftCommonTargets=F:\...\inject.targets /m /nologo /v:minimal
 ```
 
-本机最终编译退出码 0，产物 `AcManager\bin\x86\Release\Content Manager.exe` 5,230,080 bytes（SHA-256 `8a5d86c72a6c0bc0f1c9e9967b52c9519bcc2e05bba2da103db72a985a8f1431`）。大量 MSB3884/CS0649 警告不阻断。注意 `AppStrings.Designer.cs` 是构建生成物，新增 resx 键时须让生成器更新，或像本次一样补齐对应静态属性；补丁已含生成后的版本。
+本机最终编译退出码 0，产物 `AcManager\bin\x86\Release\Content Manager.exe` 5,230,080 bytes（SHA-256 `517152bb9bc4638fe301a1d69f9d9ed803a8fbd3a07f81f75a08b5c87f903def`）。大量 MSB3884/CS0649 警告不阻断。注意 `AppStrings.Designer.cs` 是构建生成物，新增 resx 键时须让生成器更新，或像本次一样补齐对应静态属性；补丁已含生成后的版本。
 
 ## 隔离启动与中文加载
 

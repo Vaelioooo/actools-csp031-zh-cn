@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-24T15:00:00+08:00",
+  "checkedAt": "2026-12-24T15:04:00+08:00",
   "isolatedApp": {
     "files": 66,
     "latestBuildExactMatch": true,
-    "exeSha256": "8a5d86c72a6c0bc0f1c9e9967b52c9519bcc2e05bba2da103db72a985a8f1431",
+    "exeSha256": "517152bb9bc4638fe301a1d69f9d9ed803a8fbd3a07f81f75a08b5c87f903def",
     "exeBytes": 5230080
   },
   "rollbackDrill": {
@@ -44,5 +44,15 @@
     "labelOccurrencesTotal": 1330,
     "percent": 36.8,
     "note": "coverage measured against currently installed CSP 0.3.1 config INIs; not a claim of complete translation"
+  },
+  "localization": {
+    "dictionaryExactEntries": 395,
+    "totalLabelOccurrences": 1330,
+    "coveredLabelOccurrences": 610,
+    "coveragePercent": 45.86,
+    "generalCovered": 132,
+    "generalTotal": 210,
+    "generalCoveragePercent": 62.86,
+    "fallbackVerified": "unmatched input returned unchanged"
   }
 }
