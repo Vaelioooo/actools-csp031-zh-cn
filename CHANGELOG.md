@@ -1,3 +1,11 @@
+## csp031-zh-alpha7-20261224
+
+- 新增 AI 新行为（new_behaviour）46 条动态标签：AI 抓地力/换挡/发车轨迹、雨天避让、稀疏发车网格、AI 样条缓存、冷却/退赛/助推与弹性平衡设置等。
+- 新增小型优化（small_tweaks）45 条：在线车牌姓名、VR 车手/方向盘、TTS 聊天与引擎、后台暂停、设置排序、车型材质、OBS 音频、TrackIR 替代实现、音量按钮、驾驶员模型等。
+- 精确词典 617 → 708 条；本机 CSP 0.3.1 build 4302 标签出现覆盖率 832/1330 → 923/1330 = 69.40%。
+- 两个页面补齐：new_behaviour 53/53（100%），small_tweaks 51/51（100%）。x86 运行时反射确认 Avoid puddles、Go through pits if taken a lot of damage、Disable restarting session、Eyes position (relative to neck node 生效，未匹配项继续回退英文。
+- 新 exe SHA-256 `cf92bd38ec60d7f14288ae191d2e733c9e1d31d13e009ef7d440ba87641c7006`；完整补丁重新生成并对干净上游基线 git apply --check 通过。
+
 ## csp031-zh-alpha6-20261224
 
 - 新增 Graphics: Adjustments 77 条动态标签（Density、DLSS preset、Foveated、LOD 倍率、MSAA 解析、Extra FX 集成等）和 UI: General 67 条（手柄集成、隐藏 HUD/图标、界面缩放、新菜单/任务栏、AC/调试应用等）。

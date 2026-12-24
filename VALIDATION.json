@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-24T17:27:00+08:00",
+  "checkedAt": "2026-12-24T20:40:00+08:00",
   "isolatedApp": {
     "files": 66,
     "latestBuildExactMatch": true,
-    "exeSha256": "107b3294584ff761449c30169dd53aa4dc10b86a1d9fe46c5d021ac38bf6e910",
+    "exeSha256": "cf92bd38ec60d7f14288ae191d2e733c9e1d31d13e009ef7d440ba87641c7006",
     "exeBytes": 5230080
   },
   "rollbackDrill": {
@@ -29,34 +29,34 @@
   "translationProbe": {
     "host": "Windows PowerShell x86 reflection",
     "samplesPassed": [
-      "Foveated -> 注视点渲染",
-      "Custom DLSS DLL -> 自定义 DLSS DLL",
-      "Extra sharp -> 额外锐化",
-      "New taskbar -> 新任务栏",
-      "Python profiler -> Python 性能分析器"
+      "Avoid puddles -> 避开积水",
+      "Go through pits if taken a lot of damage -> 受损严重时驶入维修区",
+      "Disable restarting session -> 禁止重新开始当前赛段",
+      "Eyes position (relative to neck node -> 眼睛位置（相对于颈部节点",
+      "zz-untranslated-control"
     ],
     "unknownPassthrough": "zz-untranslated-control"
   },
   "coverage": {
-    "dictionaryExactEntries": 617,
+    "dictionaryExactEntries": 708,
     "plusRegexPatterns": true,
-    "labelOccurrencesCovered": 832,
+    "labelOccurrencesCovered": 923,
     "labelOccurrencesTotal": 1330,
-    "percent": 62.56,
+    "percent": 69.4,
     "note": "coverage measured against currently installed CSP 0.3.1 config INIs; not a claim of complete translation"
   },
   "localization": {
-    "dictionaryExactEntries": 617,
+    "dictionaryExactEntries": 708,
     "totalLabelOccurrences": 1330,
-    "coveredLabelOccurrences": 832,
-    "coveragePercent": 62.56,
+    "coveredLabelOccurrences": 923,
+    "coveragePercent": 69.4,
     "generalCovered": 210,
     "generalTotal": 210,
     "generalCoveragePercent": 100.0,
     "fallbackVerified": "unmatched input returned unchanged",
     "newlyCompletedPages": {
-      "Graphics: Adjustments": "120/120",
-      "UI: General": "75/75"
+      "new_behaviour": "53/53",
+      "small_tweaks": "51/51"
     }
   },
   "cspCompatibility": {
@@ -67,8 +67,8 @@
       "topLevelIni": 56,
       "distinctLabels": 1075,
       "labelOccurrences": 1330,
-      "coveredOccurrences": 832,
-      "coveragePercent": 62.56,
+      "coveredOccurrences": 923,
+      "coveragePercent": 69.4,
       "general": "210/210",
       "byteIdenticalMainIni": 41,
       "byteDifferentButLabelEquivalent": 15
@@ -76,8 +76,8 @@
     "0.3.1": {
       "status": "runtime-verified",
       "labelOccurrences": 1330,
-      "coveredOccurrences": 832,
-      "coveragePercent": 62.56
+      "coveredOccurrences": 923,
+      "coveragePercent": 69.4
     },
     "0.3.2": {
       "status": "not-verified",
