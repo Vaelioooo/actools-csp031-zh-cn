@@ -1,3 +1,10 @@
+## csp031-zh-alpha12-20261224
+
+- 长说明/悬浮提示专项第二批：按页面做低风险快速收尾，新增 48 条映射（44 条实际译文，加 F3/F5/F6/F7 四个本就不需翻译的键名）。覆盖 weather_fx、reflections_fx、grass_fx、taskbar、surfaces_fx、skidmarks_fx、windscreen_fx、freer_camera、triple_custom、g27_lights、chat_shortcuts、chaser_camera、custom_rendering_modes 共 13 个小页面的剩余提示。
+- 解析词典 1158 → 1206 条；动态短标签仍为 1330/1330＝100%（本批不改变短标签口径）。长说明候选覆盖 51 → 99 / 536；按字符 4483/41335 → 6878/41335＝16.64%。不把 4 个保留原样的键名冒充译文。
+- x86 运行时反射验证 Only approximate→仅为近似值、Set to 0 to disable Grass FX→设为 0 可禁用 Grass FX、Might crash when activating free camera…→在仅回放的场次中启用自由相机可能导致崩溃，原因尚不明确 等译文生效；未匹配文本继续回退英文。
+- 新 exe SHA-256 `693f83985372a329ae5317b2c7c76b585ce826fe9a40d83dd8d5b14a2a47560d`；完整补丁重新生成并对干净上游基线 git apply --check 通过。
+
 ## csp031-zh-alpha11-20261224
 
 - 按用户要求，把先前暂缓的 VR 与三联屏自定义短标签全部补回：vr_tweaks 97 条不同标签（110 次出现，含同键多上下文）、triple_custom 11 条（16 次出现）。

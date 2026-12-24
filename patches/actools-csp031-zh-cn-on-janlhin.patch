@@ -721,12 +721,12 @@ index 7ec8f50..ec67b36 100644
 -</ResourceDictionary>
 \ No newline at end of file
 +</ResourceDictionary>
-diff --git a/AcManager.Tools/Objects/CspChineseUi.csdiff --git a/AcManager.Tools/Objects/CspChineseUi.csdiff --git a/AcManager.Tools/Objects/CspChineseUi.csdiff --git a/AcManager.Tools/Objects/CspChineseUi.csdiff --git a/AcManager.Tools/Objects/CspChineseUi.csdiff --git a/AcManager.Tools/Objects/CspChineseUi.csdiff --git a/AcManager.Tools/Objects/CspChineseUi.cs b/AcManager.Tools/Objects/CspChineseUi.cs
+diff --git a/AcManager.Tools/Objects/CspChineseUi.csdiff --git a/AcManager.Tools/Objects/CspChineseUi.csdiff --git a/AcManager.Tools/Objects/CspChineseUi.csdiff --git a/AcManager.Tools/Objects/CspChineseUi.csdiff --git a/AcManager.Tools/Objects/CspChineseUi.csdiff --git a/AcManager.Tools/Objects/CspChineseUi.csdiff --git a/AcManager.Tools/Objects/CspChineseUi.csdiff --git a/AcManager.Tools/Objects/CspChineseUi.cs b/AcManager.Tools/Objects/CspChineseUi.cs
 new file mode 100644
-index 0000000..18a097a 100644
+index 0000000..15e8a1b 100644
 --- /dev/null
 +++ b/AcManager.Tools/Objects/CspChineseUi.cs
-@@ -0,0 +1,1212 @@
+@@ -0,0 +1,1262 @@
 +﻿using System;
 +using System.Collections.Generic;
 +using System.Globalization;
@@ -1903,6 +1903,56 @@ index 0000000..18a097a 100644
 +            { @"Free camera", @"自由镜头" },
 +            { @"Start camera", @"发车镜头" },
 +            { @"Show driver names in all camera modes", @"在所有视角模式下显示车手姓名" },
++            { @"Script controlling weather appearance, such as lighting and clouds", @"控制天气外观（如光照和云层）的脚本" },
++            { @"Makes car paints at night a bit more tolerable", @"让夜间车漆看起来更顺眼一些" },
++            { @"Assetto Corsa already does that, but it does that for more than just first person view;
++enable this option to enable chromatic aberration in all cameras but first person view", @"Assetto Corsa 原本就有此效果，但作用范围不止第一人称视角；
++启用后，将在除第一人称外的所有相机中开启色差效果" },
++            { @"Makes one face per frame feel like six", @"每帧只更新一个面，观感却像六个面都已更新" },
++            { @"With physically-based sampling large cubemaps can make things slow and mess up shading", @"使用基于物理的采样时，大型立方体贴图可能导致卡顿并破坏着色效果" },
++            { @"Improves loading speed, reduces VRAM and RAM consumption", @"提高加载速度，并降低显存和内存占用" },
++            { @"Set to 0 to disable Grass FX", @"设为 0 可禁用 Grass FX" },
++            { @"Might slightly increase loading speed and decrease RAM and VRAM consumption", @"可能略微提高加载速度，并降低内存与显存占用" },
++            { @"Negatively affects performance", @"会对性能产生负面影响" },
++            { @"Set to 0 to disable car instruments extension", @"设为 0 可禁用车辆仪表扩展" },
++            { @"There will be no way to get them back until you disable this option", @"禁用此选项前将无法找回这些应用" },
++            { @"If you disable this option, keep in mind you can switch taskbar on and off using Alt+H hotkey", @"如果禁用此选项，请记住仍可用 Alt+H 快捷键开关任务栏" },
++            { @"Set to 0 to disable new loading screen", @"设为 0 可禁用新版加载画面" },
++            { @"Cut out all those trash symbols people use to mess with sorting", @"剔除有人用来干扰排序的各种垃圾符号" },
++            { @"Show some hints about some of CSP features", @"显示一些关于 CSP 功能的提示" },
++            { @"Those bcrN.jpg files in tracks’ ui folders", @"赛道 ui 文件夹中的那些 bcrN.jpg 文件" },
++            { @"Only approximate", @"仅为近似值" },
++            { @"Set to 0 to disable Surfaces FX", @"设为 0 可禁用 Surfaces FX" },
++            { @"Select street tyres instead of semislicks on rally tracks", @"在拉力赛道上选择街胎而非半热熔胎" },
++            { @"If disabled, ice physics only applies to tracks with explicitly configured SurfacesFX surface types", @"禁用后，冰面物理效果只对明确配置了 SurfacesFX 表面类型的赛道生效" },
++            { @"Helps to smooth things out on gravel", @"有助于让砂石路面的反馈更平顺" },
++            { @"Alters base FFB", @"会改变基础力反馈" },
++            { @"Set to 0 to disable Skidmarks FX", @"设为 0 可禁用 Skidmarks FX" },
++            { @"Subsequent bits wipe out previous bits to improve the way skidmarks look when overlapping", @"后续标记会抹除先前的标记，让胎痕重叠时更自然" },
++            { @"Marks from older sessions will be slightly faded", @"较早场次留下的胎痕会略微变淡" },
++            { @"Always enabled with new implementation", @"使用新实现时始终启用" },
++            { @"Stores skidmarks in skidmarks.obj in track folder during loading", @"加载时将胎痕数据存入赛道文件夹中的 skidmarks.obj" },
++            { @"Set to 0 to disable Windscreen FX extension", @"设为 0 可禁用 Windscreen FX 扩展" },
++            { @"Higher values make shadows more noisy, lower values — steppy", @"数值越高，阴影噪点越多；数值越低，过渡越生硬" },
++            { @"Because of how DLSS and other temporal upscalers are working, it’ll look really messy", @"由于 DLSS 等时域放大器的运作方式，画面会显得非常凌乱" },
++            { @"Might help if you find reflections too distractive, at 1% renders reflections in slightly lower resolution and applies FXAA", @"如果觉得反射太干扰视线，可以试试；设为 1% 时会以略低分辨率渲染反射并应用 FXAA" },
++            { @"Add reflections to windscreens of cars viewed from outside", @"为从车外看到的车辆挡风玻璃添加反射" },
++            { @"Set to 0 to disable Freer Camera", @"设为 0 可禁用自由相机" },
++            { @"Use photo mode to activate it and make some cool screenshots", @"使用拍照模式激活它，拍摄一些精彩截图" },
++            { @"Might crash when activating free camera in a replay-only session, still not clear why", @"在仅回放的场次中启用自由相机可能导致崩溃，原因尚不明确" },
++            { @"As usual, 0% is for immediate switch", @"和往常一样，0% 表示立即切换" },
++            { @"Set to 0 to disable Triple Tweaks", @"设为 0 可禁用三联屏优化" },
++            { @"Adds extra MIP bias for side splits", @"为侧屏分屏增加额外的 MIP 偏移" },
++            { @"F3", @"F3" },
++            { @"F5", @"F5" },
++            { @"F6", @"F6" },
++            { @"F7", @"F7" },
++            { @"By default only shown with cockpit, car or free camera", @"默认仅在座舱、车辆或自由相机视角下显示" },
++            { @"Set to 0 to disable graphic adjustments", @"设为 0 可禁用显示调整" },
++            { @"Algorithm for LEDs", @"LED 显示算法" },
++            { @"Set to 0 to disable chat shortcuts", @"设为 0 可禁用聊天快捷键" },
++            { @"For non-linear control", @"用于非线性控制" },
++            { @"Increased margin reduces post-processing issues on edges", @"增大边距可减少边缘处的后处理问题" },
 +            // Range/flag help generated by CSP. These are tooltip-only, never parsed back.
 +            { @"1 or 0", @"1 为开启，0 为关闭" },
 +            { @"1 or 0; new", @"1 为开启，0 为关闭（新增）" },

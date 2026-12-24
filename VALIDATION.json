@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-24T20:48:10+0800",
+  "checkedAt": "2026-12-24T20:59:49+0800",
   "isolatedApp": {
     "files": 66,
     "latestBuildExactMatch": true,
-    "exeSha256": "a9ece733dd1f28999fc52f75a33e7c06b2145641344224a380d8eace1ffa9c2e",
+    "exeSha256": "693f83985372a329ae5317b2c7c76b585ce826fe9a40d83dd8d5b14a2a47560d",
     "exeBytes": 5230080
   },
   "rollbackDrill": {
@@ -29,13 +29,12 @@
   "translationProbe": {
     "host": "Windows PowerShell x86 reflection",
     "samplesPassed": [
-      "Sync pace with display -> 同步显示节奏",
-      "Passthrough -> 透视模式",
-      "Show driver names in all camera modes -> 在所有视角模式下显示车手姓名",
-      "Show details about car and track during loading -> 加载时显示车辆和赛道详情",
-      "Prevents cars from falling through the ground in when falling fast -> 防止车辆快速下落时穿地"
+      "Only approximate -> 仅为近似值",
+      "Set to 0 to disable Grass FX -> 设为 0 可禁用 Grass FX",
+      "Might crash when activating free camera in a replay-only session, still not clear why -> 在仅回放的场次中启用自由相机可能导致崩溃，原因尚不明确",
+      "Increased margin reduces post-processing issues on edges -> 增大边距可减少边缘处的后处理问题"
     ],
-    "unknownPassthrough": "zz-untranslated-control"
+    "unknownPassthrough": "zz-untranslated-long-control"
   },
   "coverage": {
     "dictionaryExactEntries": 1158,
@@ -89,17 +88,37 @@
       "reason": "official public download endpoint returns HTML, not a preview archive; too many moving preview builds"
     }
   },
-  "dictionaryParsedEntries": 1158,
+  "dictionaryParsedEntries": 1206,
   "longDescriptions": {
     "candidateUnique": 536,
-    "coveredUnique": 51,
-    "addedUnique": 43,
-    "generalOccurrencesCovered": 45,
-    "generalOccurrencesTotal": 139,
-    "charsCovered": 4483,
+    "coveredUnique": 99,
+    "addedMappings": 48,
+    "addedTranslated": 44,
+    "identityKeys": [
+      "F3",
+      "F5",
+      "F6",
+      "F7"
+    ],
+    "charsCovered": 6878,
     "charsTotal": 41335,
-    "charCoveragePercent": 10.84,
-    "note": "tooltip candidates derived from parenthesized commentary before ; in CSP 0.3.1 main INIs; short label coverage is tracked separately"
+    "charCoveragePercent": 16.64,
+    "newlyCoveredPages": [
+      "weather_fx",
+      "reflections_fx",
+      "grass_fx",
+      "taskbar",
+      "surfaces_fx",
+      "skidmarks_fx",
+      "windscreen_fx",
+      "freer_camera",
+      "triple_custom",
+      "g27_lights",
+      "chat_shortcuts",
+      "chaser_camera",
+      "custom_rendering_modes"
+    ],
+    "note": "tooltip candidates derived from parenthesized commentary in CSP 0.3.1 main INIs; short label coverage is tracked separately"
   },
   "scopeNote": "100% applies to dynamic short labels in CSP main config pages, not long tooltips/descriptions or all CM UI"
 }
