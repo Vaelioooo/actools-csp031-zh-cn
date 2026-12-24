@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-24T20:45:00+08:00",
+  "checkedAt": "2026-12-24T20:55:00+08:00",
   "isolatedApp": {
     "files": 66,
     "latestBuildExactMatch": true,
-    "exeSha256": "2b7703871edd49b58e9c8297433e1062c19d76da3b8c68906ae94b1a59ca4bcd",
+    "exeSha256": "a52ea123e21f3f704ead13a2d9255fe58f66913231565892625a3cab0a4b315f",
     "exeBytes": 5230080
   },
   "rollbackDrill": {
@@ -29,36 +29,53 @@
   "translationProbe": {
     "host": "Windows PowerShell x86 reflection",
     "samplesPassed": [
-      "Soft particles -> 柔和粒子",
-      "Mouse wheel scrolling speed -> 鼠标滚轮滚动速度",
-      "Shutter speed -> 快门速度",
-      "Show loading progress on taskbar -> 在任务栏显示加载进度"
+      "Hide all spectators -> 隐藏所有观众",
+      "Use seasons -> 启用季节",
+      "Shadows opacity -> 阴影不透明度",
+      "Virtual mirror -> 虚拟后视镜",
+      "Verbose logging -> 详细日志"
     ],
     "unknownPassthrough": "zz-untranslated-control"
   },
   "coverage": {
-    "dictionaryExactEntries": 843,
+    "dictionaryExactEntries": 1007,
     "plusRegexPatterns": true,
-    "labelOccurrencesCovered": 1058,
+    "labelOccurrencesCovered": 1222,
     "labelOccurrencesTotal": 1330,
-    "percent": 79.55,
-    "note": "coverage measured against currently installed CSP 0.3.1 config INIs; not a claim of complete translation"
+    "percent": 91.88,
+    "note": "coverage measured against currently installed CSP 0.3.1 config INIs; not a claim of complete translation",
+    "remainingExcludedByPreference": {
+      "vr_tweaks": 97,
+      "triple_custom": 11
+    },
+    "nonDeferredPagesComplete": true
   },
   "localization": {
-    "dictionaryExactEntries": 843,
+    "dictionaryExactEntries": 1007,
     "totalLabelOccurrences": 1330,
-    "coveredLabelOccurrences": 1058,
-    "coveragePercent": 79.55,
+    "coveredLabelOccurrences": 1222,
+    "coveragePercent": 91.88,
     "generalCovered": 210,
     "generalTotal": 210,
     "generalCoveragePercent": 100.0,
     "fallbackVerified": "unmatched input returned unchanged",
-    "newlyCompletedPages": {
-      "particles_fx": "70/70",
-      "taskbar": "29/29",
-      "nice_screenshots": "42/42",
-      "splashscreen": "39/39"
-    }
+    "newlyCompletedPages": [
+      "track_adjustments",
+      "neck",
+      "smart_shadows",
+      "lighting_fx",
+      "tyres_fx",
+      "smart_mirror",
+      "music",
+      "skidmarks_fx",
+      "windscreen_fx",
+      "surfaces_fx",
+      "reflections_fx",
+      "grass_fx",
+      "weather_fx",
+      "freer_camera",
+      "ffb_tweaks"
+    ]
   },
   "cspCompatibility": {
     "0.3.0": {
@@ -68,8 +85,8 @@
       "topLevelIni": 56,
       "distinctLabels": 1075,
       "labelOccurrences": 1330,
-      "coveredOccurrences": 1058,
-      "coveragePercent": 79.55,
+      "coveredOccurrences": 1222,
+      "coveragePercent": 91.88,
       "general": "210/210",
       "byteIdenticalMainIni": 41,
       "byteDifferentButLabelEquivalent": 15
@@ -77,8 +94,8 @@
     "0.3.1": {
       "status": "runtime-verified",
       "labelOccurrences": 1330,
-      "coveredOccurrences": 1058,
-      "coveragePercent": 79.55
+      "coveredOccurrences": 1222,
+      "coveragePercent": 91.88
     },
     "0.3.2": {
       "status": "not-verified",

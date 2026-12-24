@@ -1,3 +1,11 @@
+## csp031-zh-alpha9-20261224
+
+- 收尾剩余非 VR 配置页：新增 164 条动态标签，精确词典 843 → 1007 条；覆盖率 1058/1330 → 1222/1330 = 91.88%。
+- 补齐 15 个配置页：track_adjustments（23）、neck（23）、smart_shadows（20）、lighting_fx（18）、tyres_fx（16）、smart_mirror（16）、music（12）、skidmarks_fx（9）、windscreen_fx（8）、surfaces_fx（8）、reflections_fx（4）、grass_fx（4）、weather_fx（1）、freer_camera（1）、ffb_tweaks（1）。这些页面按本机 CSP 0.3.1 build 4302 动态标签口径均已 100%。
+- 按用户先前明确约定，剩余仅 vr_tweaks（97 条）与 triple_custom（11 条）暂不翻译；不是遗漏，也不以英文占位冒充完成。长说明、提示与报错正文仍多数为英文，本次完成度指动态短标签。
+- x86 运行时反射确认 Hide all spectators、Use seasons、Shadows opacity、Virtual mirror、Verbose logging 生效，未翻译的 Progressive / zz-untranslated-control 原样回退。
+- 新 exe SHA-256 `a52ea123e21f3f704ead13a2d9255fe58f66913231565892625a3cab0a4b315f`；完整补丁重新生成并对干净上游基线 git apply --check 通过。
+
 ## csp031-zh-alpha8-20261224
 
 - 新增粒子特效（particles_fx）44 条：柔和粒子、阴影、热浪扭曲、半分辨率渲染、烟雾/碰撞碎片、刹车灯与轨迹等设置。
