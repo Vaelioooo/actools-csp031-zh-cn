@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-24T20:40:00+08:00",
+  "checkedAt": "2026-12-24T20:45:00+08:00",
   "isolatedApp": {
     "files": 66,
     "latestBuildExactMatch": true,
-    "exeSha256": "cf92bd38ec60d7f14288ae191d2e733c9e1d31d13e009ef7d440ba87641c7006",
+    "exeSha256": "2b7703871edd49b58e9c8297433e1062c19d76da3b8c68906ae94b1a59ca4bcd",
     "exeBytes": 5230080
   },
   "rollbackDrill": {
@@ -29,34 +29,35 @@
   "translationProbe": {
     "host": "Windows PowerShell x86 reflection",
     "samplesPassed": [
-      "Avoid puddles -> 避开积水",
-      "Go through pits if taken a lot of damage -> 受损严重时驶入维修区",
-      "Disable restarting session -> 禁止重新开始当前赛段",
-      "Eyes position (relative to neck node -> 眼睛位置（相对于颈部节点",
-      "zz-untranslated-control"
+      "Soft particles -> 柔和粒子",
+      "Mouse wheel scrolling speed -> 鼠标滚轮滚动速度",
+      "Shutter speed -> 快门速度",
+      "Show loading progress on taskbar -> 在任务栏显示加载进度"
     ],
     "unknownPassthrough": "zz-untranslated-control"
   },
   "coverage": {
-    "dictionaryExactEntries": 708,
+    "dictionaryExactEntries": 843,
     "plusRegexPatterns": true,
-    "labelOccurrencesCovered": 923,
+    "labelOccurrencesCovered": 1058,
     "labelOccurrencesTotal": 1330,
-    "percent": 69.4,
+    "percent": 79.55,
     "note": "coverage measured against currently installed CSP 0.3.1 config INIs; not a claim of complete translation"
   },
   "localization": {
-    "dictionaryExactEntries": 708,
+    "dictionaryExactEntries": 843,
     "totalLabelOccurrences": 1330,
-    "coveredLabelOccurrences": 923,
-    "coveragePercent": 69.4,
+    "coveredLabelOccurrences": 1058,
+    "coveragePercent": 79.55,
     "generalCovered": 210,
     "generalTotal": 210,
     "generalCoveragePercent": 100.0,
     "fallbackVerified": "unmatched input returned unchanged",
     "newlyCompletedPages": {
-      "new_behaviour": "53/53",
-      "small_tweaks": "51/51"
+      "particles_fx": "70/70",
+      "taskbar": "29/29",
+      "nice_screenshots": "42/42",
+      "splashscreen": "39/39"
     }
   },
   "cspCompatibility": {
@@ -67,8 +68,8 @@
       "topLevelIni": 56,
       "distinctLabels": 1075,
       "labelOccurrences": 1330,
-      "coveredOccurrences": 923,
-      "coveragePercent": 69.4,
+      "coveredOccurrences": 1058,
+      "coveragePercent": 79.55,
       "general": "210/210",
       "byteIdenticalMainIni": 41,
       "byteDifferentButLabelEquivalent": 15
@@ -76,8 +77,8 @@
     "0.3.1": {
       "status": "runtime-verified",
       "labelOccurrences": 1330,
-      "coveredOccurrences": 923,
-      "coveragePercent": 69.4
+      "coveredOccurrences": 1058,
+      "coveragePercent": 79.55
     },
     "0.3.2": {
       "status": "not-verified",

@@ -1,3 +1,11 @@
+## csp031-zh-alpha8-20261224
+
+- 新增粒子特效（particles_fx）44 条：柔和粒子、阴影、热浪扭曲、半分辨率渲染、烟雾/碰撞碎片、刹车灯与轨迹等设置。
+- 新增任务栏（taskbar）26 条、精美截图（nice_screenshots）34 条、加载画面（splashscreen）31 条。
+- 精确词典 708 → 843 条；本机 CSP 0.3.1 build 4302 标签出现覆盖率 923/1330 → 1058/1330 = 79.55%。
+- 四个页面补齐：particles_fx 70/70、taskbar 29/29、nice_screenshots 42/42、splashscreen 39/39（均 100%）。x86 运行时反射确认 Soft particles、Mouse wheel scrolling speed、Shutter speed、Show loading progress on taskbar 生效，未匹配项继续回退英文。
+- 新 exe SHA-256 `2b7703871edd49b58e9c8297433e1062c19d76da3b8c68906ae94b1a59ca4bcd`；完整补丁重新生成并对干净上游基线 git apply --check 通过。
+
 ## csp031-zh-alpha7-20261224
 
 - 新增 AI 新行为（new_behaviour）46 条动态标签：AI 抓地力/换挡/发车轨迹、雨天避让、稀疏发车网格、AI 样条缓存、冷却/退赛/助推与弹性平衡设置等。
