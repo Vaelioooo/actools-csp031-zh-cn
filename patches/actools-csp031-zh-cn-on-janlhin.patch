@@ -1,7 +1,8 @@
 diff --git a/AcManager/AppStrings.Designer.cs b/AcManager/AppStrings.Designer.cs
+index b5e9135..7077d26 100644
 --- a/AcManager/AppStrings.Designer.cs
 +++ b/AcManager/AppStrings.Designer.cs
-@@ -31570,5 +31570,107 @@
+@@ -31570,5 +31570,107 @@ namespace AcManager {
              }
          }
          
@@ -110,9 +111,10 @@ diff --git a/AcManager/AppStrings.Designer.cs b/AcManager/AppStrings.Designer.cs
      }
  }
 diff --git a/AcManager/AppStrings.resx b/AcManager/AppStrings.resx
+index 38d34df..4de64ad 100644
 --- a/AcManager/AppStrings.resx
 +++ b/AcManager/AppStrings.resx
-@@ -10760,4 +10760,56 @@
+@@ -10760,4 +10760,56 @@ Enabling {0} may have adverse effects. Are you sure you want to enable this mod?
      <data name="Code_42570914" xml:space="preserve">
          <value>FbxConverter is not available</value>
      </data>
@@ -171,9 +173,10 @@ diff --git a/AcManager/AppStrings.resx b/AcManager/AppStrings.resx
  </root>
 \ No newline at end of file
 diff --git a/AcManager/LocaleHelper.cs b/AcManager/LocaleHelper.cs
+index 6de86e0..43e438b 100644
 --- a/AcManager/LocaleHelper.cs
 +++ b/AcManager/LocaleHelper.cs
-@@ -45,7 +45,15 @@
+@@ -45,7 +45,15 @@ namespace AcManager {
                  found = true;
              } else {
                  var package = FilesStorage.Instance.GetFilename("Locales", langId + ".pak");
@@ -190,14 +193,23 @@ diff --git a/AcManager/LocaleHelper.cs b/AcManager/LocaleHelper.cs
                      Logging.Write($"Package is found: {package}");
                      await LoadPackage(langId, package);
                      found = true;
-@@ -202,4 +210,4 @@
+@@ -202,4 +210,4 @@ namespace AcManager {
              }
          }
      }
 -}
 \ No newline at end of file
 +}
+diff --git a/AcManager/Pages/Dialogs/ControllerDefinitionsDialog.xaml.cs b/AcManager/Pages/Dialogs/ControllerDefinitionsDialog.xaml.cs
+index ca42d6a..8ef5b84 100644
+--- a/AcManager/Pages/Dialogs/ControllerDefinitionsDialog.xaml.cs
++++ b/AcManager/Pages/Dialogs/ControllerDefinitionsDialog.xaml.cs
+@@ -1 +1 @@
+-﻿using System;using System.Collections.Generic;using System.ComponentModel;using System.IO;using System.Linq;using System.Threading.Tasks;using System.Windows;using System.Windows.Input;using AcManager.Tools;using AcManager.Tools.Helpers;using AcManager.Tools.Helpers.DirectInput;using AcManager.Tools.Miscellaneous;using AcTools.Utils;using AcTools.Utils.Helpers;using FirstFloor.ModernUI;using FirstFloor.ModernUI.Commands;using FirstFloor.ModernUI.Helpers;using FirstFloor.ModernUI.Presentation;using FirstFloor.ModernUI.Serialization;using FirstFloor.ModernUI.Windows;using FirstFloor.ModernUI.Windows.Media;using JetBrains.Annotations;using Newtonsoft.Json;using Newtonsoft.Json.Linq;using TextBox = System.Windows.Controls.TextBox;namespace AcManager.Pages.Dialogs {    public partial class ControllerDefinitionsDialog {        #region Suggestions        public class SpecialSymbol : NotifyPropertyChanged {            public SpecialSymbol(string symbol, string hint) {                Symbol = symbol;                Hint = hint;            }            [NotNull]            public string Symbol { get; }            [NotNull]            public string Hint { get; }            public override string ToString() {                return Symbol;            }        }        public static SpecialSymbol[] SpecialSymbols { get; } = {            new SpecialSymbol("△", "Triangle, usually the top button in buttons arranged in rhombus shape"),            new SpecialSymbol("☐", "Square, usually the left button in buttons arranged in rhombus shape"),            new SpecialSymbol("○", "Circle, usually the right button in buttons arranged in rhombus shape"),            new SpecialSymbol("×", "Cross, usually the bottom button in buttons arranged in rhombus shape"),            new SpecialSymbol("⏎", "Down-left arrow"),            new SpecialSymbol("−", "Proper minus sign"),            new SpecialSymbol("↻", "Clockwise rotation arrow"),            new SpecialSymbol("↺", "Counter-clockwise rotation arrow"),            new SpecialSymbol("❮", "Arrow for the left paddle"),            new SpecialSymbol("❯", "Arrow for the right paddle"),        };        public class RecommendedName : NotifyPropertyChanged {            public RecommendedName(string shortName, string fullName) {                ShortName = shortName;                FullName = fullName?.ToSentenceMember();            }            [NotNull]            public string ShortName { get; }            [CanBeNull]            public string FullName { get; }            public override string ToString() {                return ShortName;            }        }        public static RecommendedName[] RecommendedAxisNames { get; } = {            new RecommendedName(ToolsStrings.Controls_Steer, "Steering wheel"),            new RecommendedName(ToolsStrings.Controls_Clutch, "Clutch pedal"),            new RecommendedName(ToolsStrings.Controls_Gas, "Gas pedal"),            new RecommendedName(ToolsStrings.Controls_Brake, "Brake pedal"),        };        public class RecommendedButtonName : RecommendedName {            public RecommendedButtonName(string shortName, string fullName = null)                    : base(shortName, fullName ?? string.Format(ToolsStrings.Input_Button, shortName)) { }        }        public static RecommendedButtonName[] RecommendedButtonsNames { get; } = {            new RecommendedButtonName("△"),            new RecommendedButtonName("☐"),            new RecommendedButtonName("○"),            new RecommendedButtonName("×"),            new RecommendedButtonName("❮", "Left paddle"),            new RecommendedButtonName("❯", "Right paddle"),            new RecommendedButtonName("SE", "Select button"),            new RecommendedButtonName("ST", "Start button"),            new RecommendedButtonName("PS", "PlayStation button"),            new RecommendedButtonName("G−", "Previous gear"),            new RecommendedButtonName("G+", "Next gear"),            new RecommendedButtonName("G1", "Gear 1"),            new RecommendedButtonName("G2", "Gear 2"),            new RecommendedButtonName("G3", "Gear 3"),            new RecommendedButtonName("G4", "Gear 4"),            new RecommendedButtonName("G5", "Gear 5"),            new RecommendedButtonName("G6", "Gear 6"),            new RecommendedButtonName("G7", "Gear 7"),            new RecommendedButtonName("GR", "Gear R"),            new RecommendedButtonName("+"),            new RecommendedButtonName("−"),            new RecommendedButtonName("⏎"),            new RecommendedButtonName("H", "Horn button"),            new RecommendedButtonName("L1"),            new RecommendedButtonName("R1"),            new RecommendedButtonName("L2"),            new RecommendedButtonName("R2"),            new RecommendedButtonName("L3"),            new RecommendedButtonName("R3"),        };        public static RecommendedName[] RecommendedPovNames { get; } = {            new RecommendedName("P", "POV"),            new RecommendedName("P1", "POV1"),            new RecommendedName("P2", "POV2"),            new RecommendedName("PL", "POV left"),            new RecommendedName("PR", "POV right"),        };        #endregion        public ControllerDefinitionsDialog(DirectInputDevice device) {            DataContext = new ViewModel(device);            InitializeComponent();            Buttons = new[] {                CreateCloseDialogButton("Save", true, false, MessageBoxResult.OK, Model.SaveCommand),                CancelButton            };        }        private ViewModel Model => (ViewModel)DataContext;        public abstract class InputItemBase : NotifyPropertyChanged {            public string DefaultShortName { get; }            public abstract int Id { get; }            public abstract bool IsVisible { get; set; }            protected InputItemBase(string defaultShortName, string shortName, string defaultFullName, string fullName) {                DefaultShortName = defaultShortName;                ShortName = shortName;                if (DefaultFullName == fullName) {                    FullName = null;                } else {                    DefaultFullName = defaultFullName;                    FullName = fullName == defaultFullName ? null : fullName;                }                IsCustom = DefaultShortName != ShortName || DefaultFullName != FullName;            }            private bool _isCustom;            public bool IsCustom {                get => _isCustom;                set => Apply(value, ref _isCustom);            }            private string _shortName;            [CanBeNull]            public string ShortName {                get => _shortName;                set {                    if (Equals(value, _shortName)) return;                    var oldValue = _shortName;                    _shortName = value;                    OnPropertyChanged();                    DefaultFullName = GetFullNamePlaceholder(value ?? "");                    IsCustom = true;                    var previousRecommended = GetRecommendedNames()?.FirstOrDefault(x => x.ShortName == oldValue);                    if (FullName == null || FullName == DefaultFullName || FullName == previousRecommended?.FullName?.ToTitle()) {                        var currentRecommended = GetRecommendedNames()?.FirstOrDefault(x => x.ShortName == value);                        if (currentRecommended != null) {                            var fullName = currentRecommended.FullName?.ToTitle();                            FullName = fullName != DefaultFullName ? fullName : null;                        }                    }                }            }            [NotNull]            protected abstract string GetFullNamePlaceholder([NotNull] string value);            [CanBeNull]            protected abstract IEnumerable<RecommendedName> GetRecommendedNames();            private string _defaultFullName;            public string DefaultFullName {                get => _defaultFullName;                private set => Apply(value, ref _defaultFullName);            }            private string _fullName;            [CanBeNull]            public string FullName {                get => _fullName;                set {                    if (Equals(value, _fullName)) return;                    _fullName = value;                    OnPropertyChanged();                    IsCustom = true;                }            }        }        public abstract class InputItemBase<T> : InputItemBase where T : IInputProvider {            public T Input { get; }            public override int Id => Input.Id;            protected InputItemBase(T input, bool isVisible) : base(input.DefaultShortName, input.ShortName, input.DefaultDisplayName, input.DisplayName) {                _isVisible = isVisible;                Input = input;            }            private bool _isVisible;            public override bool IsVisible {                get => _isVisible;                set {                    if (Equals(value, _isVisible)) return;                    _isVisible = value;                    OnPropertyChanged();                    IsCustom = true;                }            }        }        public class InputAxleItem : InputItemBase<DirectInputAxle> {            protected override string GetFullNamePlaceholder(string value) {                return string.Format(ToolsStrings.Input_Axle, value);            }            protected override IEnumerable<RecommendedName> GetRecommendedNames() {                return RecommendedAxisNames;            }            public InputAxleItem(DirectInputAxle input, bool isVisible) : base(input, isVisible) { }        }        public class InputButtonItem : InputItemBase<DirectInputButton> {            protected override string GetFullNamePlaceholder(string value) {                return string.Format(ToolsStrings.Input_Button, value);            }            protected override IEnumerable<RecommendedName> GetRecommendedNames() {                return RecommendedButtonsNames;            }            public InputButtonItem(DirectInputButton input, bool isVisible) : base(input, isVisible) { }        }        public class InputPovItem : InputItemBase {            public Dictionary<string, DirectInputPov> Inputs { get; }            public DirectInputPov InputLeft { get; }            public DirectInputPov InputUp { get; }            public DirectInputPov InputRight { get; }            public DirectInputPov InputDown { get; }            protected override IEnumerable<RecommendedName> GetRecommendedNames() {                return RecommendedPovNames;            }            private static string ToCommon(string s) {                return s.ApartFromLast("←").TrimEnd();            }            public InputPovItem(DirectInputPov pov, IEnumerable<DirectInputPov> inputs)                    : base(ToCommon(pov.DefaultShortName), ToCommon(pov.ShortName),                            ToCommon(pov.DefaultDisplayName), ToCommon(pov.DisplayName)) {                Inputs = inputs.ToDictionary(x => x.DisplayName.LastOrDefault().ToString(), x => x);                InputLeft = Inputs["←"];                InputUp = Inputs["↑"];                InputRight = Inputs["→"];                InputDown = Inputs["↓"];                Id = pov.Id;            }            public override int Id { get; }            public override bool IsVisible { get; set; } = true;            protected override string GetFullNamePlaceholder(string value) {                return DirectInputPov.ToFullName(value);            }        }        private class ViewModel : NotifyPropertyChanged {            public DirectInputDevice Device { get; }            public ChangeableObservableCollection<InputAxleItem> Axis { get; }            public ChangeableObservableCollection<InputButtonItem> Buttons { get; }            public ChangeableObservableCollection<InputPovItem> Povs { get; }            public string DefaultDeviceName { get; }            private string _deviceName;            public string DeviceName {                get => _deviceName;                set => Apply(value, ref _deviceName);            }            public ViewModel(DirectInputDevice device) {                Device = device;                DefaultDeviceName = DirectInputDevice.FixDisplayName(device.DisplayName);                DeviceName = DefaultDeviceName;                Axis = new ChangeableObservableCollection<InputAxleItem>(device.Axis.Select(x =>                        new InputAxleItem(x, device.VisibleAxis.Contains(x))));                Buttons = new ChangeableObservableCollection<InputButtonItem>(device.Buttons.Select(x =>                        new InputButtonItem(x, device.VisibleButtons.Contains(x))));                Povs = new ChangeableObservableCollection<InputPovItem>(device.Povs.Where(x => x.Direction == DirectInputPovDirection.Left).Select(x =>                        new InputPovItem(x, device.Povs.Where(y => y.Id == x.Id))));                UpdateIsModified();                Axis.ItemPropertyChanged += OnItemPropertyChanged;                Buttons.ItemPropertyChanged += OnItemPropertyChanged;                Povs.ItemPropertyChanged += OnItemPropertyChanged;            }            private void OnItemPropertyChanged(object sender, PropertyChangedEventArgs e) {                if (e.PropertyName == nameof(InputItemBase.IsCustom)) {                    UpdateIsModified();                }            }            private bool _isModified;            public bool IsModified {                get => _isModified;                private set {                    if (Equals(value, _isModified)) return;                    _isModified = value;                    OnPropertyChanged();                    _saveCommand?.RaiseCanExecuteChanged();                }            }            private void UpdateIsModified() {                IsModified = Axis.Any(x => x.IsCustom) || Buttons.Any(x => x.IsCustom) || Povs.Any(x => x.IsCustom)                        || !string.IsNullOrWhiteSpace(DeviceName) && DeviceName != DefaultDeviceName;            }            private DelegateCommand _saveCommand;            public DelegateCommand SaveCommand => _saveCommand ?? (_saveCommand = new DelegateCommand(() => {                var localized = new Dictionary<string, string>();                foreach (var pair in ToolsStrings.ResourceManager.Enumerate()) {                    localized[pair.Value] = pair.Key;                }                var jObject = new JObject();                SetNonDefault(jObject, "name", DeviceName.Trim(), DefaultDeviceName);                SetNonDefault(jObject, "axis", Save(Axis));                SetNonDefault(jObject, "pov", Save(Povs));                SetNonDefault(jObject, "buttons", Save(Buttons));                var json = $"// {Device.Device.InstanceName}\r\n{jObject.ToString(Formatting.Indented)}";                var fileName = $"{Device.Device.ProductGuid.ToString().ToUpperInvariant()}.json";                var file = FilesStorage.Instance.GetFilename(FilesStorage.DataUserDirName, ContentCategory.Controllers, fileName);                using (var recycle = FileUtils.RecycleOriginal(file)) {                    File.WriteAllText(recycle.Filename, json);                }                Device.RefreshDescription();                if (Stored.GetValue("ControllerDefinitionsDialog.ShareNames", false)) {                    Task.Run(() => {                        try {                            AppReporter.SendData(fileName, json, $"Definitions for {Device.Device.InstanceName} ({DeviceName})");                            Toast.Show(AppStrings.Code_12b25e10, AppStrings.About_ReportAnIssue_Sent_Message);                        } catch (Exception e) {                            Logging.Error(e.Message);                        }                    });                }                void SetNonDefault(JObject baseObject, string key, JToken token, JToken defaultValue = null) {                    if (token == defaultValue || token == null || token.Type == JTokenType.String && (string)token == "") return;                    baseObject[key] = token;                }                JToken Save(IEnumerable<InputItemBase> items) {                    var list = items.ToList();                    if (list.All(x => !x.IsVisible || !x.IsCustom) && !list.SkipWhile(x => x.IsVisible).SkipWhile(x => !x.IsVisible).Any()) {                        return list.All(x => x.IsVisible) || list.Count == 0 ? (JToken)null : list.Count(x => x.IsVisible);                    }                    if (list.All(x => x.IsVisible)) {                        return new JArray(list.Select(GetName));                    }                    return new JObject(list.Where(x => x.IsVisible).Select(x => new JProperty(x.Id.As<string>(), GetName(x))));                }                string GetName(InputItemBase item) {                    var shortName = (string.IsNullOrWhiteSpace(item.ShortName) ? item.DefaultShortName : item.ShortName).Trim();                    var fullName = (string.IsNullOrWhiteSpace(item.FullName) ? item.DefaultFullName : item.FullName).Trim();                    if (localized.TryGetValue(shortName, out var shortNameKey)) {                        shortName = $@"{{ToolsStrings.{shortNameKey}}}";                    }                    if (localized.TryGetValue(fullName, out var fullNameKey)) {                        fullName = $@"{{ToolsStrings.{fullNameKey}}}";                    }                    return fullName == item.DefaultFullName.Trim() ? shortName : $@"{shortName};{fullName}";                }            }, () => IsModified));        }        private void OnCharacterButtonClick(object sender, MouseButtonEventArgs e) {            if (((FrameworkElement)sender).DataContext is SpecialSymbol symbol) {                e.Handled = true;                var value = symbol.Symbol;                var focused = this.FindVisualChildren<TextBox>().FirstOrDefault(x => x.IsKeyboardFocused || x.IsKeyboardFocusWithin || x.IsFocused);                if (focused == null) {                    ClipboardHelper.SetText(value);                    Toast.Show(AppStrings.Code_0e738348, string.Format(AppStrings.Code_dbb609f6, value));                    return;                }                if (focused.MaxLength == 3) {                    focused.Clear();                } else {                    var leftToLimit = focused.MaxLength - focused.Text.Length;                    if (leftToLimit < value.Length) {                        value = focused.Text.Substring(value.Length - leftToLimit) + value;                        focused.Clear();                    }                }                focused.AppendText(value);                focused.GetBindingExpression(TextBox.TextProperty)?.UpdateSource();            }        }    }}
+\ No newline at end of file
++﻿using System;using System.Collections.Generic;using System.ComponentModel;using System.IO;using System.Linq;using System.Threading.Tasks;using System.Windows;using System.Windows.Input;using AcManager.Tools;using AcManager.Tools.Helpers;using AcManager.Tools.Helpers.DirectInput;using AcManager.Tools.Miscellaneous;using AcTools.Utils;using AcTools.Utils.Helpers;using FirstFloor.ModernUI;using FirstFloor.ModernUI.Commands;using FirstFloor.ModernUI.Helpers;using FirstFloor.ModernUI.Presentation;using FirstFloor.ModernUI.Serialization;using FirstFloor.ModernUI.Windows;using FirstFloor.ModernUI.Windows.Media;using JetBrains.Annotations;using Newtonsoft.Json;using Newtonsoft.Json.Linq;using TextBox = System.Windows.Controls.TextBox;namespace AcManager.Pages.Dialogs {    public partial class ControllerDefinitionsDialog {        #region Suggestions        public class SpecialSymbol : NotifyPropertyChanged {            public SpecialSymbol(string symbol, string hint) {                Symbol = symbol;                Hint = hint;            }            [NotNull]            public string Symbol { get; }            [NotNull]            public string Hint { get; }            public override string ToString() {                return Symbol;            }        }        public static SpecialSymbol[] SpecialSymbols { get; } = {            new SpecialSymbol("△", "Triangle, usually the top button in buttons arranged in rhombus shape"),            new SpecialSymbol("☐", "Square, usually the left button in buttons arranged in rhombus shape"),            new SpecialSymbol("○", "Circle, usually the right button in buttons arranged in rhombus shape"),            new SpecialSymbol("×", "Cross, usually the bottom button in buttons arranged in rhombus shape"),            new SpecialSymbol("⏎", "Down-left arrow"),            new SpecialSymbol("−", "Proper minus sign"),            new SpecialSymbol("↻", "Clockwise rotation arrow"),            new SpecialSymbol("↺", "Counter-clockwise rotation arrow"),            new SpecialSymbol("❮", "Arrow for the left paddle"),            new SpecialSymbol("❯", "Arrow for the right paddle"),        };        public class RecommendedName : NotifyPropertyChanged {            public RecommendedName(string shortName, string fullName) {                ShortName = shortName;                FullName = fullName?.ToSentenceMember();            }            [NotNull]            public string ShortName { get; }            [CanBeNull]            public string FullName { get; }            public override string ToString() {                return ShortName;            }        }        public static RecommendedName[] RecommendedAxisNames { get; } = {            new RecommendedName(ToolsStrings.Controls_Steer, "Steering wheel"),            new RecommendedName(ToolsStrings.Controls_Clutch, "Clutch pedal"),            new RecommendedName(ToolsStrings.Controls_Gas, "Gas pedal"),            new RecommendedName(ToolsStrings.Controls_Brake, "Brake pedal"),        };        public class RecommendedButtonName : RecommendedName {            public RecommendedButtonName(string shortName, string fullName = null)                    : base(shortName, fullName ?? string.Format(ToolsStrings.Input_Button, shortName)) { }        }        public static RecommendedButtonName[] RecommendedButtonsNames { get; } = {            new RecommendedButtonName("△"),            new RecommendedButtonName("☐"),            new RecommendedButtonName("○"),            new RecommendedButtonName("×"),            new RecommendedButtonName("❮", "Left paddle"),            new RecommendedButtonName("❯", "Right paddle"),            new RecommendedButtonName("SE", "Select button"),            new RecommendedButtonName("ST", "Start button"),            new RecommendedButtonName("PS", "PlayStation button"),            new RecommendedButtonName("G−", "Previous gear"),            new RecommendedButtonName("G+", "Next gear"),            new RecommendedButtonName("G1", "Gear 1"),            new RecommendedButtonName("G2", "Gear 2"),            new RecommendedButtonName("G3", "Gear 3"),            new RecommendedButtonName("G4", "Gear 4"),            new RecommendedButtonName("G5", "Gear 5"),            new RecommendedButtonName("G6", "Gear 6"),            new RecommendedButtonName("G7", "Gear 7"),            new RecommendedButtonName("GR", "Gear R"),            new RecommendedButtonName("+"),            new RecommendedButtonName("−"),            new RecommendedButtonName("⏎"),            new RecommendedButtonName("H", "Horn button"),            new RecommendedButtonName("L1"),            new RecommendedButtonName("R1"),            new RecommendedButtonName("L2"),            new RecommendedButtonName("R2"),            new RecommendedButtonName("L3"),            new RecommendedButtonName("R3"),        };        public static RecommendedName[] RecommendedPovNames { get; } = {            new RecommendedName("P", "POV"),            new RecommendedName("P1", "POV1"),            new RecommendedName("P2", "POV2"),            new RecommendedName("PL", "POV left"),            new RecommendedName("PR", "POV right"),        };        #endregion        public ControllerDefinitionsDialog(DirectInputDevice device) {            DataContext = new ViewModel(device);            InitializeComponent();            Buttons = new[] {                CreateCloseDialogButton("Save", true, false, MessageBoxResult.OK, Model.SaveCommand),                CancelButton            };        }        private ViewModel Model => (ViewModel)DataContext;        public abstract class InputItemBase : NotifyPropertyChanged {            public string DefaultShortName { get; }            public abstract int Id { get; }            public abstract bool IsVisible { get; set; }            protected InputItemBase(string defaultShortName, string shortName, string defaultFullName, string fullName) {                DefaultShortName = defaultShortName;                ShortName = shortName;                if (DefaultFullName == fullName) {                    FullName = null;                } else {                    DefaultFullName = defaultFullName;                    FullName = fullName == defaultFullName ? null : fullName;                }                IsCustom = DefaultShortName != ShortName || DefaultFullName != FullName;            }            private bool _isCustom;            public bool IsCustom {                get => _isCustom;                set => Apply(value, ref _isCustom);            }            private string _shortName;            [CanBeNull]            public string ShortName {                get => _shortName;                set {                    if (Equals(value, _shortName)) return;                    var oldValue = _shortName;                    _shortName = value;                    OnPropertyChanged();                    DefaultFullName = GetFullNamePlaceholder(value ?? "");                    IsCustom = true;                    var previousRecommended = GetRecommendedNames()?.FirstOrDefault(x => x.ShortName == oldValue);                    if (FullName == null || FullName == DefaultFullName || FullName == previousRecommended?.FullName?.ToTitle()) {                        var currentRecommended = GetRecommendedNames()?.FirstOrDefault(x => x.ShortName == value);                        if (currentRecommended != null) {                            var fullName = currentRecommended.FullName?.ToTitle();                            FullName = fullName != DefaultFullName ? fullName : null;                        }                    }                }            }            [NotNull]            protected abstract string GetFullNamePlaceholder([NotNull] string value);            [CanBeNull]            protected abstract IEnumerable<RecommendedName> GetRecommendedNames();            private string _defaultFullName;            public string DefaultFullName {                get => _defaultFullName;                private set => Apply(value, ref _defaultFullName);            }            private string _fullName;            [CanBeNull]            public string FullName {                get => _fullName;                set {                    if (Equals(value, _fullName)) return;                    _fullName = value;                    OnPropertyChanged();                    IsCustom = true;                }            }        }        public abstract class InputItemBase<T> : InputItemBase where T : IInputProvider {            public T Input { get; }            public override int Id => Input.Id;            protected InputItemBase(T input, bool isVisible) : base(input.DefaultShortName, input.ShortName, input.DefaultDisplayName, input.DisplayName) {                _isVisible = isVisible;                Input = input;            }            private bool _isVisible;            public override bool IsVisible {                get => _isVisible;                set {                    if (Equals(value, _isVisible)) return;                    _isVisible = value;                    OnPropertyChanged();                    IsCustom = true;                }            }        }        public class InputAxleItem : InputItemBase<DirectInputAxle> {            protected override string GetFullNamePlaceholder(string value) {                return string.Format(ToolsStrings.Input_Axle, value);            }            protected override IEnumerable<RecommendedName> GetRecommendedNames() {                return RecommendedAxisNames;            }            public InputAxleItem(DirectInputAxle input, bool isVisible) : base(input, isVisible) { }        }        public class InputButtonItem : InputItemBase<DirectInputButton> {            protected override string GetFullNamePlaceholder(string value) {                return string.Format(ToolsStrings.Input_Button, value);            }            protected override IEnumerable<RecommendedName> GetRecommendedNames() {                return RecommendedButtonsNames;            }            public InputButtonItem(DirectInputButton input, bool isVisible) : base(input, isVisible) { }        }        public class InputPovItem : InputItemBase {            public Dictionary<string, DirectInputPov> Inputs { get; }            public DirectInputPov InputLeft { get; }            public DirectInputPov InputUp { get; }            public DirectInputPov InputRight { get; }            public DirectInputPov InputDown { get; }            protected override IEnumerable<RecommendedName> GetRecommendedNames() {                return RecommendedPovNames;            }            private static string ToCommon(string s) {                return s.ApartFromLast("←").TrimEnd();            }            public InputPovItem(DirectInputPov pov, IEnumerable<DirectInputPov> inputs)                    : base(ToCommon(pov.DefaultShortName), ToCommon(pov.ShortName),                            ToCommon(pov.DefaultDisplayName), ToCommon(pov.DisplayName)) {                Inputs = inputs.ToDictionary(x => x.DisplayName.LastOrDefault().ToString(), x => x);                InputLeft = Inputs["←"];                InputUp = Inputs["↑"];                InputRight = Inputs["→"];                InputDown = Inputs["↓"];                Id = pov.Id;            }            public override int Id { get; }            public override bool IsVisible { get; set; } = true;            protected override string GetFullNamePlaceholder(string value) {                return DirectInputPov.ToFullName(value);            }        }        private class ViewModel : NotifyPropertyChanged {            public DirectInputDevice Device { get; }            public ChangeableObservableCollection<InputAxleItem> Axis { get; }            public ChangeableObservableCollection<InputButtonItem> Buttons { get; }            public ChangeableObservableCollection<InputPovItem> Povs { get; }            public string DefaultDeviceName { get; }            private string _deviceName;            public string DeviceName {                get => _deviceName;                set => Apply(value, ref _deviceName);            }            public ViewModel(DirectInputDevice device) {                Device = device;                DefaultDeviceName = DirectInputDevice.FixDisplayName(device.DisplayName);                DeviceName = DefaultDeviceName;                Axis = new ChangeableObservableCollection<InputAxleItem>(device.Axis.Select(x =>                        new InputAxleItem(x, device.VisibleAxis.Contains(x))));                Buttons = new ChangeableObservableCollection<InputButtonItem>(device.Buttons.Select(x =>                        new InputButtonItem(x, device.VisibleButtons.Contains(x))));                Povs = new ChangeableObservableCollection<InputPovItem>(device.Povs.Where(x => x.Direction == DirectInputPovDirection.Left).Select(x =>                        new InputPovItem(x, device.Povs.Where(y => y.Id == x.Id))));                UpdateIsModified();                Axis.ItemPropertyChanged += OnItemPropertyChanged;                Buttons.ItemPropertyChanged += OnItemPropertyChanged;                Povs.ItemPropertyChanged += OnItemPropertyChanged;            }            private void OnItemPropertyChanged(object sender, PropertyChangedEventArgs e) {                if (e.PropertyName == nameof(InputItemBase.IsCustom)) {                    UpdateIsModified();                }            }            private bool _isModified;            public bool IsModified {                get => _isModified;                private set {                    if (Equals(value, _isModified)) return;                    _isModified = value;                    OnPropertyChanged();                    _saveCommand?.RaiseCanExecuteChanged();                }            }            private void UpdateIsModified() {                IsModified = Axis.Any(x => x.IsCustom) || Buttons.Any(x => x.IsCustom) || Povs.Any(x => x.IsCustom)                        || !string.IsNullOrWhiteSpace(DeviceName) && DeviceName != DefaultDeviceName;            }            private DelegateCommand _saveCommand;            public DelegateCommand SaveCommand => _saveCommand ?? (_saveCommand = new DelegateCommand(() => {                var localized = new Dictionary<string, string>();                foreach (var pair in ToolsStrings.ResourceManager.Enumerate()) {                    localized[pair.Value] = pair.Key;                }                var jObject = new JObject();                SetNonDefault(jObject, "name", DeviceName.Trim(), DefaultDeviceName);                SetNonDefault(jObject, "axis", Save(Axis));                SetNonDefault(jObject, "pov", Save(Povs));                SetNonDefault(jObject, "buttons", Save(Buttons));                var json = $"// {Device.Device.InstanceName}\r\n{jObject.ToString(Formatting.Indented)}";                var fileName = $"{Device.Device.ProductGuid.ToString().ToUpperInvariant()}.json";                var file = FilesStorage.Instance.GetFilename(FilesStorage.DataUserDirName, ContentCategory.Controllers, fileName);                using (var recycle = FileUtils.RecycleOriginal(file)) {                    File.WriteAllText(recycle.Filename, json);                }                Device.RefreshDescription();                if (Stored.GetValue("ControllerDefinitionsDialog.ShareNames", false)) {                    Task.Run(() => {                        try {                            AppReporter.SendData(fileName, json, $"Definitions for {Device.Device.InstanceName} ({DeviceName})");                            Toast.Show(AppStrings.Code_12b25e10, AppStrings.About_ReportAnIssue_Sent_Message);                        } catch (Exception e) {                            Logging.Error(e.Message);                        }                    });                }                void SetNonDefault(JObject baseObject, string key, JToken token, JToken defaultValue = null) {                    if (token == defaultValue || token == null || token.Type == JTokenType.String && (string)token == "") return;                    baseObject[key] = token;                }                JToken Save(IEnumerable<InputItemBase> items) {                    var list = items.ToList();                    if (list.All(x => !x.IsVisible || !x.IsCustom) && !list.SkipWhile(x => x.IsVisible).SkipWhile(x => !x.IsVisible).Any()) {                        return list.All(x => x.IsVisible) || list.Count == 0 ? (JToken)null : list.Count(x => x.IsVisible);                    }                    if (list.All(x => x.IsVisible)) {                        return new JArray(list.Select(GetName));                    }                    return new JObject(list.Where(x => x.IsVisible).Select(x => new JProperty(x.Id.As<string>(), GetName(x))));                }                string GetName(InputItemBase item) {                    var shortName = (string.IsNullOrWhiteSpace(item.ShortName) ? item.DefaultShortName : item.ShortName).Trim();                    var fullName = (string.IsNullOrWhiteSpace(item.FullName) ? item.DefaultFullName : item.FullName).Trim();                    if (localized.TryGetValue(shortName, out var shortNameKey)) {                        shortName = $@"{{ToolsStrings.{shortNameKey}}}";                    }                    if (localized.TryGetValue(fullName, out var fullNameKey)) {                        fullName = $@"{{ToolsStrings.{fullNameKey}}}";                    }                    return fullName == item.DefaultFullName.Trim() ? shortName : $@"{shortName};{fullName}";                }            }, () => IsModified));        }        private void OnCharacterButtonClick(object sender, MouseButtonEventArgs e) {            if (((FrameworkElement)sender).DataContext is SpecialSymbol symbol) {                e.Handled = true;                var value = symbol.Symbol;                var focused = this.FindVisualChildren<TextBox>().FirstOrDefault(x => x.IsKeyboardFocused || x.IsKeyboardFocusWithin || x.IsFocused);                if (focused == null) {                    ClipboardHelper.SetText(value);                    Toast.Show(AppStrings.Code_0e738348, string.Format(AppStrings.Code_dbb609f6, value));                    return;                }                if (focused.MaxLength == 3) {                    focused.Clear();                } else {                    var leftToLimit = focused.MaxLength - focused.Text.Length;                    if (leftToLimit < value.Length) {                        value = focused.Text.Substring(value.Length - leftToLimit) + value;                        focused.Clear();                    }                }                focused.AppendText(value);                focused.GetBindingExpression(TextBox.TextProperty)?.UpdateSource();            }        }    }}
 diff --git a/AcManager/Pages/Settings/SettingsShadersPatch.xaml b/AcManager/Pages/Settings/SettingsShadersPatch.xaml
+index 7550320..35fbd6b 100644
 --- a/AcManager/Pages/Settings/SettingsShadersPatch.xaml
 +++ b/AcManager/Pages/Settings/SettingsShadersPatch.xaml
 @@ -1,4 +1,4 @@
@@ -223,9 +235,10 @@ diff --git a/AcManager/Pages/Settings/SettingsShadersPatch.xaml b/AcManager/Page
 \ No newline at end of file
 +</UserControl>
 diff --git a/AcManager/Properties/AssemblyInfo.cs b/AcManager/Properties/AssemblyInfo.cs
+index eb87277..abd95fa 100644
 --- a/AcManager/Properties/AssemblyInfo.cs
 +++ b/AcManager/Properties/AssemblyInfo.cs
-@@ -37,9 +37,10 @@
+@@ -37,9 +37,10 @@ using System.Windows.Media;
  // You can specify all the values or you can default the Build and Revision Numbers
  // by using the '*' as shown below:
  // [assembly: AssemblyVersion("1.0.*")]
@@ -241,6 +254,7 @@ diff --git a/AcManager/Properties/AssemblyInfo.cs b/AcManager/Properties/Assembl
 \ No newline at end of file
 +// Modified at: 9/8/2022 11:14:13 PM
 diff --git a/AcManager.Tools/AcManager.Tools.csproj b/AcManager.Tools/AcManager.Tools.csproj
+index 7b832ea..83ea1d0 100644
 --- a/AcManager.Tools/AcManager.Tools.csproj
 +++ b/AcManager.Tools/AcManager.Tools.csproj
 @@ -1,4 +1,4 @@
@@ -265,6 +279,7 @@ diff --git a/AcManager.Tools/AcManager.Tools.csproj b/AcManager.Tools/AcManager.
 \ No newline at end of file
 +</Project>
 diff --git a/AcManager.Tools/Data/PatchUpdater.cs b/AcManager.Tools/Data/PatchUpdater.cs
+index fb4ee52..7e14fc4 100644
 --- a/AcManager.Tools/Data/PatchUpdater.cs
 +++ b/AcManager.Tools/Data/PatchUpdater.cs
 @@ -1,4 +1,4 @@
@@ -273,7 +288,7 @@ diff --git a/AcManager.Tools/Data/PatchUpdater.cs b/AcManager.Tools/Data/PatchUp
  using System.Diagnostics;
  using System.IO;
  using System.Linq;
-@@ -217,8 +217,8 @@
+@@ -217,8 +217,8 @@ namespace AcManager.Tools.Data {
                  if (oldVersion == null) {
                      RestartPeriodicCheck();
                  }
@@ -284,7 +299,7 @@ diff --git a/AcManager.Tools/Data/PatchUpdater.cs b/AcManager.Tools/Data/PatchUp
                  ChangeCurrentVersionWithoutForcing(versionInfo, false);
                  return true;
              } catch (Exception e) when (e.IsCancelled()) {
-@@ -231,12 +231,12 @@
+@@ -231,12 +231,12 @@ namespace AcManager.Tools.Data {
                  return false;
              } catch (UnauthorizedAccessException e) when (e.Message.Contains(@"dwrite.dll")) {
                  Logging.Warning(e);
@@ -299,7 +314,7 @@ diff --git a/AcManager.Tools/Data/PatchUpdater.cs b/AcManager.Tools/Data/PatchUp
                  ChangeCurrentVersionWithoutForcing(oldVersion, false);
                  return false;
              } finally {
-@@ -277,7 +277,7 @@
+@@ -277,7 +277,7 @@ namespace AcManager.Tools.Data {
              });
  
              if (AutoUpdateModeValue.Value == AutoUpdateModeDisabled) {
@@ -308,7 +323,7 @@ diff --git a/AcManager.Tools/Data/PatchUpdater.cs b/AcManager.Tools/Data/PatchUp
                  return false;
              }
  
-@@ -285,31 +285,31 @@
+@@ -285,31 +285,31 @@ namespace AcManager.Tools.Data {
                      ?? (AutoUpdateModeValue.Value == AutoUpdateModeRecommended ? versionsList.FirstOrDefault(x => x.IsRecommended) : null)
                              ?? versionsList.FirstOrDefault();
              if (latest == null) {
@@ -347,7 +362,7 @@ diff --git a/AcManager.Tools/Data/PatchUpdater.cs b/AcManager.Tools/Data/PatchUp
                  }
                  return false;
              }
-@@ -338,10 +338,10 @@
+@@ -338,10 +338,10 @@ namespace AcManager.Tools.Data {
                  await PatchVersionInfo.RemovePatch(true);
              } catch (UnauthorizedAccessException e) when (e.Message.Contains(@"dwrite.dll")) {
                  Logging.Warning(e);
@@ -360,7 +375,7 @@ diff --git a/AcManager.Tools/Data/PatchUpdater.cs b/AcManager.Tools/Data/PatchUp
              }
          }, () => InstalledVersionInfo != null));
  
-@@ -350,4 +350,26 @@
+@@ -350,4 +350,26 @@ namespace AcManager.Tools.Data {
              PatchHelper.Reload();
          }
      }
@@ -390,6 +405,7 @@ diff --git a/AcManager.Tools/Data/PatchUpdater.cs b/AcManager.Tools/Data/PatchUp
 +
 +}
 diff --git a/AcManager.Tools/Helpers/SettingsHolder.Locale.cs b/AcManager.Tools/Helpers/SettingsHolder.Locale.cs
+index c3399a6..521a948 100644
 --- a/AcManager.Tools/Helpers/SettingsHolder.Locale.cs
 +++ b/AcManager.Tools/Helpers/SettingsHolder.Locale.cs
 @@ -1,4 +1,4 @@
@@ -398,7 +414,7 @@ diff --git a/AcManager.Tools/Helpers/SettingsHolder.Locale.cs b/AcManager.Tools/
  using System.Linq;
  using FirstFloor.ModernUI.Helpers;
  using FirstFloor.ModernUI.Presentation;
-@@ -25,7 +25,7 @@
+@@ -25,7 +25,7 @@ namespace AcManager.Tools.Helpers {
              private bool? _loadUnpacked;
  
              public bool LoadUnpacked {
@@ -407,7 +423,7 @@ diff --git a/AcManager.Tools/Helpers/SettingsHolder.Locale.cs b/AcManager.Tools/
                  set {
                      if (Equals(value, _loadUnpacked)) return;
                      _loadUnpacked = value;
-@@ -37,7 +37,7 @@
+@@ -37,7 +37,7 @@ namespace AcManager.Tools.Helpers {
              private bool? _resxLocalesMode;
  
              public bool ResxLocalesMode {
@@ -416,7 +432,7 @@ diff --git a/AcManager.Tools/Helpers/SettingsHolder.Locale.cs b/AcManager.Tools/
                  set {
                      if (Equals(value, _resxLocalesMode)) return;
                      _resxLocalesMode = value;
-@@ -79,4 +79,4 @@
+@@ -79,4 +79,4 @@ namespace AcManager.Tools.Helpers {
          private static LocaleSettings _locale;
          public static LocaleSettings Locale => _locale ?? (_locale = new LocaleSettings());
      }
@@ -424,6 +440,7 @@ diff --git a/AcManager.Tools/Helpers/SettingsHolder.Locale.cs b/AcManager.Tools/
 \ No newline at end of file
 +}
 diff --git a/AcManager.Tools/Miscellaneous/AppUpdater.cs b/AcManager.Tools/Miscellaneous/AppUpdater.cs
+index 79cf2b5..7ffe54f 100644
 --- a/AcManager.Tools/Miscellaneous/AppUpdater.cs
 +++ b/AcManager.Tools/Miscellaneous/AppUpdater.cs
 @@ -1,4 +1,4 @@
@@ -432,7 +449,7 @@ diff --git a/AcManager.Tools/Miscellaneous/AppUpdater.cs b/AcManager.Tools/Misce
  // #define SKIP_ACTUAL_UPDATE
  
  using System;
-@@ -84,6 +84,9 @@
+@@ -84,6 +84,9 @@ namespace AcManager.Tools.Miscellaneous {
          }
  
          public override Task CheckAndUpdateIfNeeded() {
@@ -442,7 +459,7 @@ diff --git a/AcManager.Tools/Miscellaneous/AppUpdater.cs b/AcManager.Tools/Misce
  #if !FORCE_UPDATE
              if (!MainExecutingFile.IsPacked) {
                  LatestError = ToolsStrings.AppUpdater_UnpackedVersionMessage;
-@@ -480,4 +483,4 @@
+@@ -480,4 +483,4 @@ namespace AcManager.Tools.Miscellaneous {
              return InternalUtils.LoadChangelog(CmApiProvider.UserAgent, true);
          }
      }
@@ -450,6 +467,7 @@ diff --git a/AcManager.Tools/Miscellaneous/AppUpdater.cs b/AcManager.Tools/Misce
 \ No newline at end of file
 +}
 diff --git a/AcManager.Tools/Miscellaneous/PatchSettingsModel.cs b/AcManager.Tools/Miscellaneous/PatchSettingsModel.cs
+index dceb1cb..49b32fb 100644
 --- a/AcManager.Tools/Miscellaneous/PatchSettingsModel.cs
 +++ b/AcManager.Tools/Miscellaneous/PatchSettingsModel.cs
 @@ -1,6 +1,7 @@
@@ -460,7 +478,7 @@ diff --git a/AcManager.Tools/Miscellaneous/PatchSettingsModel.cs b/AcManager.Too
  using System.IO;
  using System.IO.Compression;
  using System.Linq;
-@@ -457,14 +458,15 @@
+@@ -457,14 +458,15 @@ namespace AcManager.Tools.Miscellaneous {
  
              public PatchPage([NotNull] string name, [NotNull] string description, [NotNull] string pageId, [NotNull] Uri source,
                      bool mainPage = true) {
@@ -480,7 +498,7 @@ diff --git a/AcManager.Tools/Miscellaneous/PatchSettingsModel.cs b/AcManager.Too
                  }
              }
  
-@@ -476,16 +478,23 @@
+@@ -476,16 +478,23 @@ namespace AcManager.Tools.Miscellaneous {
                  Description = config.ShortDescription;
                  Config = config;
                  Id = config.Id;
@@ -507,7 +525,7 @@ diff --git a/AcManager.Tools/Miscellaneous/PatchSettingsModel.cs b/AcManager.Too
                  }
              }
  
-@@ -627,4 +636,87 @@
+@@ -627,4 +636,87 @@ namespace AcManager.Tools.Miscellaneous {
              return ret.ToString();
          }
      }
@@ -598,6 +616,7 @@ diff --git a/AcManager.Tools/Miscellaneous/PatchSettingsModel.cs b/AcManager.Too
 +    }
 +}
 diff --git a/AcManager.Tools/Objects/PythonAppConfigSection.cs b/AcManager.Tools/Objects/PythonAppConfigSection.cs
+index 6d40415..258b187 100644
 --- a/AcManager.Tools/Objects/PythonAppConfigSection.cs
 +++ b/AcManager.Tools/Objects/PythonAppConfigSection.cs
 @@ -1,4 +1,4 @@
@@ -606,7 +625,7 @@ diff --git a/AcManager.Tools/Objects/PythonAppConfigSection.cs b/AcManager.Tools
  using System.Collections.Generic;
  using System.Collections.ObjectModel;
  using System.Linq;
-@@ -55,8 +55,8 @@
+@@ -55,8 +55,8 @@ namespace AcManager.Tools.Objects {
                                  pair.Value.Commentaries?.GetValueOrDefault(x.Key)?.Split('\n')[0],
                                  values?.GetValueOrDefault(x.Key), values != null)).NonNull()) {
              Key = pair.Key;
@@ -617,7 +636,7 @@ diff --git a/AcManager.Tools/Objects/PythonAppConfigSection.cs b/AcManager.Tools
              PluginSettings = pair.Value.GetNonEmpty("__PLUGIN_SETTINGS")?.Split(',').Select(x => x.Trim()).ToList();
  
              var comments = pair.Value.Commentary?.Split('\n');
-@@ -69,10 +69,10 @@
+@@ -69,10 +69,10 @@ namespace AcManager.Tools.Objects {
                  var match = SectionName.Match(name);
                  if (match.Success && match.Groups[2].Success && match.Groups[2].Length > 50) {
                      name = PythonAppConfig.CapitalizeFirst(match.Groups[1].Value).Trim();
@@ -630,7 +649,7 @@ diff --git a/AcManager.Tools/Objects/PythonAppConfigSection.cs b/AcManager.Tools
              }
  
              if (comments?.Length > 1 && comments[1].StartsWith(@"; section tweaks")) {
-@@ -81,11 +81,11 @@
+@@ -81,11 +81,11 @@ namespace AcManager.Tools.Objects {
              }
          }
  
@@ -645,7 +664,7 @@ diff --git a/AcManager.Tools/Objects/PythonAppConfigSection.cs b/AcManager.Tools
  
          public string Url {
              get {
-@@ -96,4 +96,4 @@
+@@ -96,4 +96,4 @@ namespace AcManager.Tools.Objects {
  
          public string Id => Key;
      }
@@ -653,6 +672,7 @@ diff --git a/AcManager.Tools/Objects/PythonAppConfigSection.cs b/AcManager.Tools
 \ No newline at end of file
 +}
 diff --git a/AcManager.Tools/Objects/PythonAppConfigValue.cs b/AcManager.Tools/Objects/PythonAppConfigValue.cs
+index c2d72ef..a211841 100644
 --- a/AcManager.Tools/Objects/PythonAppConfigValue.cs
 +++ b/AcManager.Tools/Objects/PythonAppConfigValue.cs
 @@ -1,4 +1,4 @@
@@ -661,7 +681,7 @@ diff --git a/AcManager.Tools/Objects/PythonAppConfigValue.cs b/AcManager.Tools/O
  using System.Collections.Generic;
  using System.Linq;
  using System.Text.RegularExpressions;
-@@ -170,8 +170,8 @@
+@@ -170,8 +170,8 @@ namespace AcManager.Tools.Objects {
                  Func<IPythonAppConfigValueProvider, bool> isEnabledTest, Func<IPythonAppConfigValueProvider, bool> isHiddenTest,
                  bool isNew, string originalValue) {
              OriginalKey = key;
@@ -672,7 +692,7 @@ diff --git a/AcManager.Tools/Objects/PythonAppConfigValue.cs b/AcManager.Tools/O
              Value = value;
              IsEnabledTest = isEnabledTest;
              IsHiddenTest = isHiddenTest;
-@@ -482,4 +482,4 @@
+@@ -482,4 +482,4 @@ namespace AcManager.Tools.Objects {
              }
          }
      }
@@ -680,6 +700,7 @@ diff --git a/AcManager.Tools/Objects/PythonAppConfigValue.cs b/AcManager.Tools/O
 \ No newline at end of file
 +}
 diff --git a/FirstFloor.ModernUI/Assets/CornerRadius.Win11.xaml b/FirstFloor.ModernUI/Assets/CornerRadius.Win11.xaml
+index edb3864..5977672 100644
 --- a/FirstFloor.ModernUI/Assets/CornerRadius.Win11.xaml
 +++ b/FirstFloor.ModernUI/Assets/CornerRadius.Win11.xaml
 @@ -18,4 +18,4 @@
@@ -690,6 +711,7 @@ diff --git a/FirstFloor.ModernUI/Assets/CornerRadius.Win11.xaml b/FirstFloor.Mod
 \ No newline at end of file
 +</ResourceDictionary>
 diff --git a/FirstFloor.ModernUI/Assets/CornerRadius.xaml b/FirstFloor.ModernUI/Assets/CornerRadius.xaml
+index 7ec8f50..ec67b36 100644
 --- a/FirstFloor.ModernUI/Assets/CornerRadius.xaml
 +++ b/FirstFloor.ModernUI/Assets/CornerRadius.xaml
 @@ -20,4 +20,4 @@
@@ -699,218 +721,3 @@ diff --git a/FirstFloor.ModernUI/Assets/CornerRadius.xaml b/FirstFloor.ModernUI/
 -</ResourceDictionary>
 \ No newline at end of file
 +</ResourceDictionary>
-diff --git a/AcManager.Tools/Objects/CspChineseUi.cs b/AcManager.Tools/Objects/CspChineseUi.cs
-new file mode 100644
---- /dev/null
-+++ b/AcManager.Tools/Objects/CspChineseUi.cs
-@@ -0,0 +1,210 @@
-+using System;
-+using System.Collections.Generic;
-+using System.Globalization;
-+using System.Text.RegularExpressions;
-+using JetBrains.Annotations;
-+
-+namespace AcManager.Tools.Objects {
-+    /// <summary>
-+    /// Chinese display strings for CSP's INI-driven settings UI.
-+    /// The INI files are parsed in English; translation happens only when a label is displayed.
-+    /// Curated for CSP 0.3.1 build 4302 in this build. Unknown strings intentionally stay in English.
-+    /// </summary>
-+    internal static class CspChineseUi {
-+        private static readonly Dictionary<string, string> Exact = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase) {
-+            // Weather FX metadata and option labels (extension/config/weather_fx.ini)
-+            { @"Graphics: Weather FX", @"画面：天气特效" },
-+            { @"New fully dynamic fully customizable weather system which allows for 24 hour races and more.", @"全新的全动态、可自定义天气系统，支持 24 小时昼夜循环等。" },
-+            { @"New weather", @"全新天气系统" },
-+            { @"Active", @"启用" },
-+            { @"Enabled", @"启用" },
-+            { @"Disabled", @"禁用" },
-+            { @"Controller script", @"天气控制器脚本" },
-+            { @"Weather style", @"天气样式" },
-+            { @"Use compatible sky shader", @"使用兼容的天空着色器" },
-+            { @"Improve stars render", @"提高星空渲染质量" },
-+            { @"Extra clouds fidelity", @"增强云层细节" },
-+            { @"Extra visual effects", @"额外视觉效果" },
-+            { @"Increased cloud shadows resolution", @"提高云影分辨率" },
-+            { @"Update sky in reflections less often", @"降低反射中天空的更新频率" },
-+            { @"Reset time on subsequent sessions", @"在后续赛事中重置时间" },
-+            { @"Force AI headlights", @"强制开启 AI 车灯" },
-+            { @"Force headlights for other drivers online", @"强制开启其他线上玩家的车灯" },
-+            { @"Turn headlights on and off automatically", @"自动开关车灯" },
-+            { @"Turn wipers on and off automatically", @"自动开关雨刷" },
-+            { @"Add mirage-like reflections", @"添加海市蜃楼般的反射" },
-+            { @"Occasionally refresh static reflections", @"偶尔刷新静态反射" },
-+            { @"Delay between updates", @"更新间隔" },
-+            { @"Include emissive meshes in static cubemap", @"将自发光网格纳入静态立方体贴图" },
-+            { @"Full resolution", @"完整分辨率" },
-+            { @"Disable anamorphic glare", @"关闭变形镜头眩光" },
-+            { @"Disable ghost glare", @"关闭重影眩光" },
-+            { @"Disable chromatic aberration", @"关闭色差" },
-+            { @"Allow to set wind speed above 35 km/h or temperature outside of regular 0…36° range", @"允许风速超过 35 km/h，或温度超出常规 0…36°C 范围" },
-+            { @"Automatically guess white reference point", @"自动推断白点参考值" },
-+            { @"set to 0 to disable WeatherFX", @"设为 0 可禁用天气特效" },
-+            { @"Weather scripts can create custom visual effects, this option can turn it off if needed", @"天气脚本可创建自定义视觉效果；如有需要，可用此项将其关闭" },
-+            { @"on newer systems, disabling this option might increase FPS by 2%", @"在较新的系统上，关闭此项可能使帧率提高 2%" },
-+            { @"in Quick Drive Weekend mode reset time to starting time of the next day for following sessions", @"在快速驾驶的周末模式下，后续赛事的时间重置为次日开始时间" },
-+            { @"works best with heat distortion from Extra FX", @"与 Extra FX 的热浪扭曲配合效果最佳" },
-+            { @"force to run post-processing in full resolution, might reduce performance", @"强制以完整分辨率运行后处理，可能会降低性能" },
-+            { @"might help with overly dark ideal line, driver tags and such", @"可能有助于改善行车线、车手标签等过暗的问题" },
-+            { @"recommended", @"推荐" },
-+            { @"Extension", @"扩展" },
-+            { @"Basic", @"基础" },
-+            { @"Performance", @"性能" },
-+            { @"Miscellaneous", @"其他" },
-+            { @"Static reflections", @"静态反射" },
-+            { @"Post-processing tweaks", @"后处理微调" },
-+            { @"Post-processing first person view adjustments", @"后处理第一人称视角微调" },
-+            { @"Post-processing first persion view adjustments", @"后处理第一人称视角微调" },
-+            { @"Experimental tweaks", @"实验性微调" },
-+            { @"Tweaks", @"微调" },
-+            { @"Style settings", @"样式设置" },
-+            { @"If you are looking for controller settings, they have been moved to the Quick Drive weather type selection, allowing you to choose a fixed weather type or configure something more complex.", @"天气控制器设置已移至“快速驾驶 → 天气类型”中，你可以在那里选择固定天气，或配置更复杂的天气。" },
-+            { @"look for controller.lua in extension/weather-controllers", @"在 extension/weather-controllers 中查找 controller.lua" },
-+            { @"look for weather.lua in extension/weather", @"在 extension/weather 中查找 weather.lua" },
-+
-+            // Frequently reused CSP option labels (all 56 installed 0.3.1 build 4302 configs surveyed).
-+            { @"Quality", @"质量" },
-+            { @"Sharpness", @"锐度" },
-+            { @"Script", @"脚本" },
-+            { @"Enable condition", @"启用条件" },
-+            { @"Mode", @"模式" },
-+            { @"Opacity", @"不透明度" },
-+            { @"Resolution", @"分辨率" },
-+            { @"Limit for particles", @"粒子数量上限" },
-+            { @"Distance multiplier", @"距离倍数" },
-+            { @"Cast shadows", @"投射阴影" },
-+            { @"Debug mode", @"调试模式" },
-+            { @"Disable for interior cameras", @"车内视角禁用" },
-+            { @"FOV speed", @"视野变化速度" },
-+            { @"Adjust MIP bias", @"调整 MIP 偏移" },
-+            { @"Enable", @"启用" },
-+            { @"Resolution of an subframe", @"子帧分辨率" },
-+            { @"Margin between frames", @"帧间边距" },
-+            { @"Maximum latency", @"最大延迟" },
-+            { @"Final brightness", @"最终亮度" },
-+            { @"Steps", @"步数" },
-+            { @"Brightness", @"亮度" },
-+            { @"Move speed, faster", @"快速移动速度" },
-+            { @"Move speed, slower", @"慢速移动速度" },
-+            { @"FOV lag", @"视野延迟" },
-+            { @"Extra smooth movement", @"额外平滑移动" },
-+            { @"Zoom with mouse wheel", @"鼠标滚轮缩放" },
-+            { @"Control DOF with Alt and mouse wheel", @"按住 Alt 并滚轮控制景深" },
-+            { @"Method", @"方法" },
-+            { @"Provide reactive mask", @"提供响应遮罩" },
-+            { @"Near plane, m", @"近裁剪面（米）" },
-+            { @"Far plane, m", @"远裁剪面（米）" },
-+            { @"Hide all icons in the top left corner", @"隐藏左上角的所有图标" },
-+            { @"Render style", @"渲染样式" },
-+            { @"Use without VR or TrackIR in race", @"比赛时无需 VR 或 TrackIR 即可使用" },
-+            { @"Use in replays", @"在回放中启用" },
-+            { @"Use with VR", @"VR 下启用" },
-+            { @"Use with TrackIR devices working", @"配合正在工作的 TrackIR 设备使用" },
-+            { @"Filtering speed", @"过滤速度" },
-+            { @"Velocity", @"速度" },
-+            { @"Steering", @"转向" },
-+            { @"Velocity full speed", @"速度满幅" },
-+            { @"Velocity filtering speed", @"速度过滤速度" },
-+            { @"Velocity tilt split", @"速度倾斜分界" },
-+            { @"Velocity inverse tilt", @"反转速度倾斜" },
-+            { @"Steering filtering speed", @"转向过滤速度" },
-+            { @"Steering tilt split", @"转向倾斜分界" },
-+            { @"Steering inverse tilt", @"反转转向倾斜" },
-+            { @"Vertical axis filtering speed", @"垂直轴过滤速度" },
-+            { @"Horizon lock", @"地平线锁定" },
-+            { @"Horizon lock to track surface", @"地平线锁定到赛道表面" },
-+            { @"Tilt with X G-force", @"随 X 轴 G 值倾斜" },
-+            { @"Tilt with Z G-force", @"随 Z 轴 G 值倾斜" },
-+            { @"Base head tilt", @"头部基础侧倾" },
-+            { @"Base head yaw", @"头部基础偏航" },
-+            { @"Mouse sensitivity", @"鼠标灵敏度" },
-+            { @"Maximum offset", @"最大偏移" },
-+            { @"Slow response gain", @"慢响应增益" },
-+            { @"Slow response speed", @"慢响应速度" },
-+            { @"Speed limit", @"速度上限" },
-+            { @"Show in mirrors", @"在后视镜中显示" },
-+            { @"Render in mirrors", @"在后视镜中渲染" },
-+            { @"Reset with new session in multi-session race", @"多节比赛中新赛事开始时重置" },
-+            { @"Reset with restart", @"重新开始时重置" },
-+            { @"Allow dynamic local cubemaps", @"允许动态本地方位立方体贴图" },
-+            { @"Step", @"步进" },
-+            { @"Show message", @"显示消息" },
-+            { @"Coefficient multiplier", @"系数倍数" },
-+            { @"Angle multiplier", @"角度倍数" },
-+            { @"Server details", @"服务器信息" },
-+            { @"Car details", @"车辆信息" },
-+            { @"Submit depth buffers", @"提交深度缓冲区" },
-+            { @"Use realistic speedometers", @"使用拟真速度表" },
-+            { @"Use realistic tachometers", @"使用拟真转速表" },
-+            { @"Automatically cancel turn signals", @"自动取消转向灯" },
-+            { @"Switch turn signals on and off automatically", @"自动开关转向灯" },
-+            { @"Switch turn signals automatically in pits only", @"仅在维修区自动开关转向灯" },
-+            { @"Use Xbox joystick for looking", @"使用 Xbox 摇杆控制视角" },
-+            { @"Xbox joystick deadzone", @"Xbox 摇杆死区" },
-+            { @"Xbox joystick exponent", @"Xbox 摇杆指数" },
-+            { @"Mapping function", @"映射函数" },
-+            { @"Linear scale", @"线性缩放" },
-+            { @"Angular scale", @"角度缩放" },
-+            { @"GPU to use", @"使用的 GPU" },
-+            { @"Idle in background", @"在后台时降低资源占用" },
-+            { @"Activate efficiency mode when idling in background", @"在后台空闲时启用效率模式" },
-+            { @"Allow exclusive fullscreen", @"允许独占全屏" },
-+            { @"Adaptive V-sync", @"自适应垂直同步" },
-+            { @"VRR / uncapped FPS", @"VRR / 不限制帧率" },
-+            { @"Save window position and size", @"保存窗口位置和大小" },
-+            { @"Confine cursor to window", @"将鼠标限制在窗口内" },
-+            { @"Topmost window", @"窗口置顶" },
-+            { @"Off", @"关闭" },
-+            { @"On", @"开启" },
-+            { @"Never", @"从不" },
-+            { @"Always", @"始终" },
-+            { @"Auto", @"自动" },
-+            { @"Automatic", @"自动" },
-+            { @"Manual", @"手动" },
-+            { @"None", @"无" },
-+            { @"Default", @"默认" },
-+            { @"Low", @"低" },
-+            { @"Medium", @"中" },
-+            { @"High", @"高" },
-+            { @"Ultra", @"极高" },
-+            { @"Custom", @"自定义" },
-+            { @"Yes", @"是" },
-+            { @"No", @"否" },
-+
-+            // Range/flag help generated by CSP. These are tooltip-only, never parsed back.
-+            { @"1 or 0", @"1 为开启，0 为关闭" },
-+            { @"1 or 0; new", @"1 为开启，0 为关闭（新增）" },
-+            { @"two numbers", @"两个数值" },
-+            { @"from 0 to 1, perc.", @"范围 0 至 1，百分比" },
-+            { @"from 0 to 2, perc.", @"范围 0 至 2，百分比" },
-+            { @"from 0 to 3, perc.", @"范围 0 至 3，百分比" },
-+            { @"from 0 to 1, perc", @"范围 0 至 1，百分比" }
-+        };
-+
-+        private static readonly Regex rangePercent = new Regex(@"^from ([0-9.]+) to ([0-9.]+), perc\.?$", RegexOptions.IgnoreCase);
-+        private static readonly Regex rangeUnit = new Regex(@"^from ([0-9.]+) to ([0-9.]+), round to ([0-9.]+)$", RegexOptions.IgnoreCase);
-+        private static readonly Regex enabledOnly = new Regex(@"^1 or 0; only with ([A-Z0-9_]+)$", RegexOptions.IgnoreCase);
-+
-+        private static bool IsChineseUi {
-+            get {
-+                var name = CultureInfo.CurrentUICulture.Name;
-+                return name.StartsWith(@"zh", StringComparison.OrdinalIgnoreCase);
-+            }
-+        }
-+
-+        public static string Translate([CanBeNull] string value) {
-+            if (string.IsNullOrEmpty(value) || !IsChineseUi) return value;
-+            string translated;
-+            var key = value.Trim();
-+            if (Exact.TryGetValue(key, out translated)) return translated;
-+            Match m;
-+            if ((m = rangePercent.Match(key)).Success) return $"范围 {m.Groups[1].Value} 至 {m.Groups[2].Value}，百分比";
-+            if ((m = rangeUnit.Match(key)).Success) return $"范围 {m.Groups[1].Value} 至 {m.Groups[2].Value}，步进 {m.Groups[3].Value}";
-+            if ((m = enabledOnly.Match(key)).Success) return $"1 为开启，0 为关闭；仅启用 {m.Groups[1].Value} 时可用";
-+            return value;
-+        }
-+    }
-+}

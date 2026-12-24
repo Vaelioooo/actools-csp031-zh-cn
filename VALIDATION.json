@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-24T14:43:00+08:00",
+  "checkedAt": "2026-12-24T15:00:00+08:00",
   "isolatedApp": {
     "files": 66,
     "latestBuildExactMatch": true,
-    "exeSha256": "ce5a21015c094e9f6ec12c007247e96bd1398ee2e4960e0f9cbfd1b8b4f0a6bc",
+    "exeSha256": "8a5d86c72a6c0bc0f1c9e9967b52c9519bcc2e05bba2da103db72a985a8f1431",
     "exeBytes": 5230080
   },
   "rollbackDrill": {
@@ -25,5 +25,24 @@
     "official CM 0.8.2895.40668 in-place overlay",
     "other CSP versions",
     "all 56 CSP config pages human review"
-  ]
+  ],
+  "translationProbe": {
+    "host": "Windows PowerShell x86 reflection",
+    "samplesPassed": [
+      "Purge shaders cache -> 清空着色器缓存",
+      "Clear CSP cache when CSP version changes -> CSP 版本变化时清除缓存",
+      "Loopback servers -> 回环服务器",
+      "Message for key 7 -> 按键 7 的消息",
+      "Fast response multplier -> 快速响应乘数"
+    ],
+    "unknownPassthrough": "zz-untranslated-control"
+  },
+  "coverage": {
+    "dictionaryExactEntries": 275,
+    "plusRegexPatterns": true,
+    "labelOccurrencesCovered": 490,
+    "labelOccurrencesTotal": 1330,
+    "percent": 36.8,
+    "note": "coverage measured against currently installed CSP 0.3.1 config INIs; not a claim of complete translation"
+  }
 }
