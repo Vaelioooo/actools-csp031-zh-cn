@@ -721,12 +721,12 @@ index 7ec8f50..ec67b36 100644
 -</ResourceDictionary>
 \ No newline at end of file
 +</ResourceDictionary>
-diff --git a/AcManager.Tools/Objects/CspChineseUi.csdiff --git a/AcManager.Tools/Objects/CspChineseUi.csdiff --git a/AcManager.Tools/Objects/CspChineseUi.csdiff --git a/AcManager.Tools/Objects/CspChineseUi.csdiff --git a/AcManager.Tools/Objects/CspChineseUi.cs b/AcManager.Tools/Objects/CspChineseUi.cs
+diff --git a/AcManager.Tools/Objects/CspChineseUi.csdiff --git a/AcManager.Tools/Objects/CspChineseUi.csdiff --git a/AcManager.Tools/Objects/CspChineseUi.csdiff --git a/AcManager.Tools/Objects/CspChineseUi.csdiff --git a/AcManager.Tools/Objects/CspChineseUi.csdiff --git a/AcManager.Tools/Objects/CspChineseUi.cs b/AcManager.Tools/Objects/CspChineseUi.cs
 new file mode 100644
-index 0000000..f343622 100644
+index 0000000..d50a85a 100644
 --- /dev/null
 +++ b/AcManager.Tools/Objects/CspChineseUi.cs
-@@ -0,0 +1,1060 @@
+@@ -0,0 +1,1104 @@
 +﻿using System;
 +using System.Collections.Generic;
 +using System.Globalization;
@@ -1751,6 +1751,50 @@ index 0000000..f343622 100644
 +            { @"Disable chromatic aberration (Assetto Corsa already does that, but it does that for more than just first person view", @"禁用色差（Assetto Corsa 已有此功能，但作用范围不只是第一人称视角" },
 +            { @"Use 4 & 5 mouse buttons for changing speeds, and Ctrl & Shift for moving up and down", @"使用鼠标第 4、5 键调整速度，按住 Ctrl 和 Shift 上下移动" },
 +            { @"Automatically convert STEER_ASSIST into range compression on cars that use STEER_ASSIST", @"对使用 STEER_ASSIST 的车辆自动将其转换为转向范围压缩" },
++            // Longer CSP setting explanations, phase 1: General.
++            { @"Set to 0 to disable everything completely", @"设为 0 可完全禁用整个扩展" },
++            { @"If you’re using mods from particularly untrustworthy sources and don’t want for your IP address to leak, enable this option. It will break some extensions such as Android Auto. Note: online servers will still be able to get your IP address and do web requests.", @"如果你使用来源特别不可信的模组，又不希望自己的 IP 地址泄露，可启用此项。它会破坏 Android Auto 等部分扩展。注意：在线服务器仍能获取你的 IP 地址并发起网页请求。" },
++            { @"Allows to play videos and additional audio in-game. Note: disabling this option might break some Lua apps, scripts and visual effects.", @"允许在游戏内播放视频及额外音频。注意：禁用后可能会导致部分 Lua 应用、脚本和视觉效果失效。" },
++            { @"Experimental, ensures AC would shut down before showing an error message. In VR, always active.", @"用独立进程显示崩溃消息（实验性，可确保 AC 先关闭再显示错误提示）。在 VR 中始终启用。" },
++            { @"Helps with game freezing when loading or exiting", @"清理着色器缓存（有助于缓解加载或退出时的卡顿）" },
++            { @"Doesn’t remove upgraded textures or cars data, but clears out some other things", @"不会移除已升级的纹理或车辆数据，但会清除其他部分缓存内容" },
++            { @"AC starts two servers, one for extra commands and another for telemetry, triggering Windows Firewall. With this checkbox, they would become loopback servers, available only for software running from this machine, slightly improving loading speed and hiding unnecessary distractions", @"AC 会启动两个服务（额外命令与遥测），从而触发 Windows 防火墙。启用后它们会变为仅本机软件可用的回环服务器，略微提升加载速度并减少不必要的打扰。" },
++            { @"Disable if those “Did Assetto Corsa just crash?” messages are getting in a way", @"如果“Assetto Corsa 刚才是不是崩溃了？”之类的提示很烦人，可禁用。" },
++            { @"If AC freezes, press Ctrl+Shift+Alt+Win+F10 to crash it and get a dump", @"若 AC 卡死，按 Ctrl+Shift+Alt+Win+F10 可让它崩溃并生成转储文件。" },
++            { @"If, during the race, a controller is connected, which looks like it’s a better fit, it will be used instead. Basically, allows to connect steering wheels and such live.", @"如果比赛过程中接入了一个看似更合适的控制器，就会改用它。实际上可热插拔方向盘等设备。" },
++            { @"With this option AI driver becomes more active and can be switched off", @"启用后 AI 车手会更积极，也可以将其关闭" },
++            { @"By default it stops a replay, but it can also be stopped with Alt+F4, for example", @"默认按 Esc 会停止回放，但也可用例如 Alt+F4 停止。" },
++            { @"Specify how to check if AC window is in background or in foreground", @"指定如何检测 AC 窗口是在后台还是前台" },
++            { @"Restore mouse position when pausing mouse steering", @"暂停鼠标转向时恢复鼠标位置" },
++            { @"Not sure if it would be any better or not", @"不确定是否会更好，可自行尝试" },
++            { @"Allows to alter or replace default logic with a custom Lua script", @"允许用自定义 Lua 脚本修改或替换默认逻辑" },
++            { @"Horizontal and vertical, set 1 for a regular gentle shaking or above for a more pronounced effect", @"横向和纵向晃动强度；设为 1 为普通轻柔晃动，更高的数值效果更明显" },
++            { @"Set to 0 to use original speed which depends on FPS", @"设为 0 可使用取决于帧率的原始速度" },
++            { @"More similar to free camera, and allows to drag things around with F5 camera", @"更接近自由视角，并允许用 F5 相机拖动调整物体" },
++            { @"Affects first person, free and orbit cameras, as well as walking-out camera", @"影响第一人称、自由与环绕相机，以及下车行走相机" },
++            { @"Reduces CPU overhead for content with compressed audio samples in exchange for higher RAM usage", @"对包含压缩音频采样的内容减少 CPU 开销，换取更高的内存占用" },
++            { @"Smart option adds exterior audio for cars without a roof, excluding open-wheelers", @"智能选项会为无车顶车辆添加车外音效（方程式赛车除外）" },
++            { @"Temporary tweak if you prefer that set of samples more", @"临时调整；如果你更喜欢那组轮胎打滑采样可启用" },
++            { @"Throttle component will be affected by shift-related cutoffs or the throttle curve", @"油门分量会受到换挡断油或油门曲线影响" },
++            { @"Take ABS into account", @"将 ABS 考虑在内" },
++            { @"Take traction control intensity into account", @"将牵引力控制强度考虑在内" },
++            { @"Pause when wheel is not sliding or touching the ground", @"车轮未打滑或未接触地面时暂停胎痕声" },
++            { @"Fixes an issue with a broken audio sample in some cars", @"修复部分车辆音频采样损坏的问题" },
++            { @"Based on speed difference", @"基于速度差" },
++            { @"Stop CSP from using second reverb channel or using non-default reverb values entirely", @"禁止 CSP 使用第二混响通道，或完全禁止使用非默认混响值" },
++            { @"Adds reverb to collision events and more, adds a tiny bit of reverb to reverbless audio events", @"为碰撞事件等添加混响，并给原本无混响的音频事件加一点轻微混响" },
++            { @"Very experimental", @"高度实验性" },
++            { @"Adds more reverb with distance or for audio occluded by walls for configured tracks", @"为已配置的赛道添加随距离变化或受墙体遮挡的更多混响" },
++            { @"Changes ambience track based depending on conditions. Experimental, loads audio samples from a cloud. More samples are coming soon.", @"根据条件改变环境音轨。实验性功能，会从云端加载音频采样，后续将加入更多采样。" },
++            { @"Might help with performance a bit", @"可能对性能略有帮助" },
++            { @"Tries to silence AC to prevent audio glitches preceeded by silence that sound like explosions. Temporary solution until a proper fix will be found, although it does sound a bit like an FMOD malfunction, fixing which could be trickier", @"尝试让 AC 静音，以避免音频故障后先出现一段静音、随后听起来像爆炸的杂音。这是找到正式修复前的临时方案；虽然确实类似 FMOD 故障，但要修复 FMOD 可能更棘手。" },
++            { @"Very basic experiment, currently available to cars without some custom physics scripts. Assign button in controls settings, or just use the throttle pedal if nothing is assigned. Cars with damaged engines might have difficulties starting", @"非常基础的实验功能，目前适用于没有自定义物理脚本的车辆。在控制设置里绑定按钮；若未绑定则直接使用油门踏板。发动机受损的车辆可能难以重新启动。" },
++            { @"Stops DWB and strut suspensions from collapsing", @"防止双叉臂与支柱式悬架塌陷" },
++            { @"Activates proper car-ground collisions when car is not driving straight, but might reduce performance. Also might break some mods. Can be changed live", @"车辆未直行时也启用正确的车地碰撞，但可能降低性能，也可能破坏部分模组；可实时切换。" },
++            { @"Solves possible issues with enabling car mesh colliders sooner by making sure mesh collider meshes don’t go below box colliders used for car-track collisions", @"通过确保网格碰撞体不低于车地碰撞用的盒体，解决提前启用车辆网格碰撞体可能出现的问题。" },
++            { @"Prevents cars from falling through the ground in when falling fast", @"防止车辆快速下落时穿地" },
++            { @"For now you’ll have to hold brakes or handbrake to prevent car from rolling away", @"目前需要踩刹车或拉手刹才能防止车辆自行滑动" },
++            { @"If car is awake, changes in setup are easier to track. Fully dynamic mode disables tyres grip entirely while holding the car in place for even more accurate setup process", @"车辆唤醒时更容易追踪设置改动。全动态模式会在固定车辆时完全禁用轮胎抓地力，让设置过程更准确。" },
 +            // Range/flag help generated by CSP. These are tooltip-only, never parsed back.
 +            { @"1 or 0", @"1 为开启，0 为关闭" },
 +            { @"1 or 0; new", @"1 为开启，0 为关闭（新增）" },

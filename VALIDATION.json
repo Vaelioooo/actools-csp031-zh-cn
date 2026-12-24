@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-24T20:38:00+08:00",
+  "checkedAt": "2026-12-24T20:43:30+0800",
   "isolatedApp": {
     "files": 66,
     "latestBuildExactMatch": true,
-    "exeSha256": "a52ea123e21f3f704ead13a2d9255fe58f66913231565892625a3cab0a4b315f",
+    "exeSha256": "00dfec441e5cc55cffbc661b3dabb44d0db7eb7f104526002253217f36af1585",
     "exeBytes": 5230080
   },
   "rollbackDrill": {
@@ -29,13 +29,11 @@
   "translationProbe": {
     "host": "Windows PowerShell x86 reflection",
     "samplesPassed": [
-      "Hide all spectators -> 隐藏所有观众",
-      "Use seasons -> 启用季节",
-      "Shadows opacity -> 阴影不透明度",
-      "Virtual mirror -> 虚拟后视镜",
-      "Verbose logging -> 详细日志"
+      "Experimental, ensures AC would shut down before showing an error message. In VR, always active. -> 用独立进程显示崩溃消息（实验性，可确保 AC 先关闭再显示错误提示）。在 VR 中始终启用。",
+      "Prevents cars from falling through the ground in when falling fast -> 防止车辆快速下落时穿地",
+      "Helps with game freezing when loading or exiting -> 清理着色器缓存（有助于缓解加载或退出时的卡顿）"
     ],
-    "unknownPassthrough": "zz-untranslated-control"
+    "unknownPassthrough": "zz-untranslated-long-control"
   },
   "coverage": {
     "dictionaryExactEntries": 1007,
@@ -101,5 +99,17 @@
       "status": "not-verified",
       "reason": "official public download endpoint returns HTML, not a preview archive; too many moving preview builds"
     }
+  },
+  "dictionaryParsedEntries": 1050,
+  "longDescriptions": {
+    "candidateUnique": 536,
+    "coveredUnique": 51,
+    "addedUnique": 43,
+    "generalOccurrencesCovered": 45,
+    "generalOccurrencesTotal": 139,
+    "charsCovered": 4483,
+    "charsTotal": 41335,
+    "charCoveragePercent": 10.84,
+    "note": "tooltip candidates derived from parenthesized commentary before ; in CSP 0.3.1 main INIs; short label coverage is tracked separately"
   }
 }
