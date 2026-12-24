@@ -1,0 +1,80 @@
+# Content Manager · CSP 0.3.1 简体中文实验版（非官方）
+
+> **早期预览（alpha）**。这是社区本地化实验，不是 Kunos Simulazioni、Assetto Corsa、CSP 作者或 gro-ove 的官方发布。
+> **目前只建议在隔离目录试用，不要覆盖唯一的生产安装。**
+
+## 这个版本是什么
+
+在 [Janlhin/actools-zh-CN](https://github.com/Janlhin/actools-zh-CN) 的 Ms-PL 汉化补丁基础上继续修改，使用 .NET SDK 8 自行编译 Content Manager，并在 CM 读取 CSP 设置时提供一个中文术语映射。
+
+- 本地验证对象：Windows 上的 Assetto Corsa，**CSP 0.3.1 / Shaders Patch Version ID 4302（public stable）**。没有测试其他 CSP 版本；请勿把本包当作其他 CSP 版本的汉化。
+- 本机官方 Content Manager 是 **0.8.2895.40668**；但 gro-ove/actools 公开源码仍停在 `e5e5c94b`，编译出的应用版本号是 **0.8.2870.40271**。所以本包是“用于 0.8.2895 本机环境的独立自编译实验版”，**不是把官方 0.8.2895.40668 反编译或改壳**。官方 0.8.2895 的闭源新增界面无法逐一核对。
+- 本仓库**不包含** Content Manager 官方二进制、CSP、Pure 或其他无权分发的文件。发布压缩包仅包含从 Ms-PL 源码编译出的程序文件、四张中文资源表、许可和说明。
+
+## 当前完成度（请先看）
+
+已完成并实际启动验证：
+
+- 上游 Ms-PL 源码可重复编译；应用能在 Windows 上启动。
+- 首启向导、设置窗口标题、CSP 设置左边导航等界面中文已显示。
+- 修复/强化自定义 RESX 加载：存在 unpacked zh-CN 资源时优先使用，避免旧 `zh-CN.pak` 覆盖。
+- Weather FX 页面的主要固定标签与说明已中文化，例如“画面：天气特效”“增强云层细节”“强制开启 AI 车灯”等。
+- 动态 CSP INI 文本翻译层 `CspChineseUi` 已接入 `PythonAppConfigValue`、`PythonAppConfigSection`。
+
+仍是 alpha 的原因：
+
+- **CSP 动态设置文本没有全量翻译**。对本地 CSP 0.3.1 的 56 个 INI 粗略统计，name 候选约 1074 条，当前内置词典只覆盖约 116 条（约 10.8%）。其它页面的标签/提示仍会混有英文；这不能叫完整汉化。
+- 个别 CSP/Pure 注入的运行时专用文案不在控制范围内。
+- 尚未修改官方 0.8.2895.40668 本体，也没有做过官方完整配置的真人长期回归。
+- 没有一键安装/卸载程序；建议仅把压缩包当作技术预览。
+
+## 预览包
+
+发布资产 `actools-csp031-zh-cn-alpha-20261224.zip` 在隔离目录构建与启动。压缩包结构：
+
+```
+app/                         自编译 Release|x86 的 66 个非 PDB 文件
+Locales/zh-CN/*.resx         四张简体中文资源
+manifest.json                每文件大小和 SHA-256
+README-PREVIEW.txt           中文说明
+LICENSE.txt, NOTICE.md       Ms-PL 与来源声明
+```
+
+`app/` 来自上游 Ms-PL 代码编译，不包含 CSP/Pure/游戏本体。CSP 的 INI、Pure、`dwrite.dll` 全部留在用户自己的游戏目录。
+
+## 隔离试用与回滚（已验证的思路）
+
+1. 把官方 Content Manager 文件夹自行复制备份；本项目的验证没有覆盖或移动原版文件。
+2. 解压预览包，把 `app/` 作为独立目录启动测试。若想不碰现有配置，可用：
+   `Content Manager.exe --storage-location=<你的隔离存储目录>`
+3. 把 `Locales/zh-CN/*.resx` 放到所用存储目录的 `Locales/zh-CN/`；或在 `Arguments.txt` 中写 `--force-locale=zh-CN`。
+4. 回滚：关闭测试进程，恢复到原官方便携/安装目录或原存储目录。不要在官方更新时混用松散 DLL；上游更新交接不足以支持所有混合版本。
+5. 开发者构建前也保留原 `app/` 和存储目录副本。本项目只对隔离副本进行了启动/中文渲染验证，未承诺对全部官方数据无损升级。
+
+本次实际做过的隔离回滚演练和机器可读结果见 `VALIDATION.json`：把 66 个发布文件复制到临时 app、模拟损坏一个 DLL，再从备份还原并核对全部 SHA-256 相同。它不是对官方安装目录的原地卸载承诺。测试副本启动后出现过 `_l10n_assemblies` 更新交接备份与 PDB；发布 zip 只收 66 个非 PDB 文件，不含该目录，公开资产以 zip 内 manifest 为准。
+
+## 从源码构建
+
+依赖（不计入本仓库）：Windows、.NET SDK 8.0.428 x64、`Microsoft.NETFramework.ReferenceAssemblies.net452` 1.0.3、`System.Resources.Extensions` 8.0.0、NuGet 包还原，以及 Python 3（只用于整理/校验，不是运行时依赖）。
+
+```powershell
+git clone https://github.com/gro-ove/actools.git actools
+git -C actools checkout e5e5c94b8dee7511def0b670bfd5dbb233831c11
+# 应用 Janlhin 原汉化补丁，再应用本仓库增量补丁
+git -C actools apply --ignore-space-change <Janlhin>\patches\actools-zh-cn-on-e5e5c94b.patch
+git -C actools apply --ignore-space-change patches\actools-csp031-zh-cn-on-janlhin.patch
+# 可选：把本仓库 locales\zh-CN\*.resx 放到实际测试存储的 Locales\zh-CN
+# 按上游/Janlhin 的说明还原 packages，然后用 SDK8 自带 MSBuild Release|x86 构建 AcManager.csproj
+```
+
+本机实测的工具和 target 注入方法见 [BUILDING.md](BUILDING.md)，真实编译日志与哈希见发布说明。补丁忽略仅换行差异；`ControllerDefinitionsDialog.xaml.cs` 末尾的一个换行差异被有意排除，不影响功能。
+
+## 版本与来源
+
+- 上游：`gro-ove/actools`，许可证 Ms-PL，提交 `e5e5c94b8dee7511def0b670bfd5dbb233831c11`；仓库 owner 给若干 tags 指向同提交，但程序集版本实际为 0.8.2870.40271。
+- 汉化基线：`Janlhin/actools-zh-CN`（release zh-cn-2026-12-19）；其 README 声称的 100% 指它自己的资源表/源码，不代表本 CSP 动态文本 alpha 的覆盖度。
+- 本实验增量：CSP 动态词典（Weather FX 优先）、资源在线加载修正、中文资源新增条目、构建/兼容性说明和打包脚本。详见 `NOTICE.md`、`patches/`。
+
+## 免责声明
+
+Assetto Corsa 及相关商标归 Kunos Simulazioni 所有；Content Manager 及 AcTools 版权归其原作者所有，CSP 归其作者所有。本仓库仅是遵循 Ms-PL 的非官方实验，与任何官方实体无关，不附带担保。若你是权利人并认为某些内容不应分发，请提出 issue/下架请求。

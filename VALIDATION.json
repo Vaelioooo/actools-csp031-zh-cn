@@ -1,0 +1,29 @@
+{
+  "checkedAt": "2026-12-24T14:43:00+08:00",
+  "isolatedApp": {
+    "files": 66,
+    "latestBuildExactMatch": true,
+    "exeSha256": "ce5a21015c094e9f6ec12c007247e96bd1398ee2e4960e0f9cbfd1b8b4f0a6bc",
+    "exeBytes": 5230080
+  },
+  "rollbackDrill": {
+    "method": "copy isolated app to backup; corrupt AcManager.Tools.dll; restore from backup",
+    "beforeFiles": 66,
+    "afterFiles": 66,
+    "allHashesRestored": true,
+    "temporaryCopiesRemoved": true
+  },
+  "launchesVerified": [
+    "first-run Chinese wizard screenshot",
+    "Weather FX dynamic labels and controller hint Chinese screenshot"
+  ],
+  "observedInTestFolder": [
+    "21 PDB files and _l10n_assemblies backup directory existed alongside 66 release files",
+    "all 66 release-named files including exe matched the built output by SHA-256 after launch"
+  ],
+  "notVerified": [
+    "official CM 0.8.2895.40668 in-place overlay",
+    "other CSP versions",
+    "all 56 CSP config pages human review"
+  ]
+}

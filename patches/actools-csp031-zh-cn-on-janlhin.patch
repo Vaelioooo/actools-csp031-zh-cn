@@ -1,0 +1,916 @@
+diff --git a/AcManager/AppStrings.Designer.cs b/AcManager/AppStrings.Designer.cs
+--- a/AcManager/AppStrings.Designer.cs
++++ b/AcManager/AppStrings.Designer.cs
+@@ -31570,5 +31570,107 @@
+             }
+         }
+         
++        public static string CspExtra_ShareSection {
++            get {
++                return ResourceManager.GetString("CspExtra_ShareSection", resourceCulture);
++            }
++        }
++
++        public static string CspExtra_InstalledSuccess {
++            get {
++                return ResourceManager.GetString("CspExtra_InstalledSuccess", resourceCulture);
++            }
++        }
++
++        public static string CspExtra_ReinstalledSuccess {
++            get {
++                return ResourceManager.GetString("CspExtra_ReinstalledSuccess", resourceCulture);
++            }
++        }
++
++        public static string CspExtra_DowngradedSuccess {
++            get {
++                return ResourceManager.GetString("CspExtra_DowngradedSuccess", resourceCulture);
++            }
++        }
++
++        public static string CspExtra_UpdatedSuccess {
++            get {
++                return ResourceManager.GetString("CspExtra_UpdatedSuccess", resourceCulture);
++            }
++        }
++
++        public static string CspExtra_CannotInstallReplaceDwrite {
++            get {
++                return ResourceManager.GetString("CspExtra_CannotInstallReplaceDwrite", resourceCulture);
++            }
++        }
++
++        public static string CspExtra_CannotInstallGeneric {
++            get {
++                return ResourceManager.GetString("CspExtra_CannotInstallGeneric", resourceCulture);
++            }
++        }
++
++        public static string CspExtra_AutoUpdateDisabled {
++            get {
++                return ResourceManager.GetString("CspExtra_AutoUpdateDisabled", resourceCulture);
++            }
++        }
++
++        public static string CspExtra_FailedLoadVersions {
++            get {
++                return ResourceManager.GetString("CspExtra_FailedLoadVersions", resourceCulture);
++            }
++        }
++
++        public static string CspExtra_ManuallyPickedPreventsAutoUpdate {
++            get {
++                return ResourceManager.GetString("CspExtra_ManuallyPickedPreventsAutoUpdate", resourceCulture);
++            }
++        }
++
++        public static string CspExtra_PatchNotInstalled {
++            get {
++                return ResourceManager.GetString("CspExtra_PatchNotInstalled", resourceCulture);
++            }
++        }
++
++        public static string CspExtra_TestedInstalled {
++            get {
++                return ResourceManager.GetString("CspExtra_TestedInstalled", resourceCulture);
++            }
++        }
++
++        public static string CspExtra_RecommendedInstalled {
++            get {
++                return ResourceManager.GetString("CspExtra_RecommendedInstalled", resourceCulture);
++            }
++        }
++
++        public static string CspExtra_LatestInstalled {
++            get {
++                return ResourceManager.GetString("CspExtra_LatestInstalled", resourceCulture);
++            }
++        }
++
++        public static string CspExtra_NewerInstalled {
++            get {
++                return ResourceManager.GetString("CspExtra_NewerInstalled", resourceCulture);
++            }
++        }
++
++        public static string CspExtra_CannotRemoveReplaceDwrite {
++            get {
++                return ResourceManager.GetString("CspExtra_CannotRemoveReplaceDwrite", resourceCulture);
++            }
++        }
++
++        public static string CspExtra_CannotRemoveGeneric {
++            get {
++                return ResourceManager.GetString("CspExtra_CannotRemoveGeneric", resourceCulture);
++            }
++        }
++
+     }
+ }
+diff --git a/AcManager/AppStrings.resx b/AcManager/AppStrings.resx
+--- a/AcManager/AppStrings.resx
++++ b/AcManager/AppStrings.resx
+@@ -10760,4 +10760,56 @@
+     <data name="Code_42570914" xml:space="preserve">
+         <value>FbxConverter is not available</value>
+     </data>
++
++    <data name="CspExtra_ShareSection" xml:space="preserve">
++        <value>Share link for {0} settings only</value>
++    </data>
++    <data name="CspExtra_InstalledSuccess" xml:space="preserve">
++        <value>Installed successfully</value>
++    </data>
++    <data name="CspExtra_ReinstalledSuccess" xml:space="preserve">
++        <value>Reinstalled successfully</value>
++    </data>
++    <data name="CspExtra_DowngradedSuccess" xml:space="preserve">
++        <value>Downgraded successfully</value>
++    </data>
++    <data name="CspExtra_UpdatedSuccess" xml:space="preserve">
++        <value>Updated successfully</value>
++    </data>
++    <data name="CspExtra_CannotInstallReplaceDwrite" xml:space="preserve">
++        <value>Can’t install patch: failed to replace “dwrite.dll”, is AC running?</value>
++    </data>
++    <data name="CspExtra_CannotInstallGeneric" xml:space="preserve">
++        <value>Can’t install patch: {0}</value>
++    </data>
++    <data name="CspExtra_AutoUpdateDisabled" xml:space="preserve">
++        <value>Auto-update disabled</value>
++    </data>
++    <data name="CspExtra_FailedLoadVersions" xml:space="preserve">
++        <value>Failed to load versions information</value>
++    </data>
++    <data name="CspExtra_ManuallyPickedPreventsAutoUpdate" xml:space="preserve">
++        <value>Manually picked version prevents auto-update</value>
++    </data>
++    <data name="CspExtra_PatchNotInstalled" xml:space="preserve">
++        <value>Patch is not installed at all</value>
++    </data>
++    <data name="CspExtra_TestedInstalled" xml:space="preserve">
++        <value>Well-tested version already installed</value>
++    </data>
++    <data name="CspExtra_RecommendedInstalled" xml:space="preserve">
++        <value>Recommended version already installed</value>
++    </data>
++    <data name="CspExtra_LatestInstalled" xml:space="preserve">
++        <value>Latest version already installed</value>
++    </data>
++    <data name="CspExtra_NewerInstalled" xml:space="preserve">
++        <value>Newer version already installed</value>
++    </data>
++    <data name="CspExtra_CannotRemoveReplaceDwrite" xml:space="preserve">
++        <value>Can’t remove patch: failed to delete “dwrite.dll”, is AC running?</value>
++    </data>
++    <data name="CspExtra_CannotRemoveGeneric" xml:space="preserve">
++        <value>Can’t remove patch: {0}</value>
++    </data>
+ </root>
+\ No newline at end of file
+diff --git a/AcManager/LocaleHelper.cs b/AcManager/LocaleHelper.cs
+--- a/AcManager/LocaleHelper.cs
++++ b/AcManager/LocaleHelper.cs
+@@ -45,7 +45,15 @@
+                 found = true;
+             } else {
+                 var package = FilesStorage.Instance.GetFilename("Locales", langId + ".pak");
+-                if (File.Exists(package)) {
++                var unpackedDirectory = FilesStorage.Instance.Combine("Locales", langId);
++                var hasUnpackedResources = SettingsHolder.Locale.ResxLocalesMode && Directory.Exists(unpackedDirectory)
++                        && Directory.EnumerateFiles(unpackedDirectory, "*.resx").Any();
++                if (hasUnpackedResources) {
++                    // Self-compiled localization: prefer the loose RESX tables we shipped.
++                    // An older downloaded .pak must not shadow or replace them.
++                    Logging.Write($"Using unpacked localization resources: {unpackedDirectory}");
++                    found = true;
++                } else if (File.Exists(package)) {
+                     Logging.Write($"Package is found: {package}");
+                     await LoadPackage(langId, package);
+                     found = true;
+@@ -202,4 +210,4 @@
+             }
+         }
+     }
+-}
+\ No newline at end of file
++}
+diff --git a/AcManager/Pages/Settings/SettingsShadersPatch.xaml b/AcManager/Pages/Settings/SettingsShadersPatch.xaml
+--- a/AcManager/Pages/Settings/SettingsShadersPatch.xaml
++++ b/AcManager/Pages/Settings/SettingsShadersPatch.xaml
+@@ -1,4 +1,4 @@
+-﻿<UserControl x:Class="AcManager.Pages.Settings.SettingsShadersPatch" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
++<UserControl x:Class="AcManager.Pages.Settings.SettingsShadersPatch" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+     xmlns:d="http://schemas.microsoft.com/expression/blend/2008" xmlns:set="clr-namespace:AcManager.Pages.Settings"
+     xmlns:mui="http://firstfloorsoftware.com/ModernUI" xmlns:c="http://acstuff.club/app/controls" xmlns:g="clr-namespace:AcManager"
+@@ -180,7 +180,7 @@
+               <Button Command="{Binding ShareCommand}" ToolTip="{x:Static g:AppStrings.Common_Share_SettingsTooltip}"
+                   Content="{x:Static g:AppStrings.Common_Share}" Margin="0 0 4 0" />
+               <Button Command="{Binding ShareSectionCommand}">
+-                <TextBlock Text="{Binding MainModel.SelectedPage.DisplayName, StringFormat='{}Share link for {0} settings only'}" />
++                <TextBlock Text="{Binding MainModel.SelectedPage.DisplayName, StringFormat={x:Static g:AppStrings.CspExtra_ShareSection}}" />
+               </Button>
+             </StackPanel>
+             <ContentControl x:Name="ConfigTab" ContentTemplate="{StaticResource PythonAppConfig.NoHeader}" />
+@@ -189,4 +189,4 @@
+       </mui:Cell>
+     </Grid>
+   </mui:Switch>
+-</UserControl>
+\ No newline at end of file
++</UserControl>
+diff --git a/AcManager/Properties/AssemblyInfo.cs b/AcManager/Properties/AssemblyInfo.cs
+--- a/AcManager/Properties/AssemblyInfo.cs
++++ b/AcManager/Properties/AssemblyInfo.cs
+@@ -37,9 +37,10 @@
+ // You can specify all the values or you can default the Build and Revision Numbers
+ // by using the '*' as shown below:
+ // [assembly: AssemblyVersion("1.0.*")]
+-[assembly: AssemblyVersion("0.8.2870.40271")]
+-[assembly: AssemblyFileVersion("0.8.2870.40271")]
++[assembly: AssemblyVersion("0.8.2895.40668")]
++[assembly: AssemblyFileVersion("0.8.2895.40668")]
++[assembly: AssemblyInformationalVersion("0.8.2895.40668-actools-zh-CN-selfbuild")]
+ 
+ [assembly: NeutralResourcesLanguage("en-US")]
+ // Modified at: 26/06/08 8:13:20 PM
+-// Modified at: 9/8/2022 11:14:13 PM
+\ No newline at end of file
++// Modified at: 9/8/2022 11:14:13 PM
+diff --git a/AcManager.Tools/AcManager.Tools.csproj b/AcManager.Tools/AcManager.Tools.csproj
+--- a/AcManager.Tools/AcManager.Tools.csproj
++++ b/AcManager.Tools/AcManager.Tools.csproj
+@@ -1,4 +1,4 @@
+-﻿<?xml version="1.0" encoding="utf-8"?>
++<?xml version="1.0" encoding="utf-8"?>
+ <Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+   <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+   <PropertyGroup>
+@@ -655,6 +655,7 @@
+     <Compile Include="Objects\PythonAppConfigs.cs" />
+     <Compile Include="Objects\PythonAppConfigSection.cs" />
+     <Compile Include="Objects\PythonAppConfigValue.cs" />
++    <Compile Include="Objects\CspChineseUi.cs" />
+     <Compile Include="Objects\PythonAppReferencedValue.cs" />
+     <Compile Include="Objects\PythonAppWindow.cs" />
+     <Compile Include="Objects\RemoteCarSetupObject.cs" />
+@@ -918,4 +919,4 @@
+     <PostBuildEvent>
+     </PostBuildEvent>
+   </PropertyGroup>
+-</Project>
+\ No newline at end of file
++</Project>
+diff --git a/AcManager.Tools/Data/PatchUpdater.cs b/AcManager.Tools/Data/PatchUpdater.cs
+--- a/AcManager.Tools/Data/PatchUpdater.cs
++++ b/AcManager.Tools/Data/PatchUpdater.cs
+@@ -1,4 +1,4 @@
+-﻿using System;
++using System;
+ using System.Diagnostics;
+ using System.IO;
+ using System.Linq;
+@@ -217,8 +217,8 @@
+                 if (oldVersion == null) {
+                     RestartPeriodicCheck();
+                 }
+-                LatestMessage = oldVersion == null ? "Installed successfully" : oldVersion.Build == versionInfo.Build ? "Reinstalled successfully"
+-                        : VersionComparer.Instance.Compare(oldVersion.Version, versionInfo.Version) > 0 ? "Downgraded successfully" : "Updated successfully";
++                LatestMessage = oldVersion == null ? PatchUpdaterStrings.InstalledSuccess : oldVersion.Build == versionInfo.Build ? PatchUpdaterStrings.ReinstalledSuccess
++                        : VersionComparer.Instance.Compare(oldVersion.Version, versionInfo.Version) > 0 ? PatchUpdaterStrings.DowngradedSuccess : PatchUpdaterStrings.UpdatedSuccess;
+                 ChangeCurrentVersionWithoutForcing(versionInfo, false);
+                 return true;
+             } catch (Exception e) when (e.IsCancelled()) {
+@@ -231,12 +231,12 @@
+                 return false;
+             } catch (UnauthorizedAccessException e) when (e.Message.Contains(@"dwrite.dll")) {
+                 Logging.Warning(e);
+-                LatestError = $"Can’t install patch: failed to replace “dwrite.dll”, is AC running?".ToSentence();
++                LatestError = PatchUpdaterStrings.CannotInstallReplaceDwrite;
+                 ChangeCurrentVersionWithoutForcing(oldVersion, false);
+                 return false;
+             } catch (Exception e) {
+                 Logging.Warning(e);
+-                LatestError = $"Can’t install patch: {e.Message.ToSentenceMember()}".ToSentence();
++                LatestError = string.Format(PatchUpdaterStrings.CannotInstallGeneric, e.Message.ToSentenceMember()).ToSentence();
+                 ChangeCurrentVersionWithoutForcing(oldVersion, false);
+                 return false;
+             } finally {
+@@ -277,7 +277,7 @@
+             });
+ 
+             if (AutoUpdateModeValue.Value == AutoUpdateModeDisabled) {
+-                LatestMessage = "Auto-update disabled";
++                LatestMessage = PatchUpdaterStrings.AutoUpdateDisabled;
+                 return false;
+             }
+ 
+@@ -285,31 +285,31 @@
+                     ?? (AutoUpdateModeValue.Value == AutoUpdateModeRecommended ? versionsList.FirstOrDefault(x => x.IsRecommended) : null)
+                             ?? versionsList.FirstOrDefault();
+             if (latest == null) {
+-                LatestError = "Failed to load versions information";
++                LatestError = PatchUpdaterStrings.FailedLoadVersions;
+                 return false;
+             }
+ 
+             Logging.Write($"Latest version: {latest.Build}, installed: {InstalledVersion}");
+ 
+             if (ForceVersion.Value) {
+-                LatestMessage = "Manually picked version prevents auto-update";
++                LatestMessage = PatchUpdaterStrings.ManuallyPickedPreventsAutoUpdate;
+                 return false;
+             }
+ 
+             if (NothingAtAll) {
+-                LatestMessage = "Patch is not installed at all";
++                LatestMessage = PatchUpdaterStrings.PatchNotInstalled;
+                 return false;
+             }
+ 
+             if (_allowAutoDowngrade ? latest.Build == InstalledVersion.As(-1) : latest.Build <= InstalledVersion.As(-1)) {
+                 if (AutoUpdateModeValue.Value == AutoUpdateModeTested && latest.Build == InstalledVersion.As(-1)) {
+-                    LatestMessage = "Well-tested version already installed";
++                    LatestMessage = PatchUpdaterStrings.TestedInstalled;
+                 } else if (AutoUpdateModeValue.Value == AutoUpdateModeRecommended && latest.Build == InstalledVersion.As(-1)) {
+-                    LatestMessage = "Recommended version already installed";
++                    LatestMessage = PatchUpdaterStrings.RecommendedInstalled;
+                 } else if (versionsList.FirstOrDefault()?.Build == InstalledVersion.As(-1)) {
+-                    LatestMessage = "Latest version already installed";
++                    LatestMessage = PatchUpdaterStrings.LatestInstalled;
+                 } else {
+-                    LatestMessage = "Newer version already installed";
++                    LatestMessage = PatchUpdaterStrings.NewerInstalled;
+                 }
+                 return false;
+             }
+@@ -338,10 +338,10 @@
+                 await PatchVersionInfo.RemovePatch(true);
+             } catch (UnauthorizedAccessException e) when (e.Message.Contains(@"dwrite.dll")) {
+                 Logging.Warning(e);
+-                LatestError = $"Can’t remove patch: failed to delete “dwrite.dll”, is AC running?".ToSentence();
++                LatestError = PatchUpdaterStrings.CannotRemoveReplaceDwrite;
+             } catch (Exception e) {
+                 Logging.Warning(e);
+-                LatestError = $"Can’t remove patch: {e.Message.ToSentenceMember()}".ToSentence();
++                LatestError = string.Format(PatchUpdaterStrings.CannotRemoveGeneric, e.Message.ToSentenceMember()).ToSentence();
+             }
+         }, () => InstalledVersionInfo != null));
+ 
+@@ -350,4 +350,26 @@
+             PatchHelper.Reload();
+         }
+     }
+-}
+\ No newline at end of file
++
++    /** Chinese UI strings for CSP updater statuses. Kept in Tools because this project has no AppStrings resource class. */
++    internal static class PatchUpdaterStrings {
++        public const string ShareSection = "仅分享“{0}”设置的链接";
++        public const string InstalledSuccess = "安装成功";
++        public const string ReinstalledSuccess = "重新安装成功";
++        public const string DowngradedSuccess = "降级成功";
++        public const string UpdatedSuccess = "更新成功";
++        public const string CannotInstallReplaceDwrite = "无法安装补丁：替换“dwrite.dll”失败，Assetto Corsa 是否仍在运行？";
++        public const string CannotInstallGeneric = "无法安装补丁：{0}";
++        public const string AutoUpdateDisabled = "自动更新已关闭";
++        public const string FailedLoadVersions = "加载版本信息失败";
++        public const string ManuallyPickedPreventsAutoUpdate = "已手动选择版本，自动更新不会覆盖它";
++        public const string PatchNotInstalled = "尚未安装自定义着色器补丁";
++        public const string TestedInstalled = "已安装经过充分测试的版本";
++        public const string RecommendedInstalled = "已安装推荐版本";
++        public const string LatestInstalled = "已安装最新版本";
++        public const string NewerInstalled = "已安装更新的版本";
++        public const string CannotRemoveReplaceDwrite = "无法移除补丁：删除“dwrite.dll”失败，Assetto Corsa 是否仍在运行？";
++        public const string CannotRemoveGeneric = "无法移除补丁：{0}";
++    }
++
++}
+diff --git a/AcManager.Tools/Helpers/SettingsHolder.Locale.cs b/AcManager.Tools/Helpers/SettingsHolder.Locale.cs
+--- a/AcManager.Tools/Helpers/SettingsHolder.Locale.cs
++++ b/AcManager.Tools/Helpers/SettingsHolder.Locale.cs
+@@ -1,4 +1,4 @@
+-﻿using System;
++using System;
+ using System.Linq;
+ using FirstFloor.ModernUI.Helpers;
+ using FirstFloor.ModernUI.Presentation;
+@@ -25,7 +25,7 @@
+             private bool? _loadUnpacked;
+ 
+             public bool LoadUnpacked {
+-                get => _loadUnpacked ?? (_loadUnpacked = ValuesStorage.Get("Settings.LocaleSettings.LoadUnpacked", false)).Value;
++                get => _loadUnpacked ?? (_loadUnpacked = ValuesStorage.Get("Settings.LocaleSettings.LoadUnpacked", true)).Value;
+                 set {
+                     if (Equals(value, _loadUnpacked)) return;
+                     _loadUnpacked = value;
+@@ -37,7 +37,7 @@
+             private bool? _resxLocalesMode;
+ 
+             public bool ResxLocalesMode {
+-                get => _resxLocalesMode ?? (_resxLocalesMode = ValuesStorage.Get("Settings.LocaleSettings.ResxLocalesMode", false)).Value;
++                get => _resxLocalesMode ?? (_resxLocalesMode = ValuesStorage.Get("Settings.LocaleSettings.ResxLocalesMode", true)).Value;
+                 set {
+                     if (Equals(value, _resxLocalesMode)) return;
+                     _resxLocalesMode = value;
+@@ -79,4 +79,4 @@
+         private static LocaleSettings _locale;
+         public static LocaleSettings Locale => _locale ?? (_locale = new LocaleSettings());
+     }
+-}
+\ No newline at end of file
++}
+diff --git a/AcManager.Tools/Miscellaneous/AppUpdater.cs b/AcManager.Tools/Miscellaneous/AppUpdater.cs
+--- a/AcManager.Tools/Miscellaneous/AppUpdater.cs
++++ b/AcManager.Tools/Miscellaneous/AppUpdater.cs
+@@ -1,4 +1,4 @@
+-﻿// #define FORCE_UPDATE
++// #define FORCE_UPDATE
+ // #define SKIP_ACTUAL_UPDATE
+ 
+ using System;
+@@ -84,6 +84,9 @@
+         }
+ 
+         public override Task CheckAndUpdateIfNeeded() {
++            if (Environment.GetEnvironmentVariable("CM_L10N_TEST") == "1") {
++                return Task.Delay(0);
++            }
+ #if !FORCE_UPDATE
+             if (!MainExecutingFile.IsPacked) {
+                 LatestError = ToolsStrings.AppUpdater_UnpackedVersionMessage;
+@@ -480,4 +483,4 @@
+             return InternalUtils.LoadChangelog(CmApiProvider.UserAgent, true);
+         }
+     }
+-}
+\ No newline at end of file
++}
+diff --git a/AcManager.Tools/Miscellaneous/PatchSettingsModel.cs b/AcManager.Tools/Miscellaneous/PatchSettingsModel.cs
+--- a/AcManager.Tools/Miscellaneous/PatchSettingsModel.cs
++++ b/AcManager.Tools/Miscellaneous/PatchSettingsModel.cs
+@@ -1,6 +1,7 @@
+ using System;
+ using System.Collections.Generic;
+ using System.ComponentModel;
++using System.Globalization;
+ using System.IO;
+ using System.IO.Compression;
+ using System.Linq;
+@@ -457,14 +458,15 @@
+ 
+             public PatchPage([NotNull] string name, [NotNull] string description, [NotNull] string pageId, [NotNull] Uri source,
+                     bool mainPage = true) {
+-                DisplayName = name;
+-                Description = description;
++                var chinese = CspDisplayLocalization.IsChinese;
++                DisplayName = chinese ? CspDisplayLocalization.Page(name) : name;
++                Description = chinese ? CspDisplayLocalization.Description(name, description) : description;
+                 Id = pageId ?? throw new ArgumentNullException(nameof(pageId));
+                 Source = source;
+                 if (PatchHelper.IsFeatureSupported(PatchHelper.FeatureGroupedModules)) {
+-                    Group = mainPage ? "Patch" : "Downloadable";
++                    Group = chinese ? CspDisplayLocalization.Group(mainPage ? "Patch" : "Downloadable") : mainPage ? "Patch" : "Downloadable";
+                 } else {
+-                    Group = "Patch";
++                    Group = chinese ? CspDisplayLocalization.Group("Patch") : "Patch";
+                 }
+             }
+ 
+@@ -476,16 +478,23 @@
+                 Description = config.ShortDescription;
+                 Config = config;
+                 Id = config.Id;
++                string group;
+                 if (PatchHelper.IsFeatureSupported(PatchHelper.FeatureGroupedModules)) {
+                     var g = DisplayName.Split(':');
+                     if (g.Length == 2) {
+-                        Group = g[0];
++                        group = g[0];
+                         DisplayName = g[1].TrimStart();
+                     } else {
+-                        Group = "Patch";
++                        group = "Patch";
+                     }
+                 } else {
+-                    Group = "Extensions";
++                    group = "Extensions";
++                }
++                if (CspDisplayLocalization.IsChinese) {
++                    Group = CspDisplayLocalization.Group(group);
++                    DisplayName = CspDisplayLocalization.Page(DisplayName);
++                } else {
++                    Group = group;
+                 }
+             }
+ 
+@@ -627,4 +636,87 @@
+             return ret.ToString();
+         }
+     }
+-}
+\ No newline at end of file
++
++    /** Chinese labels for CSP-supplied settings pages. CSP titles arrive as plain English INI fields, not CM resources. */
++    internal static class CspDisplayLocalization {
++        private static readonly Dictionary<string, string> Groups = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase) {
++            ["Patch"] = "补丁",
++            ["Extensions"] = "扩展",
++            ["Downloadable"] = "可下载内容",
++            ["Input"] = "输入",
++            ["Simulation"] = "模拟",
++            ["Graphics"] = "画面",
++            ["Camera"] = "视角",
++            ["Display mode"] = "显示模式",
++            ["Cars"] = "车辆",
++            ["Track"] = "赛道",
++            ["Other"] = "其他",
++            ["UI"] = "界面",
++            ["Sound"] = "声音"
++        };
++
++        private static readonly Dictionary<string, string> Pages = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase) {
++            ["About & Updates"] = "关于与更新",
++            ["Cars configs"] = "车辆配置",
++            ["Cars textures"] = "车辆贴图",
++            ["Cars VAO"] = "车辆 VAO",
++            ["Tracks configs"] = "赛道配置",
++            ["Tracks VAO"] = "赛道 VAO",
++            ["Backgrounds"] = "背景",
++            ["General settings"] = "常规设置",
++            ["Experiments"] = "实验功能",
++            ["Optimizations"] = "性能优化",
++            ["Wheel (FFB Tweaks)"] = "方向盘（力反馈调校）",
++            ["Gamepad FX"] = "手柄特效",
++            ["Keyboard & Mouse"] = "键盘与鼠标",
++            ["Control tweaks"] = "操控微调",
++            ["Logitech G27/29"] = "罗技 G27/G29",
++            ["AI (New Behavior)"] = "AI（新行为）",
++            ["Audio"] = "音频",
++            ["Hotlap & Ghost"] = "单圈计时与幽灵车",
++            ["Surfaces FX"] = "路面特效",
++            ["Adjustments"] = "画面调整",
++            ["Extra FX"] = "额外特效",
++            ["Lighting FX"] = "光照特效",
++            ["Particles FX"] = "粒子特效",
++            ["Reflections FX"] = "反射特效",
++            ["Smart Shadows"] = "智能阴影",
++            ["Weather FX"] = "天气特效",
++            ["General"] = "通用",
++            ["Chase"] = "追尾视角",
++            ["Cockpit (Neck FX)"] = "驾驶舱（颈部视角特效）",
++            ["Free"] = "自由视角",
++            ["Triple"] = "三屏显示",
++            ["VR"] = "虚拟现实（VR）",
++            ["Custom"] = "自定义显示模式",
++            ["Instruments"] = "车辆仪表",
++            ["Mirrors"] = "后视镜",
++            ["Windscreen FX"] = "挡风玻璃特效",
++            ["Visual"] = "车辆外观"
++        };
++
++        private static readonly Dictionary<string, string> Descriptions = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase) {
++            ["About & Updates"] = "已安装版本与新版本",
++            ["Cars configs"] = "灯光、额外仪表及更多内容",
++            ["Cars textures"] = "让轮胎外观随车辆设置变化",
++            ["Cars VAO"] = "逐顶点环境光遮蔽",
++            ["Tracks configs"] = "灯光及其他内容",
++            ["Tracks VAO"] = "逐顶点环境光遮蔽",
++            ["Backgrounds"] = "加载界面"
++        };
++
++        public static bool IsChinese => CultureInfo.CurrentUICulture.Name.StartsWith("zh", StringComparison.OrdinalIgnoreCase);
++
++        public static string Group(string name) {
++            return Groups.TryGetValue(name, out var value) ? value : name;
++        }
++
++        public static string Page(string name) {
++            return Pages.TryGetValue(name, out var value) ? value : name;
++        }
++
++        public static string Description(string pageName, string description) {
++            return Descriptions.TryGetValue(pageName, out var value) ? value : description;
++        }
++    }
++}
+diff --git a/AcManager.Tools/Objects/PythonAppConfigSection.cs b/AcManager.Tools/Objects/PythonAppConfigSection.cs
+--- a/AcManager.Tools/Objects/PythonAppConfigSection.cs
++++ b/AcManager.Tools/Objects/PythonAppConfigSection.cs
+@@ -1,4 +1,4 @@
+-﻿using System;
++using System;
+ using System.Collections.Generic;
+ using System.Collections.ObjectModel;
+ using System.Linq;
+@@ -55,8 +55,8 @@
+                                 pair.Value.Commentaries?.GetValueOrDefault(x.Key)?.Split('\n')[0],
+                                 values?.GetValueOrDefault(x.Key), values != null)).NonNull()) {
+             Key = pair.Key;
+-            HintTop = PrepareHint(pair.Value.GetNonEmpty("__HINT_TOP"));
+-            HintBottom = PrepareHint(pair.Value.GetNonEmpty("__HINT_BOTTOM"));
++            HintTop = CspChineseUi.Translate(PrepareHint(pair.Value.GetNonEmpty("__HINT_TOP")));
++            HintBottom = CspChineseUi.Translate(PrepareHint(pair.Value.GetNonEmpty("__HINT_BOTTOM")));
+             PluginSettings = pair.Value.GetNonEmpty("__PLUGIN_SETTINGS")?.Split(',').Select(x => x.Trim()).ToList();
+ 
+             var comments = pair.Value.Commentary?.Split('\n');
+@@ -69,10 +69,10 @@
+                 var match = SectionName.Match(name);
+                 if (match.Success && match.Groups[2].Success && match.Groups[2].Length > 50) {
+                     name = PythonAppConfig.CapitalizeFirst(match.Groups[1].Value).Trim();
+-                    ToolTip = PythonAppConfig.CapitalizeFirst(match.Groups[2].Value).Trim();
++                    ToolTip = CspChineseUi.Translate(PythonAppConfig.CapitalizeFirst(match.Groups[2].Value).Trim());
+                 }
+ 
+-                DisplayName = PythonAppConfig.CapitalizeFirst(name);
++                DisplayName = CspChineseUi.Translate(PythonAppConfig.CapitalizeFirst(name));
+             }
+ 
+             if (comments?.Length > 1 && comments[1].StartsWith(@"; section tweaks")) {
+@@ -81,11 +81,11 @@
+             }
+         }
+ 
+-        public string FullName => this.GetByIdOrDefault("FULLNAME")?.Value ?? DisplayName;
++        public string FullName => CspChineseUi.Translate(this.GetByIdOrDefault("FULLNAME")?.Value ?? DisplayName);
+         public string Preview => this.GetByIdOrDefault("PREVIEW")?.Value;
+         public string Order => this.GetByIdOrDefault("ORDER")?.Value;
+-        public string Description => this.GetByIdOrDefault("DESCRIPTION")?.Value;
+-        public string ShortDescription => this.GetByIdOrDefault("SHORT_DESCRIPTION")?.Value;
++        public string Description => CspChineseUi.Translate(this.GetByIdOrDefault("DESCRIPTION")?.Value);
++        public string ShortDescription => CspChineseUi.Translate(this.GetByIdOrDefault("SHORT_DESCRIPTION")?.Value);
+ 
+         public string Url {
+             get {
+@@ -96,4 +96,4 @@
+ 
+         public string Id => Key;
+     }
+-}
+\ No newline at end of file
++}
+diff --git a/AcManager.Tools/Objects/PythonAppConfigValue.cs b/AcManager.Tools/Objects/PythonAppConfigValue.cs
+--- a/AcManager.Tools/Objects/PythonAppConfigValue.cs
++++ b/AcManager.Tools/Objects/PythonAppConfigValue.cs
+@@ -1,4 +1,4 @@
+-﻿using System;
++using System;
+ using System.Collections.Generic;
+ using System.Linq;
+ using System.Text.RegularExpressions;
+@@ -170,8 +170,8 @@
+                 Func<IPythonAppConfigValueProvider, bool> isEnabledTest, Func<IPythonAppConfigValueProvider, bool> isHiddenTest,
+                 bool isNew, string originalValue) {
+             OriginalKey = key;
+-            DisplayName = name;
+-            ToolTip = toolTip ?? key;
++            DisplayName = CspChineseUi.Translate(name);
++            ToolTip = CspChineseUi.Translate(toolTip ?? key);
+             Value = value;
+             IsEnabledTest = isEnabledTest;
+             IsHiddenTest = isHiddenTest;
+@@ -482,4 +482,4 @@
+             }
+         }
+     }
+-}
+\ No newline at end of file
++}
+diff --git a/FirstFloor.ModernUI/Assets/CornerRadius.Win11.xaml b/FirstFloor.ModernUI/Assets/CornerRadius.Win11.xaml
+--- a/FirstFloor.ModernUI/Assets/CornerRadius.Win11.xaml
++++ b/FirstFloor.ModernUI/Assets/CornerRadius.Win11.xaml
+@@ -18,4 +18,4 @@
+ 
+   <!-- Small elements: check boxes, progress bars, scrollbars -->
+   <CornerRadius x:Key="CornerRadiusSmall">2</CornerRadius>
+-</ResourceDictionary>
+\ No newline at end of file
++</ResourceDictionary>
+diff --git a/FirstFloor.ModernUI/Assets/CornerRadius.xaml b/FirstFloor.ModernUI/Assets/CornerRadius.xaml
+--- a/FirstFloor.ModernUI/Assets/CornerRadius.xaml
++++ b/FirstFloor.ModernUI/Assets/CornerRadius.xaml
+@@ -20,4 +20,4 @@
+ 
+   <!-- Small elements: check boxes, progress bars, scrollbars -->
+   <CornerRadius x:Key="CornerRadiusSmall">0</CornerRadius>
+-</ResourceDictionary>
+\ No newline at end of file
++</ResourceDictionary>
+diff --git a/AcManager.Tools/Objects/CspChineseUi.cs b/AcManager.Tools/Objects/CspChineseUi.cs
+new file mode 100644
+--- /dev/null
++++ b/AcManager.Tools/Objects/CspChineseUi.cs
+@@ -0,0 +1,210 @@
++using System;
++using System.Collections.Generic;
++using System.Globalization;
++using System.Text.RegularExpressions;
++using JetBrains.Annotations;
++
++namespace AcManager.Tools.Objects {
++    /// <summary>
++    /// Chinese display strings for CSP's INI-driven settings UI.
++    /// The INI files are parsed in English; translation happens only when a label is displayed.
++    /// Curated for CSP 0.3.1 build 4302 in this build. Unknown strings intentionally stay in English.
++    /// </summary>
++    internal static class CspChineseUi {
++        private static readonly Dictionary<string, string> Exact = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase) {
++            // Weather FX metadata and option labels (extension/config/weather_fx.ini)
++            { @"Graphics: Weather FX", @"画面：天气特效" },
++            { @"New fully dynamic fully customizable weather system which allows for 24 hour races and more.", @"全新的全动态、可自定义天气系统，支持 24 小时昼夜循环等。" },
++            { @"New weather", @"全新天气系统" },
++            { @"Active", @"启用" },
++            { @"Enabled", @"启用" },
++            { @"Disabled", @"禁用" },
++            { @"Controller script", @"天气控制器脚本" },
++            { @"Weather style", @"天气样式" },
++            { @"Use compatible sky shader", @"使用兼容的天空着色器" },
++            { @"Improve stars render", @"提高星空渲染质量" },
++            { @"Extra clouds fidelity", @"增强云层细节" },
++            { @"Extra visual effects", @"额外视觉效果" },
++            { @"Increased cloud shadows resolution", @"提高云影分辨率" },
++            { @"Update sky in reflections less often", @"降低反射中天空的更新频率" },
++            { @"Reset time on subsequent sessions", @"在后续赛事中重置时间" },
++            { @"Force AI headlights", @"强制开启 AI 车灯" },
++            { @"Force headlights for other drivers online", @"强制开启其他线上玩家的车灯" },
++            { @"Turn headlights on and off automatically", @"自动开关车灯" },
++            { @"Turn wipers on and off automatically", @"自动开关雨刷" },
++            { @"Add mirage-like reflections", @"添加海市蜃楼般的反射" },
++            { @"Occasionally refresh static reflections", @"偶尔刷新静态反射" },
++            { @"Delay between updates", @"更新间隔" },
++            { @"Include emissive meshes in static cubemap", @"将自发光网格纳入静态立方体贴图" },
++            { @"Full resolution", @"完整分辨率" },
++            { @"Disable anamorphic glare", @"关闭变形镜头眩光" },
++            { @"Disable ghost glare", @"关闭重影眩光" },
++            { @"Disable chromatic aberration", @"关闭色差" },
++            { @"Allow to set wind speed above 35 km/h or temperature outside of regular 0…36° range", @"允许风速超过 35 km/h，或温度超出常规 0…36°C 范围" },
++            { @"Automatically guess white reference point", @"自动推断白点参考值" },
++            { @"set to 0 to disable WeatherFX", @"设为 0 可禁用天气特效" },
++            { @"Weather scripts can create custom visual effects, this option can turn it off if needed", @"天气脚本可创建自定义视觉效果；如有需要，可用此项将其关闭" },
++            { @"on newer systems, disabling this option might increase FPS by 2%", @"在较新的系统上，关闭此项可能使帧率提高 2%" },
++            { @"in Quick Drive Weekend mode reset time to starting time of the next day for following sessions", @"在快速驾驶的周末模式下，后续赛事的时间重置为次日开始时间" },
++            { @"works best with heat distortion from Extra FX", @"与 Extra FX 的热浪扭曲配合效果最佳" },
++            { @"force to run post-processing in full resolution, might reduce performance", @"强制以完整分辨率运行后处理，可能会降低性能" },
++            { @"might help with overly dark ideal line, driver tags and such", @"可能有助于改善行车线、车手标签等过暗的问题" },
++            { @"recommended", @"推荐" },
++            { @"Extension", @"扩展" },
++            { @"Basic", @"基础" },
++            { @"Performance", @"性能" },
++            { @"Miscellaneous", @"其他" },
++            { @"Static reflections", @"静态反射" },
++            { @"Post-processing tweaks", @"后处理微调" },
++            { @"Post-processing first person view adjustments", @"后处理第一人称视角微调" },
++            { @"Post-processing first persion view adjustments", @"后处理第一人称视角微调" },
++            { @"Experimental tweaks", @"实验性微调" },
++            { @"Tweaks", @"微调" },
++            { @"Style settings", @"样式设置" },
++            { @"If you are looking for controller settings, they have been moved to the Quick Drive weather type selection, allowing you to choose a fixed weather type or configure something more complex.", @"天气控制器设置已移至“快速驾驶 → 天气类型”中，你可以在那里选择固定天气，或配置更复杂的天气。" },
++            { @"look for controller.lua in extension/weather-controllers", @"在 extension/weather-controllers 中查找 controller.lua" },
++            { @"look for weather.lua in extension/weather", @"在 extension/weather 中查找 weather.lua" },
++
++            // Frequently reused CSP option labels (all 56 installed 0.3.1 build 4302 configs surveyed).
++            { @"Quality", @"质量" },
++            { @"Sharpness", @"锐度" },
++            { @"Script", @"脚本" },
++            { @"Enable condition", @"启用条件" },
++            { @"Mode", @"模式" },
++            { @"Opacity", @"不透明度" },
++            { @"Resolution", @"分辨率" },
++            { @"Limit for particles", @"粒子数量上限" },
++            { @"Distance multiplier", @"距离倍数" },
++            { @"Cast shadows", @"投射阴影" },
++            { @"Debug mode", @"调试模式" },
++            { @"Disable for interior cameras", @"车内视角禁用" },
++            { @"FOV speed", @"视野变化速度" },
++            { @"Adjust MIP bias", @"调整 MIP 偏移" },
++            { @"Enable", @"启用" },
++            { @"Resolution of an subframe", @"子帧分辨率" },
++            { @"Margin between frames", @"帧间边距" },
++            { @"Maximum latency", @"最大延迟" },
++            { @"Final brightness", @"最终亮度" },
++            { @"Steps", @"步数" },
++            { @"Brightness", @"亮度" },
++            { @"Move speed, faster", @"快速移动速度" },
++            { @"Move speed, slower", @"慢速移动速度" },
++            { @"FOV lag", @"视野延迟" },
++            { @"Extra smooth movement", @"额外平滑移动" },
++            { @"Zoom with mouse wheel", @"鼠标滚轮缩放" },
++            { @"Control DOF with Alt and mouse wheel", @"按住 Alt 并滚轮控制景深" },
++            { @"Method", @"方法" },
++            { @"Provide reactive mask", @"提供响应遮罩" },
++            { @"Near plane, m", @"近裁剪面（米）" },
++            { @"Far plane, m", @"远裁剪面（米）" },
++            { @"Hide all icons in the top left corner", @"隐藏左上角的所有图标" },
++            { @"Render style", @"渲染样式" },
++            { @"Use without VR or TrackIR in race", @"比赛时无需 VR 或 TrackIR 即可使用" },
++            { @"Use in replays", @"在回放中启用" },
++            { @"Use with VR", @"VR 下启用" },
++            { @"Use with TrackIR devices working", @"配合正在工作的 TrackIR 设备使用" },
++            { @"Filtering speed", @"过滤速度" },
++            { @"Velocity", @"速度" },
++            { @"Steering", @"转向" },
++            { @"Velocity full speed", @"速度满幅" },
++            { @"Velocity filtering speed", @"速度过滤速度" },
++            { @"Velocity tilt split", @"速度倾斜分界" },
++            { @"Velocity inverse tilt", @"反转速度倾斜" },
++            { @"Steering filtering speed", @"转向过滤速度" },
++            { @"Steering tilt split", @"转向倾斜分界" },
++            { @"Steering inverse tilt", @"反转转向倾斜" },
++            { @"Vertical axis filtering speed", @"垂直轴过滤速度" },
++            { @"Horizon lock", @"地平线锁定" },
++            { @"Horizon lock to track surface", @"地平线锁定到赛道表面" },
++            { @"Tilt with X G-force", @"随 X 轴 G 值倾斜" },
++            { @"Tilt with Z G-force", @"随 Z 轴 G 值倾斜" },
++            { @"Base head tilt", @"头部基础侧倾" },
++            { @"Base head yaw", @"头部基础偏航" },
++            { @"Mouse sensitivity", @"鼠标灵敏度" },
++            { @"Maximum offset", @"最大偏移" },
++            { @"Slow response gain", @"慢响应增益" },
++            { @"Slow response speed", @"慢响应速度" },
++            { @"Speed limit", @"速度上限" },
++            { @"Show in mirrors", @"在后视镜中显示" },
++            { @"Render in mirrors", @"在后视镜中渲染" },
++            { @"Reset with new session in multi-session race", @"多节比赛中新赛事开始时重置" },
++            { @"Reset with restart", @"重新开始时重置" },
++            { @"Allow dynamic local cubemaps", @"允许动态本地方位立方体贴图" },
++            { @"Step", @"步进" },
++            { @"Show message", @"显示消息" },
++            { @"Coefficient multiplier", @"系数倍数" },
++            { @"Angle multiplier", @"角度倍数" },
++            { @"Server details", @"服务器信息" },
++            { @"Car details", @"车辆信息" },
++            { @"Submit depth buffers", @"提交深度缓冲区" },
++            { @"Use realistic speedometers", @"使用拟真速度表" },
++            { @"Use realistic tachometers", @"使用拟真转速表" },
++            { @"Automatically cancel turn signals", @"自动取消转向灯" },
++            { @"Switch turn signals on and off automatically", @"自动开关转向灯" },
++            { @"Switch turn signals automatically in pits only", @"仅在维修区自动开关转向灯" },
++            { @"Use Xbox joystick for looking", @"使用 Xbox 摇杆控制视角" },
++            { @"Xbox joystick deadzone", @"Xbox 摇杆死区" },
++            { @"Xbox joystick exponent", @"Xbox 摇杆指数" },
++            { @"Mapping function", @"映射函数" },
++            { @"Linear scale", @"线性缩放" },
++            { @"Angular scale", @"角度缩放" },
++            { @"GPU to use", @"使用的 GPU" },
++            { @"Idle in background", @"在后台时降低资源占用" },
++            { @"Activate efficiency mode when idling in background", @"在后台空闲时启用效率模式" },
++            { @"Allow exclusive fullscreen", @"允许独占全屏" },
++            { @"Adaptive V-sync", @"自适应垂直同步" },
++            { @"VRR / uncapped FPS", @"VRR / 不限制帧率" },
++            { @"Save window position and size", @"保存窗口位置和大小" },
++            { @"Confine cursor to window", @"将鼠标限制在窗口内" },
++            { @"Topmost window", @"窗口置顶" },
++            { @"Off", @"关闭" },
++            { @"On", @"开启" },
++            { @"Never", @"从不" },
++            { @"Always", @"始终" },
++            { @"Auto", @"自动" },
++            { @"Automatic", @"自动" },
++            { @"Manual", @"手动" },
++            { @"None", @"无" },
++            { @"Default", @"默认" },
++            { @"Low", @"低" },
++            { @"Medium", @"中" },
++            { @"High", @"高" },
++            { @"Ultra", @"极高" },
++            { @"Custom", @"自定义" },
++            { @"Yes", @"是" },
++            { @"No", @"否" },
++
++            // Range/flag help generated by CSP. These are tooltip-only, never parsed back.
++            { @"1 or 0", @"1 为开启，0 为关闭" },
++            { @"1 or 0; new", @"1 为开启，0 为关闭（新增）" },
++            { @"two numbers", @"两个数值" },
++            { @"from 0 to 1, perc.", @"范围 0 至 1，百分比" },
++            { @"from 0 to 2, perc.", @"范围 0 至 2，百分比" },
++            { @"from 0 to 3, perc.", @"范围 0 至 3，百分比" },
++            { @"from 0 to 1, perc", @"范围 0 至 1，百分比" }
++        };
++
++        private static readonly Regex rangePercent = new Regex(@"^from ([0-9.]+) to ([0-9.]+), perc\.?$", RegexOptions.IgnoreCase);
++        private static readonly Regex rangeUnit = new Regex(@"^from ([0-9.]+) to ([0-9.]+), round to ([0-9.]+)$", RegexOptions.IgnoreCase);
++        private static readonly Regex enabledOnly = new Regex(@"^1 or 0; only with ([A-Z0-9_]+)$", RegexOptions.IgnoreCase);
++
++        private static bool IsChineseUi {
++            get {
++                var name = CultureInfo.CurrentUICulture.Name;
++                return name.StartsWith(@"zh", StringComparison.OrdinalIgnoreCase);
++            }
++        }
++
++        public static string Translate([CanBeNull] string value) {
++            if (string.IsNullOrEmpty(value) || !IsChineseUi) return value;
++            string translated;
++            var key = value.Trim();
++            if (Exact.TryGetValue(key, out translated)) return translated;
++            Match m;
++            if ((m = rangePercent.Match(key)).Success) return $"范围 {m.Groups[1].Value} 至 {m.Groups[2].Value}，百分比";
++            if ((m = rangeUnit.Match(key)).Success) return $"范围 {m.Groups[1].Value} 至 {m.Groups[2].Value}，步进 {m.Groups[3].Value}";
++            if ((m = enabledOnly.Match(key)).Success) return $"1 为开启，0 为关闭；仅启用 {m.Groups[1].Value} 时可用";
++            return value;
++        }
++    }
++}

@@ -1,0 +1,2610 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="OfficialStarter_CannotRunGame" xml:space="preserve">
+    <value>无法运行游戏</value>
+  </data>
+  <data name="OfficialStarter_OriginalLauncherIsMissing" xml:space="preserve">
+    <value>官方启动器丢失,请在设置中更换启动方式</value>
+  </data>
+  <data name="OfficialStarter_RestoreOriginalLauncher" xml:space="preserve">
+    <value>请恢复使用官方启动器再试一次(或者在设置中更换其他启动方式)</value>
+  </data>
+  <data name="OfficialStarter_RestoreLauncherManually" xml:space="preserve">
+    <value>无法恢复官方原版启动器,请用Steam验证本地文件人工修复官方启动器,并且把“AssettoCorsa.exe”改名成“AssettoCorsa_backup_sp.exe”</value>
+  </data>
+  <data name="OfficialStarter_CannotRun" xml:space="preserve">
+    <value>无法运行</value>
+  </data>
+  <data name="OfficialStarter_GameIsTooOld" xml:space="preserve">
+    <value>无法使用官方启动器:游戏太老了.请问是否要切换到Tricky Starter?随时可以在设置/驾驶部分改变这个设定</value>
+  </data>
+  <data name="NotSupported" xml:space="preserve">
+    <value>不支持</value>
+  </data>
+  <data name="OfficialStarter_UpdateAC" xml:space="preserve">
+    <value>请升级AC然后更改启动器为其他选项</value>
+  </data>
+  <data name="TryAgainDot" xml:space="preserve">
+    <value>再试一次</value>
+  </data>
+  <data name="OfficialStarter_DownloadAndRestore" xml:space="preserve">
+    <value>无法恢复原版官方启动器. 请[url="https://drive.google.com/file/d/0B6GfX1zRa8pOcUxlTlU2WWZZTWM/view?usp=drivesdk"]手动恢复[/url].</value>
+  </data>
+  <data name="ReplayHelper_CannotSaveReplay" xml:space="preserve">
+    <value>无法保存录像</value>
+  </data>
+  <data name="ReplayHelper_CannotUnsaveReplay" xml:space="preserve">
+    <value>无法取消录像保存</value>
+  </data>
+  <data name="CarSetupObject_TyresPressure_LeftFront" xml:space="preserve">
+    <value>左前</value>
+  </data>
+  <data name="CarSetupObject_TyresPressure_RightFront" xml:space="preserve">
+    <value>右前</value>
+  </data>
+  <data name="CarSetupObject_TyresPressure_LeftRear" xml:space="preserve">
+    <value>左后</value>
+  </data>
+  <data name="CarSetupObject_TyresPressure_RightRear" xml:space="preserve">
+    <value>右后</value>
+  </data>
+  <data name="CarSetupObject_Load_InvalidLocation" xml:space="preserve">
+    <value>无效的位置</value>
+  </data>
+  <data name="FontObject_Disabling_SomeCarsNeedThisFont" xml:space="preserve">
+    <value>有些车辆需要这个字体,你确定要禁用它?</value>
+  </data>
+  <data name="FontObject_DisableFont" xml:space="preserve">
+    <value>禁用字体</value>
+  </data>
+  <data name="AcObject_CannotToggle_Commentary" xml:space="preserve">
+    <value>确定在目标文件夹里没有在运行的插件</value>
+  </data>
+  <data name="AcObject_CannotToggleExt" xml:space="preserve">
+    <value>无法切换:{0}</value>
+  </data>
+  <data name="AcObject_CannotToggle" xml:space="preserve">
+    <value>无法切换</value>
+  </data>
+  <data name="AcObject_CannotDelete" xml:space="preserve">
+    <value>无法删除</value>
+  </data>
+  <data name="FontObject_DeleteFont" xml:space="preserve">
+    <value>删除字体</value>
+  </data>
+  <data name="FontObject_Deleting_SomeCarsNeedThisFont" xml:space="preserve">
+    <value>有些车辆需要这个字体,你确定要删除它?</value>
+  </data>
+  <data name="KunosCareer_Championship" xml:space="preserve">
+    <value>锦标赛</value>
+  </data>
+  <data name="KunosCareer_SingleEvents" xml:space="preserve">
+    <value>独立赛事</value>
+  </data>
+  <data name="PpFilterObject_CannotSave" xml:space="preserve">
+    <value>无法保持画面后处理滤镜</value>
+  </data>
+  <data name="PpFilterObject_MakeSureCouldBeOverwritten" xml:space="preserve">
+    <value>确定文件是可写的</value>
+  </data>
+  <data name="ReplayReader_UnsupportedFormat" xml:space="preserve">
+    <value>不支持的格式</value>
+  </data>
+  <data name="ReplayObject_PreviousSession" xml:space="preserve">
+    <value>上一节</value>
+  </data>
+  <data name="JumpStart_CarLocked" xml:space="preserve">
+    <value>锁定车辆</value>
+  </data>
+  <data name="JumpStart_DriveThrough" xml:space="preserve">
+    <value>通过维修区</value>
+  </data>
+  <data name="JumpStart_TeleportToPit" xml:space="preserve">
+    <value>传送到维修区</value>
+  </data>
+  <data name="ShowroomObject_CannotToggleSound" xml:space="preserve">
+    <value>无法切换音效</value>
+  </data>
+  <data name="ShowroomObject_CannotToggleSound_Commentary" xml:space="preserve">
+    <value>确定没有正在运行的插件需要使用展厅的声音文件</value>
+  </data>
+  <data name="TrackBaseObject_Specs_PitsNumber" xml:space="preserve">
+    <value>{0} 号维修区位置</value>
+  </data>
+  <data name="LogHelper_CannotConnectToRemoteServer" xml:space="preserve">
+    <value>无法连接到远程服务器</value>
+  </data>
+  <data name="LogHelper_DriverIsMissing" xml:space="preserve">
+    <value>车手模型可能丢失</value>
+  </data>
+  <data name="LogHelper_PasswordIsInvalid" xml:space="preserve">
+    <value>密码无效</value>
+  </data>
+  <data name="LogHelper_SuspensionIsMissing" xml:space="preserve">
+    <value>缺少悬挂系统对象 (SUSP_LF, SUSP_LR, …)</value>
+  </data>
+  <data name="LogHelper_WheelsAreMissing" xml:space="preserve">
+    <value>缺少轮胎对象 (WHEEL_LF, WHEEL_LR, …)</value>
+  </data>
+  <data name="LogHelper_TimeAttackNotSupported" xml:space="preserve">
+    <value>这条赛道不支持时间挑战模式</value>
+  </data>
+  <data name="LogHelper_DefaultPpFilterIsMissing" xml:space="preserve">
+    <value>找不到需要的画面后处理滤镜 (default.ini)</value>
+  </data>
+  <data name="LogHelper_PpFilterIsMissing" xml:space="preserve">
+    <value>找不到后处理滤镜 "{0}"</value>
+  </data>
+  <data name="LogHelper_ShaderIsMissing" xml:space="preserve">
+    <value>找不到Shader "{0}" (可能因为AC升级被去除),模型需要修正</value>
+  </data>
+  <data name="LogHelper_CloudsMightBeMissing" xml:space="preserve">
+    <value>云层(内容/贴图/云)可能丢失</value>
+  </data>
+  <data name="AppUpdater_UnpackedVersionMessage" xml:space="preserve">
+    <value>未压缩版本不支持自动更新</value>
+  </data>
+  <data name="AppUpdater_CannotUpdateApp" xml:space="preserve">
+    <value>无法更新Content Manager</value>
+  </data>
+  <data name="AppUpdater_AccessIsDenied" xml:space="preserve">
+    <value>访问被拒绝</value>
+  </data>
+  <data name="AppUpdater_AccessIsDenied_Commentary" xml:space="preserve">
+    <value>由于系统权限问题无法升级app,请手动升级</value>
+  </data>
+  <data name="AppUpdater_CannotLoad" xml:space="preserve">
+    <value>无法加载新版本</value>
+  </data>
+  <data name="AppUpdater_CannotLoad_Commentary" xml:space="preserve">
+    <value>请确定网络连接可用以及Content Manager对文件夹有写入权限</value>
+  </data>
+  <data name="AppUpdater_AccessIsDenied_Short" xml:space="preserve">
+    <value>由于权限问题无法升级app</value>
+  </data>
+  <data name="AppUpdater_CannotLoadShort" xml:space="preserve">
+    <value>无法加载新版本</value>
+  </data>
+  <data name="AppUpdater_UpdateFailed" xml:space="preserve">
+    <value>升级失败</value>
+  </data>
+  <data name="AppUpdater_CannotUpdate_HelpNeeded" xml:space="preserve">
+    <value>无法删除原始文件"{0}"进行升级,请尝试手工删除然后运行"{1}"</value>
+  </data>
+  <data name="AppUpdater_CannotUpdate_Message" xml:space="preserve">
+    <value>无法执行升级:{0}.请尝试手工安装新版本.</value>
+  </data>
+  <data name="Shared_CarSetup" xml:space="preserve">
+    <value>车辆调校</value>
+  </data>
+  <data name="Shared_ControlsPreset" xml:space="preserve">
+    <value>控制器预设</value>
+  </data>
+  <data name="Shared_ForceFeedbackPreset" xml:space="preserve">
+    <value>力回馈预设</value>
+  </data>
+  <data name="Shared_PpFilter" xml:space="preserve">
+    <value>后处理滤镜</value>
+  </data>
+  <data name="Shared_QuickDrivePreset" xml:space="preserve">
+    <value>快速游戏预设</value>
+  </data>
+  <data name="Shared_RaceGridPreset" xml:space="preserve">
+    <value>发车位预设</value>
+  </data>
+  <data name="Shared_AssistsSetupPreset" xml:space="preserve">
+    <value>辅助预设</value>
+  </data>
+  <data name="Shared_Replay" xml:space="preserve">
+    <value>录像</value>
+  </data>
+  <data name="Shared_Weather" xml:space="preserve">
+    <value>天气</value>
+  </data>
+  <data name="SharingHelper_CannotGetShared" xml:space="preserve">
+    <value>无法打开待分享文件</value>
+  </data>
+  <data name="SharingHelper_NotSupported_Commentary" xml:space="preserve">
+    <value>请确定Content Manager是最新版本</value>
+  </data>
+  <data name="SharingHelper_NotSupported" xml:space="preserve">
+    <value>无法打开待分享文件,不支持类型"{0}"</value>
+  </data>
+  <data name="AcObject_CannotBeDisabled" xml:space="preserve">
+    <value>无法禁用</value>
+  </data>
+  <data name="AcObject_NotValidAnymore" xml:space="preserve">
+    <value>不再有效</value>
+  </data>
+  <data name="Common_IdIsTaken" xml:space="preserve">
+    <value>ID被占用了</value>
+  </data>
+  <data name="Online_CannotLoadData" xml:space="preserve">
+    <value>无法加载资料</value>
+  </data>
+  <data name="Common_MakeSureInternetWorks" xml:space="preserve">
+    <value>请确定网络连接可用</value>
+  </data>
+  <data name="Online_CannotParseAddress" xml:space="preserve">
+    <value>无法解析地址</value>
+  </data>
+  <data name="Online_GettingInformationDirectly" xml:space="preserve">
+    <value>正在直接获取信息...</value>
+  </data>
+  <data name="Online_TryingToFindOutHttpPort" xml:space="preserve">
+    <value>正在试图使用Ping指令寻找HTTP端口…</value>
+  </data>
+  <data name="Online_GettingInformationDirectly_SecondAttempt" xml:space="preserve">
+    <value>正在直接获取信息(第二次尝试)...</value>
+  </data>
+  <data name="Online_CannotAccessServer" xml:space="preserve">
+    <value>无法加入服务器</value>
+  </data>
+  <data name="Common_Scanning" xml:space="preserve">
+    <value>扫描中...</value>
+  </data>
+  <data name="Online_ScanningNothingFound" xml:space="preserve">
+    <value>找不到服务器</value>
+  </data>
+  <data name="Online_ScanningNothingFound_Commentary" xml:space="preserve">
+    <value>确定服务器的地址正确而且可以连接到</value>
+  </data>
+  <data name="Online_ScanningProgress" xml:space="preserve">
+    <value>正在扫描 ({0}/{1}), {2} 已找到…</value>
+  </data>
+  <data name="Online_ScanningProgress_Found" xml:space="preserve">
+    <value>{0} 个服务器</value>
+  </data>
+  <data name="Online_Session_LapsDuration" xml:space="preserve">
+    <value>{0} 圈</value>
+  </data>
+  <data name="Online_Server_CarIsMissing" xml:space="preserve">
+    <value>找不到车辆 {0}</value>
+  </data>
+  <data name="Online_Server_CarsAreMissing" xml:space="preserve">
+    <value>找不到车辆 {0}</value>
+  </data>
+  <data name="Online_Server_TrackIsMissing" xml:space="preserve">
+    <value>找不到赛道 {0}</value>
+  </data>
+  <data name="Common_NA" xml:space="preserve">
+    <value>不可用</value>
+  </data>
+  <data name="Online_Server_SessionEnded" xml:space="preserve">
+    <value>比赛结束</value>
+  </data>
+  <data name="Online_Server_MissingCarBbCode" xml:space="preserve">
+    <value>“[url="http://assetto-db.com/car/{0}"]{0}[/url]”</value>
+  </data>
+  <data name="Online_Server_MissingTrackBbCode" xml:space="preserve">
+    <value>“[url="http://assetto-db.com/track/{0}"]{0}[/url]”</value>
+  </data>
+  <data name="Online_Server_CannotRefresh" xml:space="preserve">
+    <value>无法刷新服务器信息</value>
+  </data>
+  <data name="Online_Server_NotImplemented" xml:space="preserve">
+    <value>未部署</value>
+  </data>
+  <data name="Online_Server_CannotPing" xml:space="preserve">
+    <value>服务器不可用(Ping指令失败)</value>
+  </data>
+  <data name="Online_Server_Unavailable" xml:space="preserve">
+    <value>服务器不可用</value>
+  </data>
+  <data name="Online_Server_CarsDoNotMatch" xml:space="preserve">
+    <value>车辆不吻合</value>
+  </data>
+  <data name="Online_Server_UnhandledError" xml:space="preserve">
+    <value>内部错误: {0}.</value>
+  </data>
+  <data name="Plugins_CannotInstall" xml:space="preserve">
+    <value>无法安装插件</value>
+  </data>
+  <data name="Presets_FileFilter" xml:space="preserve">
+    <value>预设 (*{0})|*{0}</value>
+  </data>
+  <data name="Presets_ChooseFileInInitialDirectory" xml:space="preserve">
+    <value>请选择在初始文件夹或者子文件夹中的文件</value>
+  </data>
+  <data name="Common_CannotDo_Title" xml:space="preserve">
+    <value>无法执行</value>
+  </data>
+  <data name="AcRootDirectory_Required" xml:space="preserve">
+    <value>需要设定Assetto Corsa游戏根目录</value>
+  </data>
+  <data name="AcRootDirectory_NotDefined" xml:space="preserve">
+    <value>文件夹未定义</value>
+  </data>
+  <data name="AcRootDirectory_Missing" xml:space="preserve">
+    <value>找不到文件夹</value>
+  </data>
+  <data name="AcRootDirectory_MissingDirectory" xml:space="preserve">
+    <value>找不到文件夹 “{0}”</value>
+  </data>
+  <data name="AcRootDirectory_MissingFile" xml:space="preserve">
+    <value>找不到文件 “{0}”</value>
+  </data>
+  <data name="AcObject_IdIsWrong" xml:space="preserve">
+    <value>ID错误</value>
+  </data>
+  <data name="AcObject_CannotBeMoved" xml:space="preserve">
+    <value>物体无法被移动</value>
+  </data>
+  <data name="AcObject_PlaceIsTaken" xml:space="preserve">
+    <value>位置被占用了</value>
+  </data>
+  <data name="Fonts_RescanUsings" xml:space="preserve">
+    <value>无法重新扫描车辆</value>
+  </data>
+  <data name="Replay_CannotRenameReplays" xml:space="preserve">
+    <value>无法重命名录像</value>
+  </data>
+  <data name="Replay_CannotRenameReplays_Commentary" xml:space="preserve">
+    <value>确定这些文件当前没有被占用</value>
+  </data>
+  <data name="AdditionalContent_Car" xml:space="preserve">
+    <value>车辆</value>
+  </data>
+  <data name="AdditionalContent_CarSkin" xml:space="preserve">
+    <value>涂装</value>
+  </data>
+  <data name="AdditionalContent_Font" xml:space="preserve">
+    <value>字体</value>
+  </data>
+  <data name="AdditionalContent_Showroom" xml:space="preserve">
+    <value>展厅</value>
+  </data>
+  <data name="AdditionalContent_Track" xml:space="preserve">
+    <value>赛道</value>
+  </data>
+  <data name="AdditionalContent_Weather" xml:space="preserve">
+    <value>天气</value>
+  </data>
+  <data name="DirectoryInstallator_FileNotFound" xml:space="preserve">
+    <value>文件未找到</value>
+  </data>
+  <data name="ArchiveInstallator_PasswordIsRequired" xml:space="preserve">
+    <value>需要密码</value>
+  </data>
+  <data name="ArchiveInstallator_PasswordIsInvalid" xml:space="preserve">
+    <value>密码无效</value>
+  </data>
+  <data name="ArchiveInstallator_InitializationFault" xml:space="preserve">
+    <value>解压器未初始化</value>
+  </data>
+  <data name="ArchiveInstallator_UnsupportedEncryption" xml:space="preserve">
+    <value>不支持 {0} 加密方式</value>
+  </data>
+  <data name="Installator_UpdateEverything" xml:space="preserve">
+    <value>更新所有内容</value>
+  </data>
+  <data name="Installator_RemoveExistingFirst" xml:space="preserve">
+    <value>先删除已有项目</value>
+  </data>
+  <data name="ContentInstallation_KeepUiInformation" xml:space="preserve">
+    <value>保留界面信息</value>
+  </data>
+  <data name="ContentInstallation_KeepSkinsPreviews" xml:space="preserve">
+    <value>保留涂装预览</value>
+  </data>
+  <data name="ContentInstallation_KeepUiInformationAndSkinsPreviews" xml:space="preserve">
+    <value>保留界面信息和涂装预览</value>
+  </data>
+  <data name="Installator_KeepSkinPreview" xml:space="preserve">
+    <value>保留涂装预览</value>
+  </data>
+  <data name="Installator_KeepUiInformationAndSkinPreview" xml:space="preserve">
+    <value>保留界面信息和涂装预览</value>
+  </data>
+  <data name="Input_Axle" xml:space="preserve">
+    <value>轴 {0}</value>
+  </data>
+  <data name="Input_Button" xml:space="preserve">
+    <value>按钮 {0}</value>
+  </data>
+  <data name="Common_CannotDownloadFile" xml:space="preserve">
+    <value>无法下载文件</value>
+  </data>
+  <data name="DirectLoader_AcClubChanged" xml:space="preserve">
+    <value>AssettoCorsa.club有更改</value>
+  </data>
+  <data name="DirectLoader_RecursionDetected" xml:space="preserve">
+    <value>检测到递归</value>
+  </data>
+  <data name="DirectLoader_AssettoDbChanged" xml:space="preserve">
+    <value>Assetto-DB.com有更改</value>
+  </data>
+  <data name="Common_CannotDownloadFile_Commentary" xml:space="preserve">
+    <value>请确定网络连接可用</value>
+  </data>
+  <data name="DirectLoader_GoogleDriveChanged" xml:space="preserve">
+    <value>Google Drive有更改</value>
+  </data>
+  <data name="DirectLoader_RdChanged" xml:space="preserve">
+    <value>RaceDepartment有更改</value>
+  </data>
+  <data name="Common_SteamIdIsMissing" xml:space="preserve">
+    <value>缺失Steam ID</value>
+  </data>
+  <data name="Controls_Throttle" xml:space="preserve">
+    <value>油门</value>
+  </data>
+  <data name="Controls_Brakes" xml:space="preserve">
+    <value>刹车</value>
+  </data>
+  <data name="Controls_SteerLeft" xml:space="preserve">
+    <value>左转</value>
+  </data>
+  <data name="Controls_SteerRight" xml:space="preserve">
+    <value>右转</value>
+  </data>
+  <data name="Controls_SteeringWheel" xml:space="preserve">
+    <value>方向盘</value>
+  </data>
+  <data name="Controls_Xbox360Gamepad" xml:space="preserve">
+    <value>Xbox 360 手柄</value>
+  </data>
+  <data name="Controls_KeyboardAndMouse" xml:space="preserve">
+    <value>键盘和鼠标</value>
+  </data>
+  <data name="Controls_Steering" xml:space="preserve">
+    <value>转向</value>
+  </data>
+  <data name="Controls_Clutch" xml:space="preserve">
+    <value>离合</value>
+  </data>
+  <data name="Controls_Handbrake" xml:space="preserve">
+    <value>手刹</value>
+  </data>
+  <data name="Controls_NextGear" xml:space="preserve">
+    <value>升档</value>
+  </data>
+  <data name="Controls_PreviousGear" xml:space="preserve">
+    <value>降档</value>
+  </data>
+  <data name="Controls_Gear_First" xml:space="preserve">
+    <value>一档</value>
+  </data>
+  <data name="Controls_Gear_Second" xml:space="preserve">
+    <value>二档</value>
+  </data>
+  <data name="Controls_Gear_Third" xml:space="preserve">
+    <value>三档</value>
+  </data>
+  <data name="Controls_Gear_Fourth" xml:space="preserve">
+    <value>四档</value>
+  </data>
+  <data name="Controls_Gear_Fifth" xml:space="preserve">
+    <value>五档</value>
+  </data>
+  <data name="Controls_Gear_Sixth" xml:space="preserve">
+    <value>六档</value>
+  </data>
+  <data name="Controls_Gear_Seventh" xml:space="preserve">
+    <value>七档</value>
+  </data>
+  <data name="Controls_Gear_Rear" xml:space="preserve">
+    <value>倒挡</value>
+  </data>
+  <data name="Controls_Kers" xml:space="preserve">
+    <value>KERS</value>
+  </data>
+  <data name="Controls_Drs" xml:space="preserve">
+    <value>DRS</value>
+  </data>
+  <data name="Controls_Headlights" xml:space="preserve">
+    <value>车灯</value>
+  </data>
+  <data name="Controls_FlashHeadlights" xml:space="preserve">
+    <value>闪烁车灯</value>
+  </data>
+  <data name="Controls_Horn" xml:space="preserve">
+    <value>鸣笛</value>
+  </data>
+  <data name="Controls_MoveToFront" xml:space="preserve">
+    <value>前移</value>
+  </data>
+  <data name="Controls_MoveToRear" xml:space="preserve">
+    <value>后移</value>
+  </data>
+  <data name="Controls_Increase" xml:space="preserve">
+    <value>增加</value>
+  </data>
+  <data name="Controls_Decrease" xml:space="preserve">
+    <value>减少</value>
+  </data>
+  <data name="Controls_Mguk_IncreaseDelivery" xml:space="preserve">
+    <value>增加能量释放</value>
+  </data>
+  <data name="Controls_Mguk_DecreaseDelivery" xml:space="preserve">
+    <value>减少能量释放</value>
+  </data>
+  <data name="Controls_Mguk_IncreaseRecovery" xml:space="preserve">
+    <value>增加能量回收</value>
+  </data>
+  <data name="Controls_Mguk_DecreaseRecovery" xml:space="preserve">
+    <value>减少能量回收</value>
+  </data>
+  <data name="Controls_Mguh_Mode" xml:space="preserve">
+    <value>MGU-H模式</value>
+  </data>
+  <data name="Controls_GlanceLeft" xml:space="preserve">
+    <value>向左看</value>
+  </data>
+  <data name="Controls_GlanceRight" xml:space="preserve">
+    <value>向右看</value>
+  </data>
+  <data name="Controls_GlanceBack" xml:space="preserve">
+    <value>向后看</value>
+  </data>
+  <data name="Controls_ChangeCamera" xml:space="preserve">
+    <value>切换视角</value>
+  </data>
+  <data name="Controls_Celebrate" xml:space="preserve">
+    <value>庆祝</value>
+  </data>
+  <data name="Controls_Complain" xml:space="preserve">
+    <value>抱怨</value>
+  </data>
+  <data name="Gameplay_Units_Metrical" xml:space="preserve">
+    <value>公制单位 (km/h)</value>
+  </data>
+  <data name="Gameplay_Units_Imperial" xml:space="preserve">
+    <value>英制单位 (mph)</value>
+  </data>
+  <data name="AcSettings_CannotSave" xml:space="preserve">
+    <value>无法保存AC设定</value>
+  </data>
+  <data name="AcSettings_CannotSave_Commentary" xml:space="preserve">
+    <value>请确保Content Manager有权限写入cfg文件夹</value>
+  </data>
+  <data name="AcSettings_Off" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="AcSettings_Quality_Minimum" xml:space="preserve">
+    <value>最小</value>
+  </data>
+  <data name="AcSettings_Quality_Low" xml:space="preserve">
+    <value>低</value>
+  </data>
+  <data name="AcSettings_Quality_Medium" xml:space="preserve">
+    <value>中</value>
+  </data>
+  <data name="AcSettings_Quality_High" xml:space="preserve">
+    <value>高</value>
+  </data>
+  <data name="AcSettings_Quality_Ultra" xml:space="preserve">
+    <value>非常高</value>
+  </data>
+  <data name="AcSettings_ScreenshotFormat_Bmp" xml:space="preserve">
+    <value>Bitmap (不压缩)</value>
+  </data>
+  <data name="AcSettings_CustomResolution" xml:space="preserve">
+    <value>自定义</value>
+  </data>
+  <data name="AcSettings_CameraMode_SingleScreen" xml:space="preserve">
+    <value>单屏</value>
+  </data>
+  <data name="AcSettings_CameraMode_TripleScreen" xml:space="preserve">
+    <value>三屏</value>
+  </data>
+  <data name="AcSettings_ExperimentalValue" xml:space="preserve">
+    <value>{0} (实验性)</value>
+  </data>
+  <data name="AcSettings_Quality_VeryHigh" xml:space="preserve">
+    <value>非常高</value>
+  </data>
+  <data name="AcSettings_Quality_Maximum" xml:space="preserve">
+    <value>最大</value>
+  </data>
+  <data name="AcSettings_Cubemap_Static" xml:space="preserve">
+    <value>固定</value>
+  </data>
+  <data name="AcSettings_Cubemap_OneFace" xml:space="preserve">
+    <value>每帧1个面</value>
+  </data>
+  <data name="AcSettings_Cubemap_TwoFaces" xml:space="preserve">
+    <value>每帧2个面</value>
+  </data>
+  <data name="AcSettings_Cubemap_ThreeFaces" xml:space="preserve">
+    <value>每帧3个面</value>
+  </data>
+  <data name="AcSettings_Cubemap_FourFaces" xml:space="preserve">
+    <value>每帧4个面</value>
+  </data>
+  <data name="AcSettings_Cubemap_FiveFaces" xml:space="preserve">
+    <value>每帧5个面</value>
+  </data>
+  <data name="AcSettings_Cubemap_SixFaces" xml:space="preserve">
+    <value>每帧6个面</value>
+  </data>
+  <data name="Windows_Kn5Commentary" xml:space="preserve">
+    <value>KN5模型</value>
+  </data>
+  <data name="Common_AcReplay" xml:space="preserve">
+    <value>AC录像</value>
+  </data>
+  <data name="Common_Disabled" xml:space="preserve">
+    <value>禁用</value>
+  </data>
+  <data name="Settings_DefaultPlayerName" xml:space="preserve">
+    <value>玩家</value>
+  </data>
+  <data name="Settings_Starter_Official" xml:space="preserve">
+    <value>官方启动器</value>
+  </data>
+  <data name="Settings_Starter_Tricky" xml:space="preserve">
+    <value>特殊启动器</value>
+  </data>
+  <data name="Settings_Starter_Sse" xml:space="preserve">
+    <value>SSE启动器</value>
+  </data>
+  <data name="Settings_Starter_Naive" xml:space="preserve">
+    <value>原生启动器</value>
+  </data>
+  <data name="Common_Recommended" xml:space="preserve">
+    <value>{0} (推荐)</value>
+  </data>
+  <data name="Period_OneDay" xml:space="preserve">
+    <value>1天</value>
+  </data>
+  <data name="Period_ThreeDays" xml:space="preserve">
+    <value>3天</value>
+  </data>
+  <data name="Period_Week" xml:space="preserve">
+    <value>周</value>
+  </data>
+  <data name="Period_TwoWeeks" xml:space="preserve">
+    <value>两周</value>
+  </data>
+  <data name="Period_Month" xml:space="preserve">
+    <value>月</value>
+  </data>
+  <data name="SearchEngine_Bing" xml:space="preserve">
+    <value>必应</value>
+  </data>
+  <data name="SearchEngine_Google" xml:space="preserve">
+    <value>谷歌</value>
+  </data>
+  <data name="SearchEngine_Baidu" xml:space="preserve">
+    <value>百度</value>
+  </data>
+  <data name="CustomShowroom_Fancy" xml:space="preserve">
+    <value>高特效展厅</value>
+  </data>
+  <data name="CustomShowroom_Lite" xml:space="preserve">
+    <value>简洁版展厅</value>
+  </data>
+  <data name="GameCommand_UnknownProblem" xml:space="preserve">
+    <value>未知问题</value>
+  </data>
+  <data name="GameCommand_TimeoutExceeded_Commentary" xml:space="preserve">
+    <value>请确定运行指令的时间不会超过 {0:F1}秒; 如果程序需要在后台运行,请使用 “start [app.exe]” 代替 “[app.exe]” .</value>
+  </data>
+  <data name="GameCommand_TimeoutExceeded" xml:space="preserve">
+    <value>超时</value>
+  </data>
+  <data name="GameCommand_CannotExecute" xml:space="preserve">
+    <value>无法运行指令</value>
+  </data>
+  <data name="Session_Drag" xml:space="preserve">
+    <value>直线加速赛</value>
+  </data>
+  <data name="Session_Drift" xml:space="preserve">
+    <value>漂移</value>
+  </data>
+  <data name="Session_Booking" xml:space="preserve">
+    <value>报名中</value>
+  </data>
+  <data name="Session_Practice" xml:space="preserve">
+    <value>练习赛</value>
+  </data>
+  <data name="Session_Qualification" xml:space="preserve">
+    <value>排位赛</value>
+  </data>
+  <data name="Session_Race" xml:space="preserve">
+    <value>正赛</value>
+  </data>
+  <data name="Session_Hotlap" xml:space="preserve">
+    <value>圈速挑战赛</value>
+  </data>
+  <data name="Session_TimeAttack" xml:space="preserve">
+    <value>时间挑战赛</value>
+  </data>
+  <data name="Common_UnhandledError_Commentary" xml:space="preserve">
+    <value>发生了某些无法处理的错误</value>
+  </data>
+  <data name="BaseUpdater_CannotDownloadInformation" xml:space="preserve">
+    <value>无法下载最新版本信息</value>
+  </data>
+  <data name="ContentSyncronizer_CannotLoadContent" xml:space="preserve">
+    <value>无法载入内容包</value>
+  </data>
+  <data name="ContentSyncronizer_CannotLoadContent_Commentary" xml:space="preserve">
+    <value>请确定网络连接可用,并且在content文件夹中没有执行其他操作</value>
+  </data>
+  <data name="Weather_LightThunderstorm" xml:space="preserve">
+    <value>小雷雨</value>
+  </data>
+  <data name="Weather_Thunderstorm" xml:space="preserve">
+    <value>雷雨</value>
+  </data>
+  <data name="Weather_HeavyThunderstorm" xml:space="preserve">
+    <value>大雷雨</value>
+  </data>
+  <data name="Weather_LightDrizzle" xml:space="preserve">
+    <value>小毛毛雨</value>
+  </data>
+  <data name="Weather_Drizzle" xml:space="preserve">
+    <value>毛毛雨</value>
+  </data>
+  <data name="Weather_HeavyDrizzle" xml:space="preserve">
+    <value>大毛毛雨</value>
+  </data>
+  <data name="Weather_LightRain" xml:space="preserve">
+    <value>小雨</value>
+  </data>
+  <data name="Weather_Rain" xml:space="preserve">
+    <value>中雨</value>
+  </data>
+  <data name="Weather_HeavyRain" xml:space="preserve">
+    <value>大雨</value>
+  </data>
+  <data name="Weather_LightSnow" xml:space="preserve">
+    <value>小雪</value>
+  </data>
+  <data name="Weather_Snow" xml:space="preserve">
+    <value>中雪</value>
+  </data>
+  <data name="Weather_HeavySnow" xml:space="preserve">
+    <value>大雪</value>
+  </data>
+  <data name="Weather_LightSleet" xml:space="preserve">
+    <value>小雨夹雪</value>
+  </data>
+  <data name="Weather_Sleet" xml:space="preserve">
+    <value>雨夹雪</value>
+  </data>
+  <data name="Weather_HeavySleet" xml:space="preserve">
+    <value>大雨夹雪</value>
+  </data>
+  <data name="Weather_Clear" xml:space="preserve">
+    <value>晴空</value>
+  </data>
+  <data name="Weather_FewClouds" xml:space="preserve">
+    <value>少云</value>
+  </data>
+  <data name="Weather_ScatteredClouds" xml:space="preserve">
+    <value>疏云</value>
+  </data>
+  <data name="Weather_BrokenClouds" xml:space="preserve">
+    <value>多云</value>
+  </data>
+  <data name="Weather_OvercastClouds" xml:space="preserve">
+    <value>阴天</value>
+  </data>
+  <data name="Weather_Fog" xml:space="preserve">
+    <value>雾</value>
+  </data>
+  <data name="Weather_Mist" xml:space="preserve">
+    <value>迷雾</value>
+  </data>
+  <data name="Weather_Smoke" xml:space="preserve">
+    <value>烟</value>
+  </data>
+  <data name="Weather_Haze" xml:space="preserve">
+    <value>霾</value>
+  </data>
+  <data name="Weather_Sand" xml:space="preserve">
+    <value>沙</value>
+  </data>
+  <data name="Weather_Dust" xml:space="preserve">
+    <value>尘</value>
+  </data>
+  <data name="Weather_Squalls" xml:space="preserve">
+    <value>疾风</value>
+  </data>
+  <data name="Weather_Tornado" xml:space="preserve">
+    <value>龙卷风</value>
+  </data>
+  <data name="Weather_Hurricane" xml:space="preserve">
+    <value>台风</value>
+  </data>
+  <data name="Weather_Cold" xml:space="preserve">
+    <value>低温</value>
+  </data>
+  <data name="Weather_Hot" xml:space="preserve">
+    <value>高温</value>
+  </data>
+  <data name="Weather_Windy" xml:space="preserve">
+    <value>风</value>
+  </data>
+  <data name="Weather_Hail" xml:space="preserve">
+    <value>冰雹</value>
+  </data>
+  <data name="AcObject_CannotChangeId" xml:space="preserve">
+    <value>无法改变ID</value>
+  </data>
+  <data name="AcObject_CannotChangeIdExt" xml:space="preserve">
+    <value>无法改变ID:{0}</value>
+  </data>
+  <data name="AcObject_ReloadAutomatically" xml:space="preserve">
+    <value>重新加载文件?</value>
+  </data>
+  <data name="AcObject_ReloadAutomatically_Ini" xml:space="preserve">
+    <value>INI文件已经被更改.确定重新载入?所有未保存的本地更改将丢失.</value>
+  </data>
+  <data name="AcObject_ReloadAutomatically_Json" xml:space="preserve">
+    <value>JSON文件已经被更改,是否重新载入?所有未保存的本地更改将丢失.</value>
+  </data>
+  <data name="Common_CannotDo" xml:space="preserve">
+    <value>无法执行</value>
+  </data>
+  <data name="AcObject_DisablingNotSupported_Commentary" xml:space="preserve">
+    <value>对不起,你不能禁止这个类型的对象</value>
+  </data>
+  <data name="AcObject_CannotRemove" xml:space="preserve">
+    <value>无法删除已经存在的目录</value>
+  </data>
+  <data name="Solving_Cancelled" xml:space="preserve">
+    <value>已取消</value>
+  </data>
+  <data name="Solving_RestoreFrom" xml:space="preserve">
+    <value>从{0} 恢复中...</value>
+  </data>
+  <data name="Solving_RestoreFrom_Commentary" xml:space="preserve">
+    <value>如果有现存文件,现存文件将会被移动到回收站</value>
+  </data>
+  <data name="Solving_CreateNewFile" xml:space="preserve">
+    <value>创建新文件</value>
+  </data>
+  <data name="Solving_CreateNewFile_Commentary" xml:space="preserve">
+    <value>将会依据ID创建新文件</value>
+  </data>
+  <data name="Uploader_EnterGoogleDriveAuthenticationCode" xml:space="preserve">
+    <value>输入Google Drive授权码:</value>
+  </data>
+  <data name="Uploader_CannotFinishAuthorization" xml:space="preserve">
+    <value>无法完成授权过程</value>
+  </data>
+  <data name="Uploader_AuthenticationTokenIsMissing" xml:space="preserve">
+    <value>授权令牌丢失</value>
+  </data>
+  <data name="Uploader_RequestFailed" xml:space="preserve">
+    <value>GET请求失败</value>
+  </data>
+  <data name="Uploader_RootDirectory" xml:space="preserve">
+    <value>根目录</value>
+  </data>
+  <data name="Uploader_CannotUploadToGoogleDrive" xml:space="preserve">
+    <value>无法上传文件到Google Drive</value>
+  </data>
+  <data name="Common_MakeSureThereIsEnoughSpace" xml:space="preserve">
+    <value>请确保有足够存储空间</value>
+  </data>
+  <data name="Uploader_CannotShareGoogleDrive" xml:space="preserve">
+    <value>无法分享Google Drive文件</value>
+  </data>
+  <data name="AcError_LoadingUnhandledError" xml:space="preserve">
+    <value>载入无法处理的错误: {0}</value>
+  </data>
+  <data name="AcError_FileIsMissing" xml:space="preserve">
+    <value>文件 “{0}” 丢失</value>
+  </data>
+  <data name="AcError_FileIsDamaged" xml:space="preserve">
+    <value>文件 “{0}” 损坏</value>
+  </data>
+  <data name="AcError_NameIsMissing" xml:space="preserve">
+    <value>缺少名称</value>
+  </data>
+  <data name="AcError_BrandNameIsMissing" xml:space="preserve">
+    <value>缺少品牌名</value>
+  </data>
+  <data name="AcError_DirectoryUiIsMissing" xml:space="preserve">
+    <value>缺少 “ui” 文件夹</value>
+  </data>
+  <data name="AcError_EventsOfAreMissing" xml:space="preserve">
+    <value>“{0}” 中赛事缺失</value>
+  </data>
+  <data name="AcError_EventConditionsAreNotSupported" xml:space="preserve">
+    <value>赛事天气 “{0}” 尚未支持</value>
+  </data>
+  <data name="AcError_RequiredContentIsMissing" xml:space="preserve">
+    <value>缺少所需的内容</value>
+  </data>
+  <data name="AcError_RequiredTrackIsMissing" xml:space="preserve">
+    <value>缺少赛道 “{0}”</value>
+  </data>
+  <data name="AcError_RequiredCarIsMissing" xml:space="preserve">
+    <value>缺少车辆 “{0}”</value>
+  </data>
+  <data name="AcError_RequiredSkinForIsMissing" xml:space="preserve">
+    <value>缺少{0} 的涂装 “{1}”</value>
+  </data>
+  <data name="AcError_RequiredWeatherIsMissing" xml:space="preserve">
+    <value>缺少天气 “{0}”</value>
+  </data>
+  <data name="AcError_CarParentIsMissing" xml:space="preserve">
+    <value>车辆缺少源车型</value>
+  </data>
+  <data name="AcError_BrandBadgeIsMissing" xml:space="preserve">
+    <value>缺少品牌标志</value>
+  </data>
+  <data name="AcError_UpgradeIconIsMissing" xml:space="preserve">
+    <value>缺少升级版车型图标</value>
+  </data>
+  <data name="AcError_SkinsAreMissing" xml:space="preserve">
+    <value>缺少车辆涂装</value>
+  </data>
+  <data name="AcError_SkinsDirectoryIsUnavailable" xml:space="preserve">
+    <value>涂装文件夹不可用</value>
+  </data>
+  <data name="AcError_SetupTrackIsMissing" xml:space="preserve">
+    <value>缺少车辆调校文件对应的赛道 ({0})</value>
+  </data>
+  <data name="AcError_SkinLiveryLiveryPngIsMissing" xml:space="preserve">
+    <value>缺少涂装图标 ({0}/livery.png)</value>
+  </data>
+  <data name="AcError_SkinPreviewPreviewJpgIsMissing" xml:space="preserve">
+    <value>缺少涂装预览图 ({0}/preview.jpg)</value>
+  </data>
+  <data name="AcError_ModelKn5FileIsMissing" xml:space="preserve">
+    <value>缺少模型文件 (KN5 文件)</value>
+  </data>
+  <data name="AcError_FontBitmapIsMissing" xml:space="preserve">
+    <value>字体位图文件缺失</value>
+  </data>
+  <data name="AcError_FontIsUsedButDisabled" xml:space="preserve">
+    <value>使用了被禁用的字体</value>
+  </data>
+  <data name="AcError_CarIsMissing" xml:space="preserve">
+    <value>缺少车辆 “{0}”</value>
+  </data>
+  <data name="AcError_TrackIsMissing" xml:space="preserve">
+    <value>缺少赛道 “{0}”</value>
+  </data>
+  <data name="AcError_NameShouldnTContainSymbolsLikeOr" xml:space="preserve">
+    <value>名称中不可含有如“[”或“]”的字符</value>
+  </data>
+  <data name="AcError_ColorCurvesIniIsMissing" xml:space="preserve">
+    <value>缺少文件 “colorCurves.ini”</value>
+  </data>
+  <data name="Common_None" xml:space="preserve">
+    <value>无</value>
+  </data>
+  <data name="Weather_ColorCurves_HorizonLow" xml:space="preserve">
+    <value>地平线(低)</value>
+  </data>
+  <data name="Weather_ColorCurves_HorizonHigh" xml:space="preserve">
+    <value>地平线(高)</value>
+  </data>
+  <data name="Weather_ColorCurves_SkyLow" xml:space="preserve">
+    <value>天空(低)</value>
+  </data>
+  <data name="Weather_ColorCurves_SkyHigh" xml:space="preserve">
+    <value>天空(高)</value>
+  </data>
+  <data name="Weather_ColorCurves_SunLow" xml:space="preserve">
+    <value>太阳(低)</value>
+  </data>
+  <data name="Weather_ColorCurves_SunHigh" xml:space="preserve">
+    <value>太阳(高)</value>
+  </data>
+  <data name="Weather_ColorCurves_AmbientLow" xml:space="preserve">
+    <value>环境(低)</value>
+  </data>
+  <data name="Weather_ColorCurves_AmbientHigh" xml:space="preserve">
+    <value>环境(高)</value>
+  </data>
+  <data name="AcObject_CannotClone" xml:space="preserve">
+    <value>无法复制对象</value>
+  </data>
+  <data name="AcObject_CannotClone_Commentary" xml:space="preserve">
+    <value>请确保有足够存储空间</value>
+  </data>
+  <data name="Units_BHP" xml:space="preserve">
+    <value>马力</value>
+  </data>
+  <data name="Units_Nm" xml:space="preserve">
+    <value>牛米</value>
+  </data>
+  <data name="Common_Power" xml:space="preserve">
+    <value>功率</value>
+  </data>
+  <data name="Common_Torque" xml:space="preserve">
+    <value>扭矩</value>
+  </data>
+  <data name="Shared_VideoSettingsPreset" xml:space="preserve">
+    <value>图像设置预设</value>
+  </data>
+  <data name="Common_Width" xml:space="preserve">
+    <value>宽度</value>
+  </data>
+  <data name="Common_Length" xml:space="preserve">
+    <value>长度</value>
+  </data>
+  <data name="Common_Exporting" xml:space="preserve">
+    <value>导出中…</value>
+  </data>
+  <data name="Common_Destination" xml:space="preserve">
+    <value>目标</value>
+  </data>
+  <data name="Common_CannotUnpack" xml:space="preserve">
+    <value>无法解包 {0}</value>
+  </data>
+  <data name="Championship" xml:space="preserve">
+    <value>锦标赛</value>
+  </data>
+  <data name="SingleEvents" xml:space="preserve">
+    <value>独立赛事</value>
+  </data>
+  <data name="CarParentIsMissing" xml:space="preserve">
+    <value>车辆缺少源车型</value>
+  </data>
+  <data name="AcSettings_Quality_Normal" xml:space="preserve">
+    <value>普通</value>
+  </data>
+  <data name="AcSettings_Quality_Subpixel" xml:space="preserve">
+    <value>亚像素</value>
+  </data>
+  <data name="AcSettings_Quality_Ideal" xml:space="preserve">
+    <value>最佳</value>
+  </data>
+  <data name="Common_CannotReadData" xml:space="preserve">
+    <value>无法读取数据</value>
+  </data>
+  <data name="Common_Warning" xml:space="preserve">
+    <value>警告</value>
+  </data>
+  <data name="AcObject_CannotGetId" xml:space="preserve">
+    <value>无法从路径中获得ID</value>
+  </data>
+  <data name="Common_IdIsMissing" xml:space="preserve">
+    <value>缺少ID</value>
+  </data>
+  <data name="Common_CarIdIsMissing" xml:space="preserve">
+    <value>车辆ID缺失</value>
+  </data>
+  <data name="Common_Height" xml:space="preserve">
+    <value>高度</value>
+  </data>
+  <data name="Common_Radius" xml:space="preserve">
+    <value>半径</value>
+  </data>
+  <data name="Common_Number" xml:space="preserve">
+    <value>号码</value>
+  </data>
+  <data name="Common_Speed" xml:space="preserve">
+    <value>速度</value>
+  </data>
+  <data name="Common_Time" xml:space="preserve">
+    <value>时间</value>
+  </data>
+  <data name="AcSettings_Quality_VeryLow" xml:space="preserve">
+    <value>非常低</value>
+  </data>
+  <data name="Common_Weekend" xml:space="preserve">
+    <value>比赛周末</value>
+  </data>
+  <data name="Common_UndefinedError" xml:space="preserve">
+    <value>未知错误</value>
+  </data>
+  <data name="ContentInstallation_CarNew" xml:space="preserve">
+    <value>新增车辆 {0}</value>
+  </data>
+  <data name="ContentInstallation_CarSkinNew" xml:space="preserve">
+    <value>为 {1} 新增涂装 {0}</value>
+  </data>
+  <data name="ContentInstallation_TrackNew" xml:space="preserve">
+    <value>新增赛道 {0}</value>
+  </data>
+  <data name="ContentInstallation_ShowroomNew" xml:space="preserve">
+    <value>新增展厅 {0}</value>
+  </data>
+  <data name="ContentInstallation_FontNew" xml:space="preserve">
+    <value>新增字体 {0}</value>
+  </data>
+  <data name="ContentInstallation_WeatherNew" xml:space="preserve">
+    <value>新增天气 {0}</value>
+  </data>
+  <data name="ContentInstallation_CarExisting" xml:space="preserve">
+    <value>车辆 {0} 新版本</value>
+  </data>
+  <data name="ContentInstallation_CarSkinExisting" xml:space="preserve">
+    <value>为 {1} 更新涂装 {0}</value>
+  </data>
+  <data name="ContentInstallation_TrackExisting" xml:space="preserve">
+    <value>赛道 {0} 新版本</value>
+  </data>
+  <data name="ContentInstallation_ShowroomExisting" xml:space="preserve">
+    <value>展厅 {0} 新版本</value>
+  </data>
+  <data name="ContentInstallation_FontExisting" xml:space="preserve">
+    <value>字体 {0} 新版本</value>
+  </data>
+  <data name="ContentInstallation_WeatherExisting" xml:space="preserve">
+    <value>天气 {0} 新版本</value>
+  </data>
+  <data name="Common_IdIsTaken_Commentary" xml:space="preserve">
+    <value>请选择另一个ID.</value>
+  </data>
+  <data name="AcSettings_View_UnitsLabel" xml:space="preserve">
+    <value>单位:</value>
+  </data>
+  <data name="AcSettings_View_TimeGap" xml:space="preserve">
+    <value>显示和对手的时间差距</value>
+  </data>
+  <data name="AcSettings_View_Damage" xml:space="preserve">
+    <value>显示车损显示器</value>
+  </data>
+  <data name="AcSettings_View_Leaderboard" xml:space="preserve">
+    <value>显示排名板</value>
+  </data>
+  <data name="AcSettings_View_VirtualMirror" xml:space="preserve">
+    <value>显示虚拟后视镜</value>
+  </data>
+  <data name="AcSettings_View_DriversNames" xml:space="preserve">
+    <value>显示车手名</value>
+  </data>
+  <data name="AcSettings_View_AllowAppsOverlapping" xml:space="preserve">
+    <value>允许游戏内插件窗口重叠</value>
+  </data>
+  <data name="AcSettings_View_CameraHeader" xml:space="preserve">
+    <value>视角:</value>
+  </data>
+  <data name="AcSettings_View_LockCamera" xml:space="preserve">
+    <value>锁定驾驶视角到地平线</value>
+  </data>
+  <data name="AcSettings_View_GlancingSpeed" xml:space="preserve">
+    <value>左右看转头速度</value>
+  </data>
+  <data name="AcSettings_View_GlancingAngle" xml:space="preserve">
+    <value>左右看转头角度</value>
+  </data>
+  <data name="AcSettings_View_HighspeedShaking" xml:space="preserve">
+    <value>高速行驶抖动程度</value>
+  </data>
+  <data name="AcSettings_View_GForcesHeader" xml:space="preserve">
+    <value>加速度模拟效果:</value>
+  </data>
+  <data name="AcSettings_View_Locked" xml:space="preserve">
+    <value>锁定</value>
+  </data>
+  <data name="AcSettings_View_Lateral" xml:space="preserve">
+    <value>侧向</value>
+  </data>
+  <data name="AcSettings_View_Vertical" xml:space="preserve">
+    <value>竖直方向</value>
+  </data>
+  <data name="AcSettings_View_Longtudinal" xml:space="preserve">
+    <value>水平方向</value>
+  </data>
+  <data name="AcSettings_View_ViewHeader" xml:space="preserve">
+    <value>显示内容:</value>
+  </data>
+  <data name="AcSettings_View_HideDriverArms" xml:space="preserve">
+    <value>隐藏车手手臂</value>
+  </data>
+  <data name="AcSettings_View_HideSteeringWheel" xml:space="preserve">
+    <value>隐藏虚拟方向盘</value>
+  </data>
+  <data name="AcSettings_View_LockSteeringWheel" xml:space="preserve">
+    <value>锁定虚拟方向盘</value>
+  </data>
+  <data name="AcSettings_View_SteeringWheelLimit" xml:space="preserve">
+    <value>方向盘角度限制</value>
+  </data>
+  <data name="AcSettings_View_SteeringWheelLimit_Tooltip" xml:space="preserve">
+    <value>虚拟方向盘转动角度限制</value>
+  </data>
+  <data name="TrackGeoTags_LatitudeLabel" xml:space="preserve">
+    <value>纬度:</value>
+  </data>
+  <data name="TrackGeoTags_LongitudeLabel" xml:space="preserve">
+    <value>经度:</value>
+  </data>
+  <data name="TrackGeoTags_LatitudeLabel_Tooltip" xml:space="preserve">
+    <value>推荐格式: “…° N” 或 “…° S”</value>
+  </data>
+  <data name="TrackGeoTags_LongitudeLabel_Tooltip" xml:space="preserve">
+    <value>推荐格式: “…° W” 或 “…° E”</value>
+  </data>
+  <data name="TrackGeoTags_FindIt" xml:space="preserve">
+    <value>寻找位置</value>
+  </data>
+  <data name="OrdinalizingSubject_Server" xml:space="preserve">
+    <value>服务器</value>
+  </data>
+  <data name="Online_Server_SessionInProcess" xml:space="preserve">
+    <value>比赛中</value>
+  </data>
+  <data name="Settings_PeriodFormat" xml:space="preserve">
+    <value>每 {0}</value>
+  </data>
+  <data name="Settings_Period_Startup" xml:space="preserve">
+    <value>只在启动时检查</value>
+  </data>
+  <data name="Settings_Period_OnOpening" xml:space="preserve">
+    <value>只在打开时检查</value>
+  </data>
+  <data name="Common_InvalidFormat" xml:space="preserve">
+    <value>无效格式</value>
+  </data>
+  <data name="Assists_AbsLabel_Tooltip" xml:space="preserve">
+    <value>车辆制动防抱死系统</value>
+  </data>
+  <data name="Assists_AutoBlip" xml:space="preserve">
+    <value>自动补油</value>
+  </data>
+  <data name="Assists_AutoBlip_Tooltip" xml:space="preserve">
+    <value>自动在降档时补油匹配转速</value>
+  </data>
+  <data name="Assists_AutoClutch" xml:space="preserve">
+    <value>自动离合</value>
+  </data>
+  <data name="Assists_AutoClutch_Tooltip" xml:space="preserve">
+    <value>换挡时自动踩下离合器踏板</value>
+  </data>
+  <data name="Assists_AutoShifting" xml:space="preserve">
+    <value>自动换挡</value>
+  </data>
+  <data name="Assists_AutoShifting_Tooltip" xml:space="preserve">
+    <value>这个设定并非是自动变速箱</value>
+  </data>
+  <data name="Assists_FuelConsumption" xml:space="preserve">
+    <value>油耗</value>
+  </data>
+  <data name="Assists_IdealLine" xml:space="preserve">
+    <value>行车线</value>
+  </data>
+  <data name="Assists_IdealLine_Tooltip" xml:space="preserve">
+    <value>显示理想的行车线路</value>
+  </data>
+  <data name="Assists_MechanicalDamage" xml:space="preserve">
+    <value>机械损伤</value>
+  </data>
+  <data name="Assists_MechanicalDamage_Tooltip" xml:space="preserve">
+    <value>允许开启引擎,变速箱,悬挂系统等车辆部件的损毁系统</value>
+  </data>
+  <data name="Assists_SlipstreamEffect" xml:space="preserve">
+    <value>尾流效应</value>
+  </data>
+  <data name="Assists_SlipstreamEffect_Tooltip" xml:space="preserve">
+    <value>尾流效应系数</value>
+  </data>
+  <data name="Assists_StabilityControl" xml:space="preserve">
+    <value>车身稳定控制</value>
+  </data>
+  <data name="Assists_StabilityControl_Tooltip" xml:space="preserve">
+    <value>并不真实的稳定性辅助模拟,但是如果你刚开始学习开车或者漂移,这个辅助可能会有帮助</value>
+  </data>
+  <data name="Assists_Title" xml:space="preserve">
+    <value>驾驶辅助</value>
+  </data>
+  <data name="Assists_TractionControlLabel" xml:space="preserve">
+    <value>牵引力控制系统:</value>
+  </data>
+  <data name="Assists_TractionControlLabel_Tooltip" xml:space="preserve">
+    <value>在车辆加速时最大化抓地力</value>
+  </data>
+  <data name="Assists_TyreBlankets" xml:space="preserve">
+    <value>轮胎加热毯（器）</value>
+  <alternative>暖胎毯</alternative></data>
+  <data name="Assists_TyreBlankets_Tooltip" xml:space="preserve">
+    <value>在维修区内暖胎（将轮胎加热至半融化状态，以提高轮胎抓地力，常用于F1）</value>
+  <alternative>在维修区内暖胎</alternative></data>
+  <data name="Assists_TyreWear" xml:space="preserve">
+    <value>轮胎磨损</value>
+  </data>
+  <data name="Assists_TyreWear_Tooltip" xml:space="preserve">
+    <value>轮胎磨损系数</value>
+  </data>
+  <data name="KunosCareer_Place" xml:space="preserve">
+    <value>位</value>
+  </data>
+  <data name="KunosCareer_Point" xml:space="preserve">
+    <value>分</value>
+  </data>
+  <data name="KunosCareer_Resume" xml:space="preserve">
+    <value>继续赛季</value>
+  </data>
+  <data name="KunosCareer_Start" xml:space="preserve">
+    <value>开始比赛</value>
+  </data>
+  <data name="Drive_Grid_Manual" xml:space="preserve">
+    <value>手动设定</value>
+  </data>
+  <data name="Drive_Grid_FilteredBy" xml:space="preserve">
+    <value>筛选方式...</value>
+  </data>
+  <data name="Drive_Grid_SameCar" xml:space="preserve">
+    <value>同车型</value>
+  </data>
+  <data name="Drive_Grid_SameGroup" xml:space="preserve">
+    <value>同组别</value>
+  </data>
+  <data name="Drive_GridAdd_Tooltip" xml:space="preserve">
+    <value>向参赛名单中新增车辆</value>
+  </data>
+  <data name="Drive_GridBuilding" xml:space="preserve">
+    <value>设定参赛名单中...</value>
+  </data>
+  <data name="Drive_GridRemove_Tooltip" xml:space="preserve">
+    <value>从列表中移除选择的车辆</value>
+  </data>
+  <data name="Drive_GridType" xml:space="preserve">
+    <value>赛事参赛名单类型</value>
+  </data>
+  <data name="AssistState_Off" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="AssistState_Factory" xml:space="preserve">
+    <value>原厂辅助</value>
+  </data>
+  <data name="AssistState_On" xml:space="preserve">
+    <value>开启</value>
+  </data>
+  <data name="JumpStartPenalty_Pits" xml:space="preserve">
+    <value>传送回维修区惩罚</value>
+  </data>
+  <data name="JumpStartPenalty_DriveThrough" xml:space="preserve">
+    <value>通过维修区惩罚</value>
+  </data>
+  <data name="Session_TrackDay" xml:space="preserve">
+    <value>赛道日模式</value>
+  </data>
+  <data name="RaceGrid_CannotUpdate" xml:space="preserve">
+    <value>无法更新赛事参赛名单</value>
+  </data>
+  <data name="Common_SyntaxErrorFormat" xml:space="preserve">
+    <value>语法错误:{0}</value>
+  </data>
+  <data name="RaceGrid_InvalidScriptResult" xml:space="preserve">
+    <value>代码应当返回赛事备选名单筛选函数</value>
+  </data>
+  <data name="RaceGrid_Random" xml:space="preserve">
+    <value>随机</value>
+  </data>
+  <data name="RaceGrid_GridModeIsMissing" xml:space="preserve">
+    <value>找不到赛事备选名单筛选模式</value>
+  </data>
+  <data name="RaceGrid_GridModeIsMissing_Commentary" xml:space="preserve">
+    <value>无法找到ID为“{0}”的赛事备选名单筛选模式</value>
+  </data>
+  <data name="Common_LuaFailed" xml:space="preserve">
+    <value>无法初始化Lua</value>
+  </data>
+  <data name="Settings_Starter_Official_Description" xml:space="preserve">
+    <value>Kunos官方的启动方式;可能很慢并且可靠性差,但是不需要对游戏本身进行修改</value>
+  </data>
+  <data name="Settings_Starter_Tricky_Description" xml:space="preserve">
+    <value>特殊的启动游戏的方式;最快的启动方法之一,但是必须要运行Steam同时保证网络连接</value>
+  </data>
+  <data name="Settings_Starter_UiModule" xml:space="preserve">
+    <value>界面模块启动器</value>
+  </data>
+  <data name="Settings_Starter_UiModule_Description" xml:space="preserve">
+    <value>在官方启动器中加入一个特殊的界面模块侦听某些命令以启动游戏;如果你需要同时使用CM和官方启动器,可以尝试这个启动模式</value>
+  </data>
+  <data name="Settings_Starter_StarterPlus_Description" xml:space="preserve">
+    <value>官方启动器的修改版,在AC1.7版本之后不再有效</value>
+  </data>
+  <data name="Settings_Starter_Sse_Description" xml:space="preserve">
+    <value>最快的启动模式,完全不使用Steam运行游戏;多人联机可以使用,但是将无法解锁成就</value>
+  </data>
+  <data name="Settings_Starter_Naive_Description" xml:space="preserve">
+    <value>尝试直接运行acs.exe;多数情况下会失败</value>
+  </data>
+  <data name="MagickNet_CannotLoad" xml:space="preserve">
+    <value>无法使用Magick.NET载入图像</value>
+  </data>
+  <data name="MagickNet_CannotLoad_Commentary" xml:space="preserve">
+    <value>请使用小一些的图像文件</value>
+  </data>
+  <data name="Common_Submit" xml:space="preserve">
+    <value>提交</value>
+  </data>
+  <data name="SyntaxError_Packed" xml:space="preserve">
+    <value>在第{1}行的{0}部分中含有语法错误</value>
+  </data>
+  <data name="SyntaxError_Unpacked" xml:space="preserve">
+    <value>在第{1}行的{0}语句中含有语法错误</value>
+  </data>
+  <data name="SyntaxError_Commentary" xml:space="preserve">
+    <value>文件还在解码中,部分数值可能会被跳过</value>
+  </data>
+  <data name="SyntaxError_Solution" xml:space="preserve">
+    <value>打开文件</value>
+  </data>
+  <data name="AcSettings_CannotGetResolutions" xml:space="preserve">
+    <value>无法获得可用分辨率列表</value>
+  </data>
+  <data name="Settings_Starter_UiModule_JustInstalled" xml:space="preserve">
+    <value>界面模块“CM Helper”已经安装并被激活。在开始赛事之前请不要忘记重启AssettoCorsa.exe!</value>
+  </data>
+  <data name="RaceGrid_OpponentSkin_Random" xml:space="preserve">
+    <value>随机涂装</value>
+  </data>
+  <data name="RaceGrid_OpponentNationality_Random" xml:space="preserve">
+    <value>随机国籍</value>
+  </data>
+  <data name="Drive_GridArrangeWay" xml:space="preserve">
+    <value>发车顺序:</value>
+  </data>
+  <data name="Drive_GridArrangeWay_Shuffle" xml:space="preserve">
+    <value>均匀选车乱序发车</value>
+  </data>
+  <data name="Drive_GridArrangeWay_Random" xml:space="preserve">
+    <value>随机选车乱序发车</value>
+  </data>
+  <data name="Drive_GridArrangeWay_Tooltip" xml:space="preserve">
+    <value>参赛车辆发车顺序</value>
+  </data>
+  <data name="Drive_GridNamesFromSkins" xml:space="preserve">
+    <value>使用车辆涂装名</value>
+  </data>
+  <data name="Common_GlobalHeader" xml:space="preserve">
+    <value>全局:</value>
+  </data>
+  <data name="RaceGrid_You" xml:space="preserve">
+    <value>你</value>
+  </data>
+  <data name="Shared_UserChampionship" xml:space="preserve">
+    <value>自定义锦标赛</value>
+  </data>
+  <data name="Shared_AudioSettingsPreset" xml:space="preserve">
+    <value>音频设置预设</value>
+  </data>
+  <data name="DifficultyLevel_Easy" xml:space="preserve">
+    <value>简单</value>
+  </data>
+  <data name="DifficultyLevel_Medium" xml:space="preserve">
+    <value>中等</value>
+  </data>
+  <data name="DifficultyLevel_Hard" xml:space="preserve">
+    <value>困难</value>
+  </data>
+  <data name="DifficultyLevel_Alien" xml:space="preserve">
+    <value>神级</value>
+  </data>
+  <data name="SpecialEvent_Description" xml:space="preserve">
+    <value>在 {1} 驾驶 {0}</value>
+  </data>
+  <data name="PlaceConditionType_Points" xml:space="preserve">
+    <value>解锁成就需要的得分</value>
+  </data>
+  <data name="PlaceConditionType_Position" xml:space="preserve">
+    <value>解锁成就需要的排名</value>
+  </data>
+  <data name="PlaceConditionType_Time" xml:space="preserve">
+    <value>解锁成就需要的圈速</value>
+  </data>
+  <data name="PlaceConditionType_Wins" xml:space="preserve">
+    <value>解锁成就需要的胜场数</value>
+  </data>
+  <data name="RhmService_CannotStart" xml:space="preserve">
+    <value>无法启动真实头部运动插件</value>
+  </data>
+  <data name="ServerPreset_UnpackedDataWarning" xml:space="preserve">
+    <value>{0}的数据文件没有打包,因此玩家可以在加入游戏之前修改数据而从中获利.
+
+你是否想要在启动服务器之前进行数据打包?如果这么做,请不要忘记向玩家分享打包之后的版本</value>
+  </data>
+  <data name="ServerPreset_UnpackedDataWarning_Title" xml:space="preserve">
+    <value>数据未加密</value>
+  </data>
+  <data name="Online_BookingResult_IllegalCar" xml:space="preserve">
+    <value>请选择服务器支持的车辆</value>
+  </data>
+  <data name="Online_BookingResult_IncorrectPassword" xml:space="preserve">
+    <value>密码不正确</value>
+  </data>
+  <data name="Online_BookingResult_Closed" xml:space="preserve">
+    <value>报名已结束</value>
+  </data>
+  <data name="Online_BookingResult_Blacklisted" xml:space="preserve">
+    <value>你在这个服务器的黑名单上</value>
+  </data>
+  <data name="Online_BookingResult_ServerFull" xml:space="preserve">
+    <value>服务器已满</value>
+  </data>
+  <data name="Online_BookingResult_UnsupportedNonOkMessage" xml:space="preserve">
+    <value>来自服务器的消息:"{0}"</value>
+  </data>
+  <data name="Car_ReplaceSound_WrongCar" xml:space="preserve">
+    <value>所选车辆没有正确的音效</value>
+  </data>
+  <data name="Car_ReplaceSound_WrongCar_Commentary" xml:space="preserve">
+    <value>请选择另一辆车</value>
+  </data>
+  <data name="Car_ReplaceSound_CannotReplace" xml:space="preserve">
+    <value>无法替换车辆音效</value>
+  </data>
+  <data name="Car_ReplaceSound_CannotReplace_Commentary" xml:space="preserve">
+    <value>请确定磁盘空间足够,并且有权限移除原有的文件</value>
+  </data>
+  <data name="Online_YouAreBookedOnThisServer" xml:space="preserve">
+    <value>你已在此服务器上完成比赛报名</value>
+  </data>
+  <data name="Online_YouAreOnThisServer" xml:space="preserve">
+    <value>你已在此服务器上</value>
+  </data>
+  <data name="Online_YouFormat" xml:space="preserve">
+    <value>{0}(你自己)</value>
+  </data>
+  <data name="Online_AdminPassword" xml:space="preserve">
+    <value>管理员密码:</value>
+  </data>
+  <data name="Online_ShowAdminPasswordInputHeader" xml:space="preserve">
+    <value>显示管理员密码输入</value>
+  </data>
+  <data name="Online_ShowAdminPasswordInput_Tooltip" xml:space="preserve">
+    <value>如果你关闭此设定,可以在多人联机设置中重新打开</value>
+  </data>
+  <data name="TagIsMissing_Format" xml:space="preserve">
+    <value>找不到标签"{0}"</value>
+  </data>
+  <data name="Shared_TrackStatePreset" xml:space="preserve">
+    <value>赛道状态预设</value>
+  </data>
+  <data name="Online_Server_CarSkinIsMissing" xml:space="preserve">
+    <value>找不到车辆涂装{0}</value>
+  </data>
+  <data name="Online_Server_CarSkinsAreMissing" xml:space="preserve">
+    <value>找不到车辆涂装{0}</value>
+  </data>
+  <data name="Online_Server_WeatherIsMissing" xml:space="preserve">
+    <value>找不到天气{0}</value>
+  </data>
+  <data name="Shared_CustomShowroomPreset" xml:space="preserve">
+    <value>自定义展厅预设</value>
+  </data>
+  <data name="Shared_CustomPreviewsPreset" xml:space="preserve">
+    <value>自定义预览图预设</value>
+  </data>
+  <data name="Weather_Random" xml:space="preserve">
+    <value>随机天气</value>
+  </data>
+  <data name="Weather_Original" xml:space="preserve">
+    <value>官方天气选项</value>
+  </data>
+  <data name="Weather_Mods" xml:space="preserve">
+    <value>Mod天气选项</value>
+  </data>
+  <data name="Shared_RhmPreset" xml:space="preserve">
+    <value>真实头部运动插件RHM预设</value>
+  </data>
+  <data name="Controls_Gas" xml:space="preserve">
+    <value>油门</value>
+  </data>
+  <data name="Controls_Brake" xml:space="preserve">
+    <value>刹车</value>
+  </data>
+  <data name="Controls_Steer" xml:space="preserve">
+    <value>转向</value>
+  </data>
+  <data name="BestLapsControl_BestLaps" xml:space="preserve">
+    <value>最佳圈数：</value>
+  </data>
+  <data name="BestLapsControl_BestLap" xml:space="preserve">
+    <value>最佳圈速：</value>
+  </data>
+  <data name="Common_KilogramsPostfix" xml:space="preserve">
+    <value>kg</value>
+  </data>
+  <data name="Common_Ballast" xml:space="preserve">
+    <value>压载重量</value>
+  <alternative>镇流器</alternative></data>
+  <data name="Common_Restrictor" xml:space="preserve">
+    <value>限流器</value>
+  </data>
+  <data name="Race_ArrangeAIStrengthBasedOnPWRatio" xml:space="preserve">
+    <value>根据P / W比率安排A​​I强度</value>
+  </data>
+  <data name="Race_RandomizationTitle" xml:space="preserve">
+    <value>随机化：</value>
+  </data>
+  <data name="Race_ShowRelativeRange" xml:space="preserve">
+    <value>显示相对范围</value>
+  </data>
+  <data name="Race_ShowAIAggression" xml:space="preserve">
+    <value>以驾驶员的名字显示AI的侵略性</value>
+  </data>
+  <data name="Race_OpponentsAggression" xml:space="preserve">
+    <value>对手的侵略性</value>
+  </data>
+  <data name="Online_LoadingCars" xml:space="preserve">
+    <value>正在加载车辆中 ({0})…</value>
+  </data>
+  <data name="Online_LoadingPlayersList" xml:space="preserve">
+    <value>正在载入玩家名单…</value>
+  </data>
+  <data name="Online_LoadingSkins" xml:space="preserve">
+    <value>正在加载{0} 涂装…</value>
+  </data>
+  <data name="Online_LoadingActualInformation" xml:space="preserve">
+    <value>正在加载实际服务器信息…</value>
+  </data>
+  <data name="Units_WHP" xml:space="preserve">
+    <value>轮上马力</value>
+  </data>
+  <data name="AcSettings_ScreenshotFormat_Jpeg" xml:space="preserve">
+    <value>JPEG</value>
+  </data>
+  <data name="AcSettings_ResolutionFormat" xml:space="preserve">
+    <value>{0}×{1}, {2} Hz</value>
+  </data>
+  <data name="AcSettings_CameraMode_OculusRift" xml:space="preserve">
+    <value>Oculus Rift</value>
+  </data>
+  <data name="Settings_Starter_StarterPlus" xml:space="preserve">
+    <value>Starter+</value>
+  </data>
+  <data name="SearchEngine_DuckDuckGo" xml:space="preserve">
+    <value>DuckDuckGo</value>
+  </data>
+  <data name="SearchEngine_Yandex" xml:space="preserve">
+    <value>Yandex</value>
+  </data>
+  <data name="Uploader_GoogleDrive" xml:space="preserve">
+    <value>Google Drive</value>
+  </data>
+  <data name="Common_KN5" xml:space="preserve">
+    <value>KN5</value>
+  </data>
+  <data name="Common_LodKN5" xml:space="preserve">
+    <value>LOD KN5</value>
+  </data>
+  <data name="Assists_AbsLabel" xml:space="preserve">
+    <value>ABS:</value>
+  </data>
+  <data name="Units_RPM" xml:space="preserve">
+    <value>RPM</value>
+  </data>
+  <data name="Common_DistanceLarge_Format" xml:space="preserve">
+    <value>{0:F1} 公里</value>
+  </data>
+  <data name="Common_FeetPerSecondPostfix" xml:space="preserve">
+    <value> 英尺/秒</value>
+  </data>
+  <data name="Common_MetersPerSecondPostfix" xml:space="preserve">
+    <value> m/s</value>
+  </data>
+  <data name="Common_Unit_Hz" xml:space="preserve">
+    <value> Hz</value>
+  </data>
+  <data name="Common_CmPreset" xml:space="preserve">
+    <value>CM 预设</value>
+  </data>
+  <data name="Shared_Results" xml:space="preserve">
+    <value>成绩</value>
+  </data>
+  <data name="Shared_CspSettings" xml:space="preserve">
+    <value>Custom Shaders Patch 设置</value>
+  </data>
+  <data name="Shared_AmbientShadowsPreset" xml:space="preserve">
+    <value>环境阴影预设</value>
+  </data>
+  <data name="Shared_BakedShadowsPreset" xml:space="preserve">
+    <value>烘焙阴影预设</value>
+  </data>
+  <data name="Shared_CarLodsGenerationPreset" xml:space="preserve">
+    <value>车辆 LOD 生成预设</value>
+  </data>
+  <data name="Shared_InGameAppsPreset" xml:space="preserve">
+    <value>游戏内应用预设</value>
+  </data>
+  <data name="Shared_PackServerPreset" xml:space="preserve">
+    <value>服务器打包预设</value>
+  </data>
+  <data name="Shared_AcPreviewsPreset" xml:space="preserve">
+    <value>AC 预览图预设</value>
+  </data>
+  <data name="Shared_AcShowroomPreset" xml:space="preserve">
+    <value>AC 展厅预设</value>
+  </data>
+  <data name="Shared_TyresGenerationExamplesPreset" xml:space="preserve">
+    <value>轮胎生成示例预设</value>
+  </data>
+  <data name="Shared_TyresGenerationParamsPreset" xml:space="preserve">
+    <value>轮胎生成参数预设</value>
+  </data>
+  <data name="OnlineSource_Loading_Fallback" xml:space="preserve">
+    <value>回退到服务器 #{0}</value>
+  </data>
+  <data name="OnlineSource_Loading_FinalStep" xml:space="preserve">
+    <value>正在加载赛道…</value>
+  </data>
+  <data name="SpecialEvent_StarterWarning" xml:space="preserve">
+    <value>你正在使用 {0} Starter。它将无法获得 Steam 成就，进度也就不会保存。确定要继续吗？</value>
+  </data>
+  <data name="SpecialEvent_StarterWarning_Solution" xml:space="preserve">
+    <value>切换到官方 Starter</value>
+  </data>
+  <data name="AcSettings_CameraMode_OpenVr" xml:space="preserve">
+    <value>OpenVR</value>
+  </data>
+  <data name="ServerEntry_PasswordIsWrong" xml:space="preserve">
+    <value>密码错误</value>
+  </data>
+  <data name="ServerEntry_PasswordIsRequired" xml:space="preserve">
+    <value>需要密码</value>
+  </data>
+  <data name="ContentInstallationParams_SyncingVersions" xml:space="preserve">
+    <value>正在同步版本…</value>
+  </data>
+  <data name="Settings_Drive_SessionClass_Online" xml:space="preserve">
+    <value>线上</value>
+  </data>
+  <data name="Settings_Drive_SessionClass_Live" xml:space="preserve">
+    <value>实时（SRS、World Sim Series 等）</value>
+  </data>
+  <data name="Settings_Drive_SessionClass_NewModes" xml:space="preserve">
+    <value>新模式（由 CSP 添加）</value>
+  </data>
+  <data name="Code_31141006" xml:space="preserve">
+    <value>无法重新加载</value>
+  </data>
+  <data name="Code_9c1c8035" xml:space="preserve">
+    <value>确定要继续吗？</value>
+  </data>
+  <data name="Code_fa5d4f06" xml:space="preserve">
+    <value>正在打包…</value>
+  </data>
+  <data name="Code_2c3614fa" xml:space="preserve">
+    <value>无法打包</value>
+  </data>
+  <data name="Code_6531d6b4" xml:space="preserve">
+    <value>缺少键 “name”</value>
+  </data>
+  <data name="Code_0e738348" xml:space="preserve">
+    <value>已复制到剪贴板</value>
+  </data>
+  <data name="Code_750779d6" xml:space="preserve">
+    <value>源引用已复制到剪贴板</value>
+  </data>
+  <data name="Code_1b0a3583" xml:space="preserve">
+    <value>无法加载 Kunos 生涯进度</value>
+  </data>
+  <data name="Code_c177e4b0" xml:space="preserve">
+    <value>正在下载…</value>
+  </data>
+  <data name="Code_4b523c6c" xml:space="preserve">
+    <value>自动更新到最新预览版</value>
+  </data>
+  <data name="Code_1684e9b2" xml:space="preserve">
+    <value>自动更新到推荐版本</value>
+  </data>
+  <data name="Code_f0aef6c7" xml:space="preserve">
+    <value>仅自动更新到经过充分测试的版本</value>
+  </data>
+  <data name="Code_41ffeb85" xml:space="preserve">
+    <value>不自动更新</value>
+  </data>
+  <data name="Code_2698f0a6" xml:space="preserve">
+    <value>无法加载锦标赛进度</value>
+  </data>
+  <data name="Code_078a08a0" xml:space="preserve">
+    <value>你忘记指定它的位置了。</value>
+  </data>
+  <data name="Code_65ac2825" xml:space="preserve">
+    <value>找不到应用窗口</value>
+  </data>
+  <data name="Code_0e330f82" xml:space="preserve">
+    <value>无法显示 RHM 设置</value>
+  </data>
+  <data name="Code_0c1ac606" xml:space="preserve">
+    <value>Real Head Motion 已启动，但并非由 CM 启动。</value>
+  </data>
+  <data name="Code_2bf5b24e" xml:space="preserve">
+    <value>无法替换文件</value>
+  </data>
+  <data name="Code_a15fb5d8" xml:space="preserve">
+    <value>用临时文件替换后无法还原原始文件</value>
+  </data>
+  <data name="Code_408f7ccc" xml:space="preserve">
+    <value>无法使用正则表达式</value>
+  </data>
+  <data name="Code_954f7757" xml:space="preserve">
+    <value>压缩文件</value>
+  </data>
+  <data name="Code_690794c8" xml:space="preserve">
+    <value>无法读取 Paint Shop 资源</value>
+  </data>
+  <data name="Code_d460954a" xml:space="preserve">
+    <value>修复 FTH 问题失败</value>
+  </data>
+  <data name="Code_affba141" xml:space="preserve">
+    <value>已禁用（不推荐，共享链接将无法使用）</value>
+  </data>
+  <data name="Code_1d686227" xml:space="preserve">
+    <value>仅使用内容管理器协议（用于共享链接）</value>
+  </data>
+  <data name="Code_567ed2a3" xml:space="preserve">
+    <value>完整集成（协议与文件）</value>
+  </data>
+  <data name="Code_22a74f2f" xml:space="preserve">
+    <value>按 ID 排序</value>
+  </data>
+  <data name="Code_d3b65f5c" xml:space="preserve">
+    <value>按名称排序</value>
+  </data>
+  <data name="Code_89a1ee2b" xml:space="preserve">
+    <value>按编号排序</value>
+  </data>
+  <data name="Code_10f44bec" xml:space="preserve">
+    <value>重量功率比（kg/cv）</value>
+  </data>
+  <data name="Code_6e8de7df" xml:space="preserve">
+    <value>功率重量比（hp/kg）</value>
+  </data>
+  <data name="Code_c214ff29" xml:space="preserve">
+    <value>功率重量比（hp/吨）</value>
+  </data>
+  <data name="Code_94faad7a" xml:space="preserve">
+    <value>Simplygon（每年 $42000）</value>
+  </data>
+  <data name="Code_84ac5d3b" xml:space="preserve">
+    <value>最初曾有一个免费版本，效果尚可（虽然速度较慢），但几年前已停止维护。</value>
+  </data>
+  <data name="Code_54b61680" xml:space="preserve">
+    <value>Polygon Cruncher（$529，或每年 $239）</value>
+  </data>
+  <data name="Code_bebbdbcd" xml:space="preserve">
+    <value>生成的网格整洁干净，但此工具往往会产生过多三角形。你可能需要调整滑块，使三角形数量更接近预期。</value>
+  </data>
+  <data name="Code_6375f687" xml:space="preserve">
+    <value>MeshLab（免费，需安装 Python）</value>
+  </data>
+  <data name="Code_dbcf3123" xml:space="preserve">
+    <value>生成的几何体往往略显杂乱，但可用且免费。使用此工具时，可能需要增加三角形数量作为补偿，或者事后手动稍微清理一下生成的模型。</value>
+  </data>
+  <data name="Code_094f3530" xml:space="preserve">
+    <value>Blender（免费）</value>
+  </data>
+  <data name="Code_275774e6" xml:space="preserve">
+    <value>结果整洁干净，但有时部分几何体容易出问题，可能需要手动清理。此外法线会被重新计算：Blender 无法在优化网格的同时保持表面原样。</value>
+  </data>
+  <data name="Code_7eb84201" xml:space="preserve">
+    <value>MeshOptimizer（免费，内置）</value>
+  </data>
+  <data name="Code_d287bdc8" xml:space="preserve">
+    <value>效果出色，得益于 meshoptimizer 库。无需安装任何内容（但首次使用时 CM 需要下载一个小扩展）。</value>
+  </data>
+  <data name="Code_c8173e23" xml:space="preserve">
+    <value>选择 Real Head Motion 程序</value>
+  </data>
+  <data name="Code_c454e0ca" xml:space="preserve">
+    <value>选择 Real Head Motion 设置</value>
+  </data>
+  <data name="Code_5c06c5b0" xml:space="preserve">
+    <value>选择 D-BOX 程序</value>
+  </data>
+  <data name="Code_121b1a20" xml:space="preserve">
+    <value>无法切换 D-BOX 模式</value>
+  </data>
+  <data name="Code_659a54ac" xml:space="preserve">
+    <value>缺少：名称</value>
+  </data>
+  <data name="Code_174950f0" xml:space="preserve">
+    <value>开头字母 “A”</value>
+  </data>
+  <data name="Code_122dd6e1" xml:space="preserve">
+    <value>彻底清理</value>
+  </data>
+  <data name="Code_d73d6278" xml:space="preserve">
+    <value>仅原始内容</value>
+  </data>
+  <data name="Code_3d23fd50" xml:space="preserve">
+    <value>原始与移植版</value>
+  </data>
+  <data name="Code_c7f30a9c" xml:space="preserve">
+    <value>看起来应用无法加载原生库，尽管它已安装</value>
+  </data>
+  <data name="Code_f821bac8" xml:space="preserve">
+    <value>看起来应用无法加载原生库</value>
+  </data>
+  <data name="Code_774b713b" xml:space="preserve">
+    <value>包已安装。现在需要重启应用。是否立即重启？</value>
+  </data>
+  <data name="Code_7fd125bd" xml:space="preserve">
+    <value>包已安装</value>
+  </data>
+  <data name="Code_54e7e3cc" xml:space="preserve">
+    <value>无法下载该包</value>
+  </data>
+  <data name="Code_705d9609" xml:space="preserve">
+    <value>无法打开链接</value>
+  </data>
+  <data name="Code_664b52db" xml:space="preserve">
+    <value>第一相机</value>
+  </data>
+  <data name="Code_15782196" xml:space="preserve">
+    <value>第二相机</value>
+  </data>
+  <data name="Code_8634b0b0" xml:space="preserve">
+    <value>左摇杆</value>
+  </data>
+  <data name="Code_c56cbfe6" xml:space="preserve">
+    <value>右摇杆</value>
+  </data>
+  <data name="Code_27e85ba4" xml:space="preserve">
+    <value>鼠标左键</value>
+  </data>
+  <data name="Code_a78cd302" xml:space="preserve">
+    <value>鼠标右键</value>
+  </data>
+  <data name="Code_48a374e7" xml:space="preserve">
+    <value>鼠标中键</value>
+  </data>
+  <data name="Code_ba98de70" xml:space="preserve">
+    <value>鼠标第四个按键</value>
+  </data>
+  <data name="Code_3181989f" xml:space="preserve">
+    <value>鼠标第五个按键</value>
+  </data>
+  <data name="Code_933e1468" xml:space="preserve">
+    <value>控制配置已修复</value>
+  </data>
+  <data name="Code_e7503ce9" xml:space="preserve">
+    <value>控制器顺序发生了变化，内容管理器已正确重新保存你的配置</value>
+  </data>
+  <data name="Code_98c6de60" xml:space="preserve">
+    <value>普通标签</value>
+  </data>
+  <data name="Code_2c3d2e8d" xml:space="preserve">
+    <value>带旗帜</value>
+  </data>
+  <data name="Code_79da065b" xml:space="preserve">
+    <value>不带旗帜</value>
+  </data>
+  <data name="Code_2f907a86" xml:space="preserve">
+    <value>PNG（需要自定义着色器补丁）</value>
+  </data>
+  <data name="Code_6594dd0a" xml:space="preserve">
+    <value>6144×6144（不推荐）</value>
+  </data>
+  <data name="Code_49b431fa" xml:space="preserve">
+    <value>8192×8192（不推荐）</value>
+  </data>
+  <data name="Code_3cb7f067" xml:space="preserve">
+    <value>ACDriftingPro.com 已变更。</value>
+  </data>
+  <data name="Code_73409c15" xml:space="preserve">
+    <value>Microsoft OneDrive 已变更。</value>
+  </data>
+  <data name="Code_2695f328" xml:space="preserve">
+    <value>无法保存更改</value>
+  </data>
+  <data name="Code_36261f5c" xml:space="preserve">
+    <value>无法保存车手列表</value>
+  </data>
+  <data name="Code_fc43ae6d" xml:space="preserve">
+    <value>已保存并扩展车手信息</value>
+  </data>
+  <data name="Code_3e6caaf0" xml:space="preserve">
+    <value>该 GUID 的车手已保存，已添加新的涂装 ID</value>
+  </data>
+  <data name="Code_f2385238" xml:space="preserve">
+    <value>车手已保存</value>
+  </data>
+  <data name="Code_509f1ae9" xml:space="preserve">
+    <value>已添加新的已保存车手条目</value>
+  </data>
+  <data name="Code_3b3814d3" xml:space="preserve">
+    <value>服务器正在运行。你想先停止它，还是取消操作？</value>
+  </data>
+  <data name="Code_b9fbbb04" xml:space="preserve">
+    <value>存在文件名相同的条目</value>
+  </data>
+  <data name="Code_587c0827" xml:space="preserve">
+    <value>无法保存列表信息</value>
+  </data>
+  <data name="Code_242754e5" xml:space="preserve">
+    <value>无法重命名列表</value>
+  </data>
+  <data name="Code_64875509" xml:space="preserve">
+    <value>无法移除列表</value>
+  </data>
+  <data name="Code_9c6d4216" xml:space="preserve">
+    <value>无法创建列表</value>
+  </data>
+  <data name="Code_32a24f3c" xml:space="preserve">
+    <value>无法安装内容，需要密码。</value>
+  </data>
+  <data name="Code_cb4656b3" xml:space="preserve">
+    <value>无法安装内容</value>
+  </data>
+  <data name="Code_7c68cb2f" xml:space="preserve">
+    <value>确定要重置服务器统计数据吗？这一步无法撤销，你懂的。</value>
+  </data>
+  <data name="Code_29352b55" xml:space="preserve">
+    <value>已上报更新</value>
+  </data>
+  <data name="Code_2ede63f5" xml:space="preserve">
+    <value>已上报更新，将被忽略。感谢你的贡献</value>
+  </data>
+  <data name="Code_e391242d" xml:space="preserve">
+    <value>来自脚本的消息</value>
+  </data>
+  <data name="Code_089f19c5" xml:space="preserve">
+    <value>正在加载数据…</value>
+  </data>
+  <data name="Code_8cdb3022" xml:space="preserve">
+    <value>无法加载车辆的纹理描述</value>
+  </data>
+  <data name="Code_45f57123" xml:space="preserve">
+    <value>源位置与目标位置相同。</value>
+  </data>
+  <data name="Code_302fcd0f" xml:space="preserve">
+    <value>正在替换…</value>
+  </data>
+  <data name="Code_be18063c" xml:space="preserve">
+    <value>确定要从统计数据中删除使用此车辆的所有比赛记录吗？</value>
+  </data>
+  <data name="Code_d7dc66cd" xml:space="preserve">
+    <value>请注意</value>
+  </data>
+  <data name="Code_73c5ef3d" xml:space="preserve">
+    <value>正在清除并重建…</value>
+  </data>
+  <data name="Code_6043c82e" xml:space="preserve">
+    <value>无法选择文件</value>
+  </data>
+  <data name="Code_811669b1" xml:space="preserve">
+    <value>无法更改数值</value>
+  </data>
+  <data name="Code_e0ca86be" xml:space="preserve">
+    <value>无法打包插件</value>
+  </data>
+  <data name="Code_c2e98476" xml:space="preserve">
+    <value>链接已复制</value>
+  </data>
+  <data name="Code_9d231ede" xml:space="preserve">
+    <value>已将 The Setup Market 的链接复制到剪贴板</value>
+  </data>
+  <data name="Code_cc71c233" xml:space="preserve">
+    <value>调校已安装</value>
+  </data>
+  <data name="Code_1807dafc" xml:space="preserve">
+    <value>无法保存车手</value>
+  </data>
+  <data name="Code_e2188c93" xml:space="preserve">
+    <value>无法保存服务器封装参数</value>
+  </data>
+  <data name="Code_e167c42d" xml:space="preserve">
+    <value>无法保存服务器封装内容描述</value>
+  </data>
+  <data name="Code_0ee2c5a9" xml:space="preserve">
+    <value>FTP 参数已通过验证</value>
+  </data>
+  <data name="Code_8890642f" xml:space="preserve">
+    <value>登录名或密码无效</value>
+  </data>
+  <data name="Code_e10d7e51" xml:space="preserve">
+    <value>验证失败</value>
+  </data>
+  <data name="Code_cb9d27ce" xml:space="preserve">
+    <value>无法验证 FTP 参数</value>
+  </data>
+  <data name="Code_5680cf55" xml:space="preserve">
+    <value>内容已上传</value>
+  </data>
+  <data name="Code_41a83f6e" xml:space="preserve">
+    <value>内容已成功上传到 FTP 服务器</value>
+  </data>
+  <data name="Code_8654d593" xml:space="preserve">
+    <value>无法将内容上传到 FTP 服务器</value>
+  </data>
+  <data name="Code_27654079" xml:space="preserve">
+    <value>无法准备配置</value>
+  </data>
+  <data name="Code_75a4a69e" xml:space="preserve">
+    <value>无法打开欢迎消息文件</value>
+  </data>
+  <data name="Code_20a8ccea" xml:space="preserve">
+    <value>大厅似乎无法连接到你的服务器以验证其是否可访问。可能的解决办法：</value>
+  </data>
+  <data name="Code_a07cd42f" xml:space="preserve">
+    <value>无法应用赛道涂装</value>
+  </data>
+  <data name="Code_4764bb04" xml:space="preserve">
+    <value>确定要从统计数据中删除使用此布局的所有比赛记录吗？</value>
+  </data>
+  <data name="Code_baa4d524" xml:space="preserve">
+    <value>确定要从统计数据中删除此赛道所有布局的比赛记录吗？</value>
+  </data>
+  <data name="Code_46c37da0" xml:space="preserve">
+    <value>无法保存数据</value>
+  </data>
+  <data name="Code_f4129167" xml:space="preserve">
+    <value>无法保存附加数据</value>
+  </data>
+  <data name="Code_527ffcdb" xml:space="preserve">
+    <value>正在修正数值</value>
+  </data>
+  <data name="Code_b19119f9" xml:space="preserve">
+    <value>记录已修正</value>
+  </data>
+  <data name="Code_08d6b6ba" xml:space="preserve">
+    <value>无法修正记录</value>
+  </data>
+  <data name="Code_bc4667b3" xml:space="preserve">
+    <value>无法从只读来源中移除条目</value>
+  </data>
+  <data name="Code_4ee06cdf" xml:space="preserve">
+    <value>移除单圈成绩</value>
+  </data>
+  <data name="Code_c7ac551e" xml:space="preserve">
+    <value>正在删除…</value>
+  </data>
+  <data name="Code_03c5f7ee" xml:space="preserve">
+    <value>无法移除条目</value>
+  </data>
+  <data name="Code_298161a0" xml:space="preserve">
+    <value>正在加载单圈成绩…</value>
+  </data>
+  <data name="Code_8586cc5c" xml:space="preserve">
+    <value>无法导出单圈成绩</value>
+  </data>
+  <data name="Code_24f40b87" xml:space="preserve">
+    <value>无法读取比赛记录</value>
+  </data>
+  <data name="Code_41f140b2" xml:space="preserve">
+    <value>确定要修改车辆数据吗？如果服务器使用原始版本，你将无法在线使用该车。</value>
+  </data>
+  <data name="Code_9e23b3f9" xml:space="preserve">
+    <value>温度已设为 10 °C</value>
+  </data>
+  <data name="Code_176ea9a4" xml:space="preserve">
+    <value>RSR 已启用，根据其规则，不允许使用低于 10 °C 的温度</value>
+  </data>
+  <data name="Code_4b7072b3" xml:space="preserve">
+    <value>踢出该车手？</value>
+  </data>
+  <data name="Code_563d814c" xml:space="preserve">
+    <value>封禁该车手？</value>
+  </data>
+  <data name="Code_403086e6" xml:space="preserve">
+    <value>加载动态条件配置失败</value>
+  </data>
+  <data name="Code_cd7237bd" xml:space="preserve">
+    <value>无法安装 UI 模块</value>
+  </data>
+  <data name="Code_97e8d8b6" xml:space="preserve">
+    <value>AC 服务已更新</value>
+  </data>
+  <data name="Code_c215536f" xml:space="preserve">
+    <value>AC 服务已安装</value>
+  </data>
+  <data name="Code_6e17a0c2" xml:space="preserve">
+    <value>请将原始启动器以 “AssettoCorsa_original.exe” 为名保存到 AC 根目录</value>
+  </data>
+  <data name="Code_f3f6e7b9" xml:space="preserve">
+    <value>CM 自有存储</value>
+  </data>
+  <data name="Code_4029c1a6" xml:space="preserve">
+    <value>通过共享内存填充；若已禁用，则使用比赛结果文件。</value>
+  </data>
+  <data name="Code_a361b5d7" xml:space="preserve">
+    <value>新版 AC 存储</value>
+  </data>
+  <data name="Code_6fe69918" xml:space="preserve">
+    <value>原始启动器使用的存储方式。速度更快、更稳定。</value>
+  </data>
+  <data name="Code_c572560c" xml:space="preserve">
+    <value>旧版 AC 数据库</value>
+  </data>
+  <data name="Code_d31dd16c" xml:space="preserve">
+    <value>原始启动器使用的存储方式。读取不太稳定，建议保持禁用。</value>
+  </data>
+  <data name="Code_db9f9ded" xml:space="preserve">
+    <value>Sidekick</value>
+  </data>
+  <data name="Code_a9a6b062" xml:space="preserve">
+    <value>非常好的单圈成绩来源，准确可靠。</value>
+  </data>
+  <data name="Code_f74cd59a" xml:space="preserve">
+    <value>Race Essentials</value>
+  </data>
+  <data name="Code_1b8b67ae" xml:space="preserve">
+    <value>同样是很不错的单圈成绩来源。</value>
+  </data>
+  <data name="Code_e9bd2893" xml:space="preserve">
+    <value>Rivali OV1 Info</value>
+  </data>
+  <data name="Code_1147a5ac" xml:space="preserve">
+    <value>遗憾的是，这里没有记录条目的日期。如果你需要 64 位 AC 补丁或布局支持，可在 [url="https://acstuff.club/f/d/15-rivali-ov1-info"]此处[/url] 获取。</value>
+  </data>
+  <data name="Code_a983c9f9" xml:space="preserve">
+    <value>修正单圈成绩</value>
+  </data>
+  <data name="Code_734002af" xml:space="preserve">
+    <value>旧版 CM 可能损坏了部分记录，对此表示抱歉。现在可以使用此按钮快速修复！</value>
+  </data>
+  <data name="Code_4580cde7" xml:space="preserve">
+    <value>禁用只读来源</value>
+  </data>
+  <data name="Code_4e976230" xml:space="preserve">
+    <value>正在获取轮胎列表…</value>
+  </data>
+  <data name="Code_45f98af5" xml:space="preserve">
+    <value>小心</value>
+  </data>
+  <data name="Code_aed3b8c6" xml:space="preserve">
+    <value>已验证</value>
+  </data>
+  <data name="Code_e63ab237" xml:space="preserve">
+    <value>无法将服务器注册到大厅</value>
+  </data>
+  <data name="Code_4414e812" xml:space="preserve">
+    <value>无法启动服务器</value>
+  </data>
+  <data name="ControlsSettings_ForcingModifier" xml:space="preserve">
+    <value>强制修饰键</value>
+  </data>
+  <data name="ControlsSettings_ForcedThrottle" xml:space="preserve">
+    <value>强制油门</value>
+  </data>
+  <data name="Code_1293c7b2" xml:space="preserve">
+    <value>保存 {0} 失败：{1}</value>
+  </data>
+  <data name="Code_e5bdd414" xml:space="preserve">
+    <value>无法加载补丁数据片段“{0}”</value>
+  </data>
+  <data name="Code_927bb26b" xml:space="preserve">
+    <value>好消息：你已经全部安装好了，共 {0} 项。</value>
+  </data>
+  <data name="Code_a134f495" xml:space="preserve">
+    <value>{0} - 不可用的条目</value>
+  </data>
+  <data name="Code_861fa111" xml:space="preserve">
+    <value>{0}。</value>
+  </data>
+  <data name="Code_1981b191" xml:space="preserve">
+    <value>{0} 的更新日志</value>
+  </data>
+  <data name="Code_f23f9f9a" xml:space="preserve">
+    <value>在 {0} 处发生异常。</value>
+  </data>
+  <data name="Code_70159657" xml:space="preserve">
+    <value>正在打包：{0}…</value>
+  </data>
+  <data name="Code_a937a77c" xml:space="preserve">
+    <value>无法下载 {0}“{1}”</value>
+  </data>
+  <data name="Code_80741406" xml:space="preserve">
+    <value>你可以试试[url={0}]下载[/url]并手动安装。安装完成后别忘了重启 CM。</value>
+  </data>
+  <data name="Code_60b894ba" xml:space="preserve">
+    <value>应用试图打开：“{0}”</value>
+  </data>
+  <data name="Code_f800047e" xml:space="preserve">
+    <value>无法分享在线数据：{0}</value>
+  </data>
+  <data name="Code_e520f97b" xml:space="preserve">
+    <value>无法加载 {0} 预设</value>
+  </data>
+  <data name="Code_08a68c92" xml:space="preserve">
+    <value>缺少文件“{0}”。</value>
+  </data>
+  <data name="Code_966d138e" xml:space="preserve">
+    <value>Content Manager 会根据文件和文件夹的名称来处理各类内容。而由于被禁用的内容会被移动到单独的文件夹（带“-off”后缀），有时几个条目可能会有相同的名称。这可能会让 CM 的工作出现严重错误。
+
+所以，请打开“{0}”，移除或重命名 {1}。然后重启 CM。</value>
+  </data>
+  <data name="Code_7f6dcbd4" xml:space="preserve">
+    <value>无法设置贴图“{0}”</value>
+  </data>
+  <data name="Code_5955a677" xml:space="preserve">
+    <value>调校 {0} 已下载并安装</value>
+  </data>
+  <data name="Code_935b5459" xml:space="preserve">
+    <value>你确定要清空 {0}/{1} 中已有的文件吗？</value>
+  </data>
+  <data name="Code_1ca6dc0d" xml:space="preserve">
+    <value>所选端口已被 {0} 占用。要结束这些进程后再试一次吗？</value>
+  </data>
+  <data name="Code_2f846988" xml:space="preserve">
+    <value>请禁用 {0}。</value>
+  </data>
+  <data name="Code_2c426a04" xml:space="preserve">
+    <value>你确定要移除 {0} 在 {1} 上的单圈时间吗？</value>
+  </data>
+  <data name="Code_5902d5a1" xml:space="preserve">
+    <value>别忘了允许使用端口，类似这样：“netsh http add urlacl url=\"http://+:{0}/\" user=everyone”。</value>
+  </data>
+  <data name="Code_7dbd46b7" xml:space="preserve">
+    <value>请用“netsh”允许端口 {0} 的使用</value>
+  </data>
+  <data name="Code_c62f0dc3" xml:space="preserve">
+    <value>你确定要踢出 {0} 吗？</value>
+  </data>
+  <data name="Code_dc65e998" xml:space="preserve">
+    <value>你确定要封禁 {0} 吗？</value>
+  </data>
+  <data name="Code_aff12e06" xml:space="preserve">
+    <value>新版本：{0}</value>
+  </data>
+  <data name="Code_f072019d" xml:space="preserve">
+    <value>原启动器已重命名为“{0}”</value>
+  </data>
+  <data name="Code_0c5fca22" xml:space="preserve">
+    <value>你即将修改车辆的数据</value>
+  </data>
+  <data name="Code_b776feed" xml:space="preserve">
+    <value>无法用 7-Zip 解压</value>
+  </data>
+  <data name="Code_5e893c66" xml:space="preserve">
+    <value>无法加载补丁版本列表</value>
+  </data>
+  <data name="Code_ceef0d4d" xml:space="preserve">
+    <value>找不到天气</value>
+  </data>
+  <data name="Code_81034369" xml:space="preserve">
+    <value>无法修补 AC 以禁用阴影</value>
+  </data>
+  <data name="Code_3ebb7cdf" xml:space="preserve">
+    <value>无法把 AC 还原到原始状态</value>
+  </data>
+  <data name="Code_c054aa13" xml:space="preserve">
+    <value>应用硬件锁失败</value>
+  </data>
+  <data name="Code_a97e5655" xml:space="preserve">
+    <value>无法移除事件钩子</value>
+  </data>
+  <data name="Code_dac4170d" xml:space="preserve">
+    <value>无法替换目录</value>
+  </data>
+  <data name="Code_09883b35" xml:space="preserve">
+    <value>用临时目录替换后无法恢复原目录</value>
+  </data>
+  <data name="Code_f5e3b62f" xml:space="preserve">
+    <value>无法运行天气脚本</value>
+  </data>
+  <data name="Code_c8645965" xml:space="preserve">
+    <value>Lua 解释器初始化失败。</value>
+  </data>
+  <data name="Code_1a2a2d45" xml:space="preserve">
+    <value>无法设置代理</value>
+  </data>
+  <data name="Code_bccf97ab" xml:space="preserve">
+    <value>还有一件事</value>
+  </data>
+  <data name="Code_b4bfd650" xml:space="preserve">
+    <value>自动重置</value>
+  </data>
+  <data name="Code_a9fd37dd" xml:space="preserve">
+    <value>只生成 .bat 文件</value>
+  </data>
+  <data name="Code_4ca1082b" xml:space="preserve">
+    <value>自动应用更改</value>
+  </data>
+  <data name="Code_866cbdca" xml:space="preserve">
+    <value>只生成 .reg 文件</value>
+  </data>
+  <data name="Code_216159f7" xml:space="preserve">
+    <value>无法从配置里获取 Steam ID</value>
+  </data>
+  <data name="Code_61b531dd" xml:space="preserve">
+    <value>也许它损坏了？或者缺少某个系统库。</value>
+  </data>
+  <data name="Code_bb518a9e" xml:space="preserve">
+    <value>Visual C++ Redistributable 可能缺失或损坏了。要安装为 CM 特别准备的安装包吗？</value>
+  </data>
+  <data name="Code_0388ee8f" xml:space="preserve">
+    <value>下载并安装</value>
+  </data>
+  <data name="Code_097903ec" xml:space="preserve">
+    <value>打开目标文件夹</value>
+  </data>
+  <data name="Code_2aaa75ff" xml:space="preserve">
+    <value>Assetto Corsa 的 acVideoModes.dll 库拒绝正常工作。</value>
+  </data>
+  <data name="Code_8795a2cb" xml:space="preserve">
+    <value>无法确保使用的分辨率有效</value>
+  </data>
+  <data name="Code_b927bfc4" xml:space="preserve">
+    <value>无法分享在线数据</value>
+  </data>
+  <data name="Code_08168e53" xml:space="preserve">
+    <value>无法更新预设</value>
+  </data>
+  <data name="Code_67727262" xml:space="preserve">
+    <value>服务器已在运行</value>
+  </data>
+  <data name="Code_9bf81c1b" xml:space="preserve">
+    <value>无法下载插件列表</value>
+  </data>
+  <data name="Code_bfdf6f18" xml:space="preserve">
+    <value>现在 CM 会打开一个文件夹，你需要删掉 CM 的文件，并把名字里带“.update”的文件替换进去。</value>
+  </data>
+  <data name="Code_38cafffe" xml:space="preserve">
+    <value>手动更新</value>
+  </data>
+  <data name="Code_ab7d1ad3" xml:space="preserve">
+    <value>无法检查注册表中的内容更新</value>
+  </data>
+  <data name="Code_f7562a34" xml:space="preserve">
+    <value>无法加载 CUP 条目</value>
+  </data>
+  <data name="Code_3599164b" xml:space="preserve">
+    <value>无法下载更新</value>
+  </data>
+  <data name="Code_1da06ee6" xml:space="preserve">
+    <value>无法报告更新</value>
+  </data>
+  <data name="Code_a30c87fb" xml:space="preserve">
+    <value>无法运行车辆贴图脚本</value>
+  </data>
+  <data name="Code_b69f0f29" xml:space="preserve">
+    <value>无法准备车辆贴图</value>
+  </data>
+  <data name="Code_73007c84" xml:space="preserve">
+    <value>无法加载字体的图标</value>
+  </data>
+  <data name="Code_8128f218" xml:space="preserve">
+    <value>清空已有文件</value>
+  </data>
+  <data name="Code_d0eb63e3" xml:space="preserve">
+    <value>无法保存欢迎消息文件</value>
+  </data>
+  <data name="Code_98468dcb" xml:space="preserve">
+    <value>• 请确保你拥有公网 IP 地址（有些 ISP 把它作为额外选项出售）；</value>
+  </data>
+  <data name="Code_6ea59846" xml:space="preserve">
+    <value>未发现错误</value>
+  </data>
+  <data name="Code_7df0f9c0" xml:space="preserve">
+    <value>无法启动 Web 服务器</value>
+  </data>
+  <data name="Code_81173305" xml:space="preserve">
+    <value>Oculus 之后无法恢复 PP 滤镜</value>
+  </data>
+  <data name="Code_b6d5b6ba" xml:space="preserve">
+    <value>无法为 Oculus 设置 PP 滤镜</value>
+  </data>
+  <data name="Code_5f221e0f" xml:space="preserve">
+    <value>初始化 Steam 失败。请确保 Steam 正在运行，或者在“驾驶”设置里把启动器换成别的。</value>
+  </data>
+  <data name="Code_5e8841c6" xml:space="preserve">
+    <value>Steam 没有响应</value>
+  </data>
+  <data name="Code_fc4fb3e8" xml:space="preserve">
+    <value>你确定要把 {0} 移到回收站吗？</value>
+  </data>
+  <data name="Code_d33daa99" xml:space="preserve">
+    <value>• 半径：{0}；
+• 轮辋半径：{1}；
+• 宽度：{2}</value>
+  </data>
+  <data name="Code_6e93e3be" xml:space="preserve">
+    <value>[url={0}][ico={1}]在线查找缺失的{2}[/ico][/url]</value>
+  </data>
+  <data name="Code_1e2f014e" xml:space="preserve">
+    <value>[url={0}][ico={1}]找到了缺失的{2}；点击打开它的网页[/ico][/url]</value>
+  </data>
+  <data name="Code_44eb31aa" xml:space="preserve">
+    <value>[url={0}][ico={1}]找到了缺失的{2}；点击下载[/ico][/url]</value>
+  </data>
+  <data name="Code_d17c2e74" xml:space="preserve">
+    <value>发生意外错误</value>
+  </data>
+</root>
